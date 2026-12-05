@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Economic Releases</title>
+<meta name="description" content="Charts and notes on US economic data releases, built from FRED and ALFRED vintages.">
+<link rel="preload" href="../assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../assets/site.css?v=7e082107ac">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B2545'/%3E%3Cpath d='M6 22h6v-6h6v-7h8' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Economic Releases" href="https://jjohns2950.github.io/econ-site/feed.xml"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame masthead-inner">
+    <a class="wordmark" href="../">Economic Releases</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../analyses/">Analyses</a></li>
+        <li><a href="../charts/">Charts</a></li>
+        <li><a href="../about/" aria-current="page">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="frame">
+<article class="note">
+  <header class="note-head">
+    <h1>How these charts are made</h1>
+    <p class="lede">Every chart here is drawn by code from a stored copy of the official data, and every number in an analysis comes from a chart.</p>
+  </header>
+  <div class="prose">
+    <h2>The data</h2>
+    <p>A loader reads US economic indicators from FRED and its archive, ALFRED, both run by the Federal Reserve Bank of St. Louis. It runs on each release day and keeps every published version of every figure, so a chart can show the data as it stands today or as it was first reported.</p>
+
+    <h2>The charts</h2>
+    <p>A chart starts as a request, which is turned into a short specification: which series, which transformation, which window. Code does everything after that. It reads one consistent snapshot of the data, transforms it, adds context such as averages or the Fed's target, checks the result and draws it. No figure on a chart is typed by hand or written by a language model.</p>
+    <p>Each chart is saved as a package: the image, the exact values plotted, the drawing spec and a record of where every value came from. Rebuilding the image from the package gives the same file, byte for byte. Each chart page links to the whole package.</p>
+
+    <h2>What a chart tells you</h2>
+    <p>The footer of every chart names the source, the series, the vintage, the seasonal adjustment, the units and the window, and says when it was built. Titles describe what the data shows; interpretation is left to the analyses. When a period has no value, as with October 2025 during the federal government shutdown, the line breaks rather than bridging the gap, and the footer says why.</p>
+
+    <h2>The analyses</h2>
+    <p>An analysis quotes only the key values its charts recorded: the latest print, the prior one and any reference values. Each note ends with a table of those figures, so any number in the text can be traced to a chart.</p>
+
+    <h2>What gets published</h2>
+    <p>Charts and drafts live in a private repository. This site shows only analyses marked published, and the charts they use. A chart that uses data whose license restricts republication, such as the University of Michigan's consumer sentiment survey, is never published here unless permission to do so has been recorded.</p>
+
+    <h2>Sources and terms</h2>
+    <p>Data: U.S. Bureau of Labor Statistics, U.S. Bureau of Economic Analysis, Board of Governors of the Federal Reserve System and other agencies named on each chart, retrieved from FRED and ALFRED, Federal Reserve Bank of St. Louis. This is personal research and not investment advice.</p>
+  </div>
+</article>
+</main>
+<footer class="colophon">
+  <div class="frame">
+    <p>Data from FRED and ALFRED, Federal Reserve Bank of St. Louis, and the agencies named on each chart. Personal research, not investment advice.</p>
+    <p>Built 5 Dec 2026, 03:48 UTC from commit 9143c81. <a href="https://jjohns2950.github.io/econ-site/feed.xml">Subscribe to new analyses</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

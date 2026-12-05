@@ -1,0 +1,193 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261202_HOUST_level_10y_3908669f",
+  "as_of": "2026-12-02T13:25:00Z",
+  "db_current_through": "2026-12-02T02:54:16Z",
+  "loader_run_id": "gh-46798229360-1-20261202T025157453046Z",
+  "builder_version": "acc7a18babcc",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Housing starts",
+  "series": [
+    {
+      "series_id": "HOUST",
+      "name": "Housing starts",
+      "source": "Census Bureau via FRED/ALFRED",
+      "title": "New Privately-Owned Housing Units Started: Total Units",
+      "release_date": "2026-11-18",
+      "vintage": "latest",
+      "seasonal_adjustment": "SAAR",
+      "units": "Thousands of Units",
+      "transform": "level",
+      "transform_label": "Thousands of Units",
+      "frequency": "M",
+      "shift": null,
+      "color": "#0B2545",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "level"
+  ],
+  "window": [
+    "2016-11-01",
+    "2026-10-01"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "HOUST:level",
+        "series_id": "HOUST",
+        "period": "2026-10-01",
+        "value": 1309.0,
+        "display": "1,309k",
+        "label": "Housing starts"
+      }
+    ],
+    "prior": [
+      {
+        "key": "HOUST:level",
+        "series_id": "HOUST",
+        "period": "2026-09-01",
+        "value": 1191.0,
+        "display": "1,191k",
+        "label": "Housing starts"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": [
+      {
+        "key": "long_run_average",
+        "series_id": "HOUST",
+        "period": null,
+        "value": 1308.801242,
+        "display": "1,309k",
+        "label": "Average since 2000",
+        "from": "2000-01-01",
+        "to": "2026-10-01"
+      }
+    ]
+  },
+  "flags": [
+    "distortion_in_window:pandemic"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "level",
+      "reason": "request named no transform; recipe default for HOUST"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe default for HOUST"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "10y"
+      },
+      "reason": "recipe default for HOUST"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "long_run_average"
+      ],
+      "reason": "recipe default for HOUST"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for HOUST"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "HOUST": "open"
+        },
+        "license_reasons": {
+          "HOUST": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Housing starts: 1,309k in Oct 2026, from 1,191k in Sep 2026",
+  "subtitle": "Thousands of Units. Seasonally adjusted annual rate.",
+  "footer": [
+    "Source: Census Bureau via FRED/ALFRED (HOUST, Housing starts). Latest revised data, vintage of 2026-11-18. Seasonally adjusted annual rate. Units: Thousands of Units.",
+    "Window: Nov 2016–Oct 2026 (default 10y).",
+    "Gray line: average since 2000, the mean of the plotted values from Jan 2000 to Oct 2026.",
+    "Shaded: pandemic shutdown and reopening, Mar 2020–Jun 2021.",
+    "As of 2026-12-02 13:25 UTC. Data checked 2026-12-02 02:54 UTC (loader run gh-46798229360-1). Chart 20261202_HOUST_level_10y_3908669f."
+  ],
+  "files": {
+    "chart.png": "527c3d31a3ac4bc7f728f91070709e394f8f75927a29d95c5fb98bfa068ba90d",
+    "chart.svg": "16ffca5ea011253eb6691a6a0a91f9d5819f664dc1ee0e0a862d6aef29b22cbb",
+    "chartspec.json": "aac2678b67fae2cb471bfff009880f1cb08ef8f1716afb1bf9473db2ef5f8f76",
+    "data.csv": "7c5f664d2aed5ba9e1096d605cf3710cb01a1a33b938d1d2e25cda6fcb8bb2ff",
+    "vegalite.json": "a1c7d5630665bde57120e7d89015d518a92e61710d934aae2e74924a88af63f7"
+  }
+}

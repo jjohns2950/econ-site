@@ -1,0 +1,177 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261205_PAYEMS_change_3y_3bb88c50",
+  "as_of": "2026-12-05T03:48:14Z",
+  "db_current_through": "2026-12-05T03:37:56Z",
+  "loader_run_id": "gh-47474253398-1-20261205T033721984026Z",
+  "builder_version": "06bae7f35d5e",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Monthly change in nonfarm payrolls",
+  "series": [
+    {
+      "series_id": "PAYEMS",
+      "name": "Nonfarm payrolls",
+      "source": "BLS via FRED/ALFRED",
+      "title": "All Employees, Total Nonfarm",
+      "release_date": "2026-12-04",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Thousands of Persons",
+      "transform": "change",
+      "transform_label": "Change from prior month, thousands of persons",
+      "frequency": "M",
+      "shift": null,
+      "color": "#0B2545",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "change"
+  ],
+  "window": [
+    "2023-12-01",
+    "2026-11-01"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "PAYEMS:change",
+        "series_id": "PAYEMS",
+        "period": "2026-11-01",
+        "value": -6.0,
+        "display": "−6k",
+        "label": "Nonfarm payrolls"
+      }
+    ],
+    "prior": [
+      {
+        "key": "PAYEMS:change",
+        "series_id": "PAYEMS",
+        "period": "2026-10-01",
+        "value": 144.0,
+        "display": "+144k",
+        "label": "Nonfarm payrolls"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "change",
+      "reason": "request named no transform; recipe default for PAYEMS"
+    },
+    {
+      "choice": "chart_type",
+      "value": "bar",
+      "reason": "recipe default for PAYEMS"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "3y"
+      },
+      "reason": "recipe default for PAYEMS"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "zero_line"
+      ],
+      "reason": "recipe default for PAYEMS"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for PAYEMS"
+    }
+  ],
+  "validation": {
+    "status": "pass",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "PAYEMS": "open"
+        },
+        "license_reasons": {
+          "PAYEMS": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Nonfarm payrolls: −6k m/m in Nov 2026, from +144k in Oct 2026",
+  "subtitle": "Change from prior month, thousands of persons. Seasonally adjusted.",
+  "footer": [
+    "Source: BLS via FRED/ALFRED (PAYEMS, Nonfarm payrolls). Latest revised data, vintage of 2026-12-04. Seasonally adjusted. Units: Thousands of Persons; plotted as change from prior month, thousands of persons.",
+    "Window: Dec 2023–Nov 2026 (default 3y).",
+    "As of 2026-12-05 03:48 UTC. Data checked 2026-12-05 03:37 UTC (loader run gh-47474253398-1). Chart 20261205_PAYEMS_change_3y_3bb88c50."
+  ],
+  "files": {
+    "chart.svg": "ad4bfc3db254650623c4038c91da03cc5592eb81d952c126a22b78b70ba834f9",
+    "chartspec.json": "30a49038a591c3d7ca12469dadbeaa3fbbb6a25b7097fe993087125d9c270e20",
+    "data.csv": "3ff9c0a52b763dbf6506bf8bff35ef04dea4984e7cd2008eb55ff03cd6a3e0f7",
+    "vegalite.json": "3929667cf0e1c75104be984d4d59d30f59221cfaf17d388a776844a544306470"
+  }
+}

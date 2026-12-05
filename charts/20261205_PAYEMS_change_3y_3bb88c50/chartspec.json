@@ -1,0 +1,67 @@
+{
+  "spec_version": "0.1",
+  "request": "Monthly change in nonfarm payrolls",
+  "series": [
+    {
+      "series_id": "PAYEMS",
+      "transform": "change",
+      "name": "Nonfarm payrolls"
+    }
+  ],
+  "output": {
+    "formats": [
+      "svg"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "chart_type": "bar",
+  "window": {
+    "preset": "3y"
+  },
+  "context": [
+    "zero_line"
+  ],
+  "title": {
+    "template": "latest_and_change"
+  },
+  "vintage": "latest",
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "change",
+      "reason": "request named no transform; recipe default for PAYEMS"
+    },
+    {
+      "choice": "chart_type",
+      "value": "bar",
+      "reason": "recipe default for PAYEMS"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "3y"
+      },
+      "reason": "recipe default for PAYEMS"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "zero_line"
+      ],
+      "reason": "recipe default for PAYEMS"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for PAYEMS"
+    }
+  ]
+}

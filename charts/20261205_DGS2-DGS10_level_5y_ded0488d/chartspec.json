@@ -1,0 +1,76 @@
+{
+  "spec_version": "0.1",
+  "request": "2- and 10-year Treasury yields with the Fed target",
+  "recipe": "treasury_yields",
+  "output": {
+    "formats": [
+      "svg"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "chart_type": "line",
+  "window": {
+    "preset": "5y"
+  },
+  "context": [
+    "fed_target"
+  ],
+  "title": {
+    "template": "latest_each"
+  },
+  "vintage": "latest",
+  "series": [
+    {
+      "series_id": "DGS2",
+      "transform": "level",
+      "name": "2-year"
+    },
+    {
+      "series_id": "DGS10",
+      "transform": "level",
+      "name": "10-year"
+    }
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series",
+      "value": [
+        "DGS2",
+        "DGS10"
+      ],
+      "reason": "from recipe treasury_yields"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe treasury_yields"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "5y"
+      },
+      "reason": "recipe treasury_yields"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "fed_target"
+      ],
+      "reason": "recipe treasury_yields"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_each"
+      },
+      "reason": "recipe treasury_yields"
+    }
+  ]
+}

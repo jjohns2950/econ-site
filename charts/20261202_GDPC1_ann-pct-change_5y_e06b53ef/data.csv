@@ -1,0 +1,23 @@
+layer,key,series_id,name,date,value,value2,label,isolated
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2021-10-01,6.8210825128,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2022-01-01,-1.0134677248,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2022-04-01,0.5590913448,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2022-07-01,2.7228553611,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2022-10-01,2.7057380104,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2023-01-01,3.3529082223,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2023-04-01,2.1658029715,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2023-07-01,4.5259964316,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2023-10-01,3.6308014057,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2024-01-01,1.4443768749,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2024-04-01,3.5787897842,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2024-07-01,3.1529971127,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2024-10-01,2.4041591367,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2025-01-01,0.143111782,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2025-04-01,4.0229037979,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2025-07-01,3.8803337654,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2025-10-01,0.2077346017,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2026-01-01,2.4917764108,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2026-04-01,2.2202083203,,,0
+series,GDPC1:ann_pct_change,GDPC1,Real GDP,2026-07-01,4.2819333676,,+4.3%,0
+context,zero_line,,,2021-10-01,0.0,,,0
+context,zero_line,,,2026-10-01,0.0,,,0

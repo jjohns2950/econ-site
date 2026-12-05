@@ -1,0 +1,178 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261202_GDPC1_ann-pct-change_5y_e06b53ef",
+  "as_of": "2026-12-02T13:24:56Z",
+  "db_current_through": "2026-12-02T02:52:03Z",
+  "loader_run_id": "gh-46798229360-1-20261202T025157453046Z",
+  "builder_version": "acc7a18babcc",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Real GDP growth",
+  "series": [
+    {
+      "series_id": "GDPC1",
+      "name": "Real GDP",
+      "source": "BEA via FRED/ALFRED",
+      "title": "Real Gross Domestic Product",
+      "release_date": "2026-11-25",
+      "vintage": "latest",
+      "seasonal_adjustment": "SAAR",
+      "units": "Billions of Chained 2017 Dollars",
+      "transform": "ann_pct_change",
+      "transform_label": "% change, q/q, annualized rate",
+      "frequency": "Q",
+      "shift": null,
+      "color": "#0B2545",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "ann_pct_change"
+  ],
+  "window": [
+    "2021-10-01",
+    "2026-07-01"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "GDPC1:ann_pct_change",
+        "series_id": "GDPC1",
+        "period": "2026-07-01",
+        "value": 4.281933,
+        "display": "+4.3%",
+        "label": "Real GDP"
+      }
+    ],
+    "prior": [
+      {
+        "key": "GDPC1:ann_pct_change",
+        "series_id": "GDPC1",
+        "period": "2026-04-01",
+        "value": 2.220208,
+        "display": "+2.2%",
+        "label": "Real GDP"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "ann_pct_change",
+      "reason": "request named no transform; recipe default for GDPC1"
+    },
+    {
+      "choice": "chart_type",
+      "value": "bar",
+      "reason": "recipe default for GDPC1"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "5y"
+      },
+      "reason": "recipe default for GDPC1"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "zero_line"
+      ],
+      "reason": "recipe default for GDPC1"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for GDPC1"
+    }
+  ],
+  "validation": {
+    "status": "pass",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "GDPC1": "open"
+        },
+        "license_reasons": {
+          "GDPC1": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Real GDP: +4.3% q/q annualized in Q3 2026, from +2.2% in Q2 2026",
+  "subtitle": "% change, q/q, annualized rate. Seasonally adjusted annual rate.",
+  "footer": [
+    "Source: BEA via FRED/ALFRED (GDPC1, Real GDP). Latest revised data, vintage of 2026-11-25. Seasonally adjusted annual rate. Units: Billions of Chained 2017 Dollars; plotted as % change, q/q, annualized rate.",
+    "Window: Q4 2021–Q3 2026 (default 5y).",
+    "As of 2026-12-02 13:24 UTC. Data checked 2026-12-02 02:52 UTC (loader run gh-46798229360-1). Chart 20261202_GDPC1_ann-pct-change_5y_e06b53ef."
+  ],
+  "files": {
+    "chart.png": "4efb8d29fef2aa86e4c61da22c35c10a2b10902fa84e66b5553b91d616216b23",
+    "chart.svg": "6f7a79c66064652294b4afecf055c7b2fc876edde0bcd33f2fa0ae2b18d682f2",
+    "chartspec.json": "1de26ae4e972142c0ca6806f3b4a9ab1cd075047f6f17ba5374464135046d7b0",
+    "data.csv": "5545394e80985bb857649fc17781ec2bcf5cabd85f54caf499a0679a9746fdf4",
+    "vegalite.json": "0f9e5be3c8ee56e9de0c21b174f9a5356fcec51a008f15f5cd812ef38bd082bd"
+  }
+}

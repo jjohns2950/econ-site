@@ -1,0 +1,195 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261202_CPILFESL_yoy-pct_10y_442d76db",
+  "as_of": "2026-12-02T13:24:49Z",
+  "db_current_through": "2026-12-02T02:53:03Z",
+  "loader_run_id": "gh-46798229360-1-20261202T025157453046Z",
+  "builder_version": "acc7a18babcc",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Core CPI inflation, release-day view",
+  "series": [
+    {
+      "series_id": "CPILFESL",
+      "name": "Core CPI",
+      "source": "BLS via FRED/ALFRED",
+      "title": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average",
+      "release_date": "2026-11-10",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 1982-1984=100",
+      "transform": "yoy_pct",
+      "transform_label": "% change, y/y",
+      "frequency": "M",
+      "shift": null,
+      "color": "#D9750D",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "yoy_pct"
+  ],
+  "window": [
+    "2016-11-01",
+    "2026-10-01"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "CPILFESL:yoy_pct",
+        "series_id": "CPILFESL",
+        "period": "2026-09-01",
+        "value": 2.565841,
+        "display": "2.6%",
+        "label": "Core CPI"
+      }
+    ],
+    "prior": [
+      {
+        "key": "CPILFESL:yoy_pct",
+        "series_id": "CPILFESL",
+        "period": "2026-08-01",
+        "value": 2.446163,
+        "display": "2.4%",
+        "label": "Core CPI"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": [
+      {
+        "key": "long_run_average",
+        "series_id": "CPILFESL",
+        "period": null,
+        "value": 2.414175,
+        "display": "2.4%",
+        "label": "Average since 2000",
+        "from": "2000-01-01",
+        "to": "2026-09-01"
+      }
+    ]
+  },
+  "flags": [
+    "gap_in_window:CPILFESL",
+    "known_gap:shutdown_2025_10",
+    "latest_period_not_plotted:CPILFESL:2026-10-01"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "yoy_pct",
+      "reason": "request named no transform; recipe default for CPILFESL"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe default for CPILFESL"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "10y"
+      },
+      "reason": "recipe default for CPILFESL"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "long_run_average"
+      ],
+      "reason": "recipe default for CPILFESL"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for CPILFESL"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "CPILFESL": "open"
+        },
+        "license_reasons": {
+          "CPILFESL": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Core CPI: 2.6% y/y in Sep 2026, from 2.4% in Aug 2026",
+  "subtitle": "% change, y/y. Seasonally adjusted.",
+  "footer": [
+    "Source: BLS via FRED/ALFRED (CPILFESL, Core CPI). Latest revised data, vintage of 2026-11-10. Seasonally adjusted. Units: Index 1982-1984=100; plotted as % change, y/y.",
+    "Window: Nov 2016–Oct 2026 (default 10y).",
+    "Not shown: Core CPI y/y for Oct 2025 and Oct 2026: CPILFESL has no value for Oct 2025, not published because of the October 2025 federal government shutdown.",
+    "Gray line: average since 2000, the mean of the plotted y/y from Jan 2000 to Sep 2026.",
+    "As of 2026-12-02 13:24 UTC. Data checked 2026-12-02 02:53 UTC (loader run gh-46798229360-1). Chart 20261202_CPILFESL_yoy-pct_10y_442d76db."
+  ],
+  "files": {
+    "chart.png": "056f78b0e1395ec6872bffe14bd2b82654b7561206b0e4b3912a8ff1572b646f",
+    "chart.svg": "13bddd5c7824a7b92b52346147bf30d30afbdce287fccd542e714766db184e30",
+    "chartspec.json": "be3274e5aecad59eeb650cd53392b6f34301abdad6d89d920e52618af59c212d",
+    "data.csv": "d394ed63de103e2ae017f33d0f700d08234b39cb8556ee47a2879da9cbb9fd79",
+    "vegalite.json": "90737e1b3720240ff658016bbf3cc40c6b119f07c930bafe66614cee4747ed5d"
+  }
+}

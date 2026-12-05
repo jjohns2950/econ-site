@@ -1,0 +1,563 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.json",
+  "usermeta": {
+    "econviz": {
+      "chart_id": "20261205_DGS2-DGS10_level_5y_ded0488d"
+    }
+  },
+  "config": {
+    "font": "Inter, Helvetica, Arial, sans-serif",
+    "background": "#FFFFFF",
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Helvetica, Arial, sans-serif",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "color": "#111111",
+      "anchor": "start",
+      "subtitleFont": "Inter, Helvetica, Arial, sans-serif",
+      "subtitleFontSize": 12,
+      "subtitleColor": "#333333",
+      "subtitleFontWeight": 400,
+      "offset": 14,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelFont": "Inter, Helvetica, Arial, sans-serif",
+      "labelFontSize": 11,
+      "labelColor": "#333333",
+      "titleFont": "Inter, Helvetica, Arial, sans-serif",
+      "domainColor": "#8C8C8C",
+      "tickColor": "#8C8C8C",
+      "gridColor": "#E6E6E6",
+      "labelFlush": false
+    },
+    "axisX": {
+      "grid": false,
+      "labelAngle": 0,
+      "tickSize": 4,
+      "labelPadding": 4
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 6,
+      "tickCount": 6
+    },
+    "legend": {
+      "disable": true
+    },
+    "line": {
+      "strokeWidth": 2.0,
+      "strokeCap": "round",
+      "strokeJoin": "round"
+    },
+    "text": {
+      "font": "Inter, Helvetica, Arial, sans-serif"
+    }
+  },
+  "padding": {
+    "top": 18,
+    "left": 18,
+    "right": 18.0,
+    "bottom": 14.0
+  },
+  "title": {
+    "text": [
+      "Source: Federal Reserve Board (H.15) via FRED/ALFRED (DGS2, 2-year Treasury yield; DGS10, 10-year Treasury yield). Latest revised data, vintage of 2026-12-04. Not seasonally adjusted. Units:",
+      "Percent.",
+      "Window: 4 Dec 2021–3 Dec 2026 (default 5y).",
+      "Shaded band: Fed funds target range set by the FOMC (econ_releases fed_funds_target).",
+      "As of 2026-12-05 03:48 UTC. Data checked 2026-12-05 03:38 UTC (loader run gh-47474253398-1). Chart 20261205_DGS2-DGS10_level_5y_ded0488d."
+    ],
+    "orient": "bottom",
+    "anchor": "start",
+    "frame": "group",
+    "fontSize": 9.5,
+    "fontWeight": 400,
+    "color": "#5A5A5A",
+    "lineHeight": 12.83,
+    "offset": 16,
+    "font": "Inter, Helvetica, Arial, sans-serif"
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": [
+          "2-year 4.86%, 10-year 5.08% on 3 Dec 2026"
+        ],
+        "subtitle": [
+          "Percent. Not seasonally adjusted."
+        ]
+      },
+      "width": 780.0,
+      "height": 361.77,
+      "data": {
+        "name": "plotted"
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\""
+            }
+          ],
+          "mark": {
+            "type": "area",
+            "color": "#D9D9D9",
+            "opacity": 0.75,
+            "interpolate": "step-after"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "y2": {
+              "field": "value2"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#9A9A9A",
+            "strokeWidth": 0.75,
+            "interpolate": "step-after"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#9A9A9A",
+            "strokeWidth": 0.75,
+            "interpolate": "step-after"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value2",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS2:level\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#D9750D",
+            "strokeWidth": 2.0,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS2:level\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#D9750D",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS10:level\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#0B2545",
+            "strokeWidth": 2.0,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS10:level\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#0B2545",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS2:level\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#D9750D",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 1.8
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS10:level\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#0B2545",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#6B6B6B",
+            "fontSize": 10.5,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1638576000000,
+                  1796256000000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value2",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

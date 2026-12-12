@@ -1,0 +1,213 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261212_PCEPI-PCEPILFE_yoy-pct_10y_202cabb9",
+  "as_of": "2026-12-12T10:38:37Z",
+  "db_current_through": "2026-12-05T12:04:42Z",
+  "loader_run_id": "gh-47517674984-1-20261205T120423472865Z",
+  "builder_version": "07e9ba527d62",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "PCE inflation, headline and core",
+  "series": [
+    {
+      "series_id": "PCEPI",
+      "name": "PCE prices",
+      "source": "BEA via FRED/ALFRED",
+      "title": "Personal Consumption Expenditures: Chain-type Price Index",
+      "release_date": "2026-11-25",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 2017=100",
+      "transform": "yoy_pct",
+      "transform_label": "% change, y/y",
+      "frequency": "M",
+      "shift": null,
+      "color": "#2C6FA6",
+      "license": "open"
+    },
+    {
+      "series_id": "PCEPILFE",
+      "name": "Core PCE prices",
+      "source": "BEA via FRED/ALFRED",
+      "title": "Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index)",
+      "release_date": "2026-11-25",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 2017=100",
+      "transform": "yoy_pct",
+      "transform_label": "% change, y/y",
+      "frequency": "M",
+      "shift": null,
+      "color": "#8A2222",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "yoy_pct"
+  ],
+  "window": [
+    "2016-11-01",
+    "2026-10-01"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "PCEPI:yoy_pct",
+        "series_id": "PCEPI",
+        "period": "2026-10-01",
+        "value": 3.844589,
+        "display": "3.8%",
+        "label": "PCE prices"
+      },
+      {
+        "key": "PCEPILFE:yoy_pct",
+        "series_id": "PCEPILFE",
+        "period": "2026-10-01",
+        "value": 3.261117,
+        "display": "3.3%",
+        "label": "Core PCE prices"
+      }
+    ],
+    "prior": [
+      {
+        "key": "PCEPI:yoy_pct",
+        "series_id": "PCEPI",
+        "period": "2026-09-01",
+        "value": 3.66925,
+        "display": "3.7%",
+        "label": "PCE prices"
+      },
+      {
+        "key": "PCEPILFE:yoy_pct",
+        "series_id": "PCEPILFE",
+        "period": "2026-09-01",
+        "value": 3.142429,
+        "display": "3.1%",
+        "label": "Core PCE prices"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series",
+      "value": [
+        "PCEPI",
+        "PCEPILFE"
+      ],
+      "reason": "from recipe inflation_pce"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe inflation_pce"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "10y"
+      },
+      "reason": "recipe inflation_pce"
+    },
+    {
+      "choice": "context",
+      "value": [],
+      "reason": "recipe inflation_pce"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_each"
+      },
+      "reason": "recipe inflation_pce"
+    }
+  ],
+  "validation": {
+    "status": "pass",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": 14.1,
+          "normal_dE": 78.4,
+          "protan_dE": 55.2,
+          "deutan_dE": 69.7,
+          "tritan_dE": 91.5
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "PCEPI": "open",
+          "PCEPILFE": "open"
+        },
+        "license_reasons": {
+          "PCEPI": "US federal government data, public domain; attribution given in the footer",
+          "PCEPILFE": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "PCE prices 3.8%, Core PCE prices 3.3% y/y in Oct 2026",
+  "subtitle": "% change, y/y. Seasonally adjusted.",
+  "footer": [
+    "Source: BEA via FRED/ALFRED (PCEPI, PCE price index; PCEPILFE, Core PCE price index). Latest revised data, vintage of 2026-11-25. Seasonally adjusted. Units: Index 2017=100; plotted as % change, y/y.",
+    "Window: Nov 2016–Oct 2026 (default 10y).",
+    "As of 2026-12-12 10:38 UTC. Data checked 2026-12-05 12:04 UTC (loader run gh-47517674984-1). Chart 20261212_PCEPI-PCEPILFE_yoy-pct_10y_202cabb9."
+  ],
+  "files": {
+    "chart.png": "c689a83f9f8ceca3ac46215387dd4e32121cd21870db2178cfdabc84fa3619ea",
+    "chart.svg": "95bb4d38c91e995107f7dbc0ce609ab7a08760b61702ec720eff409d396f3892",
+    "chartspec.json": "594df1d2edcf8964307e45307c6f9279fcb781a7f40a4c08df4b45557a89f85f",
+    "data.csv": "b62fde3bba9405f29c829e089bfcf13a6779ab5ad04416e7dd7ef950031e86d5",
+    "vegalite.json": "e4a4409519dc0ec2834bc5bd4cfb14b0923c3bc71d007c1071e8edead7a0690b"
+  }
+}

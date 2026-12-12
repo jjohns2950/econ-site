@@ -1,0 +1,550 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.json",
+  "usermeta": {
+    "econviz": {
+      "chart_id": "20261212_PCEPI-PCEPILFE_yoy-pct_10y_202cabb9"
+    }
+  },
+  "config": {
+    "font": "Inter, Helvetica, Arial, sans-serif",
+    "background": "#FFFFFF",
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Helvetica, Arial, sans-serif",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "color": "#111111",
+      "anchor": "start",
+      "subtitleFont": "Inter, Helvetica, Arial, sans-serif",
+      "subtitleFontSize": 12,
+      "subtitleColor": "#333333",
+      "subtitleFontWeight": 400,
+      "offset": 14,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelFont": "Inter, Helvetica, Arial, sans-serif",
+      "labelFontSize": 11,
+      "labelColor": "#333333",
+      "titleFont": "Inter, Helvetica, Arial, sans-serif",
+      "domainColor": "#8C8C8C",
+      "tickColor": "#8C8C8C",
+      "gridColor": "#E6E6E6",
+      "labelFlush": false
+    },
+    "axisX": {
+      "grid": false,
+      "labelAngle": 0,
+      "tickSize": 4,
+      "labelPadding": 4
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 6,
+      "tickCount": 6
+    },
+    "legend": {
+      "disable": true
+    },
+    "line": {
+      "strokeWidth": 2.0,
+      "strokeCap": "round",
+      "strokeJoin": "round"
+    },
+    "text": {
+      "font": "Inter, Helvetica, Arial, sans-serif"
+    }
+  },
+  "padding": {
+    "top": 18,
+    "left": 18,
+    "right": 18.0,
+    "bottom": 14.0
+  },
+  "title": {
+    "text": [
+      "Source: BEA via FRED/ALFRED (PCEPI, PCE price index; PCEPILFE, Core PCE price index). Latest revised data, vintage of 2026-11-25. Seasonally adjusted. Units: Index 2017=100; plotted as %",
+      "change, y/y.",
+      "Window: Nov 2016–Oct 2026 (default 10y).",
+      "As of 2026-12-12 10:38 UTC. Data checked 2026-12-05 12:04 UTC (loader run gh-47517674984-1). Chart 20261212_PCEPI-PCEPILFE_yoy-pct_10y_202cabb9."
+    ],
+    "orient": "bottom",
+    "anchor": "start",
+    "frame": "group",
+    "fontSize": 9.5,
+    "fontWeight": 400,
+    "color": "#5A5A5A",
+    "lineHeight": 12.83,
+    "offset": 16,
+    "font": "Inter, Helvetica, Arial, sans-serif"
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": [
+          "PCE prices 3.8%, Core PCE prices 3.3% y/y in Oct 2026"
+        ],
+        "subtitle": [
+          "% change, y/y. Seasonally adjusted."
+        ]
+      },
+      "width": 765.0,
+      "height": 369.6,
+      "data": {
+        "name": "plotted"
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPI:yoy_pct\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#2C6FA6",
+            "strokeWidth": 2.0,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPI:yoy_pct\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#2C6FA6",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPILFE:yoy_pct\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#8A2222",
+            "strokeWidth": 2.0,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPILFE:yoy_pct\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#8A2222",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPI:yoy_pct\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#2C6FA6",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPILFE:yoy_pct\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#8A2222",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "name": "hover_dots",
+          "transform": [
+            {
+              "filter": "(datum.key === \"PCEPI:yoy_pct\" || datum.key === \"PCEPILFE:yoy_pct\") && isValid(datum.value)"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 64,
+            "stroke": "#FFFFFF",
+            "strokeWidth": 1.5,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            },
+            "color": {
+              "field": "key",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "PCEPI:yoy_pct",
+                  "PCEPILFE:yoy_pct"
+                ],
+                "range": [
+                  "#2C6FA6",
+                  "#8A2222"
+                ]
+              }
+            },
+            "opacity": {
+              "condition": {
+                "param": "hover",
+                "empty": false,
+                "value": 1
+              },
+              "value": 0
+            }
+          }
+        },
+        {
+          "name": "hover",
+          "transform": [
+            {
+              "filter": "(datum.key === \"PCEPI:yoy_pct\" || datum.key === \"PCEPILFE:yoy_pct\") && isValid(datum.value)"
+            },
+            {
+              "calculate": "((((abs((datum.value * 1.0)) * 4) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 10) + floor(abs((datum.value * 1.0)) * 10) % 2) / 10 : toNumber(format(abs((datum.value * 1.0)), '.1f'))) == 0 ? '' : (datum.value * 1.0) < 0 ? \"−\" : \"\") + \"\" + format((((abs((datum.value * 1.0)) * 4) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 10) + floor(abs((datum.value * 1.0)) * 10) % 2) / 10 : toNumber(format(abs((datum.value * 1.0)), '.1f'))), ',.1f') + \"%\"",
+              "as": "econviz_value"
+            },
+            {
+              "pivot": "key",
+              "value": "econviz_value",
+              "groupby": [
+                "date"
+              ],
+              "op": "min"
+            },
+            {
+              "window": [
+                {
+                  "op": "lag",
+                  "field": "date",
+                  "as": "econviz_prev"
+                },
+                {
+                  "op": "lead",
+                  "field": "date",
+                  "as": "econviz_next"
+                }
+              ],
+              "sort": [
+                {
+                  "field": "date",
+                  "order": "ascending"
+                }
+              ]
+            },
+            {
+              "calculate": "clamp(isValid(datum.econviz_prev) ? (time(datum.econviz_prev) + time(datum.date)) / 2 : 1477958400000, 1477958400000, 1790812800000)",
+              "as": "econviz_x0"
+            },
+            {
+              "calculate": "clamp(isValid(datum.econviz_next) ? (time(datum.date) + time(datum.econviz_next)) / 2 : 1790812800000, 1477958400000, 1790812800000)",
+              "as": "econviz_x1"
+            },
+            {
+              "calculate": "utcFormat(toDate(datum.date), '%b %Y')",
+              "as": "econviz_period"
+            }
+          ],
+          "params": [
+            {
+              "name": "hover",
+              "select": {
+                "type": "point",
+                "fields": [
+                  "date"
+                ],
+                "on": "pointerover",
+                "clear": "pointerout"
+              }
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "fill": "transparent",
+            "strokeWidth": 0,
+            "clip": true,
+            "tooltip": {
+              "expr": "{'title': datum.econviz_period, \"PCE prices\": datum[\"PCEPI:yoy_pct\"], \"Core PCE prices\": datum[\"PCEPILFE:yoy_pct\"]}"
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "econviz_x0",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "x2": {
+              "field": "econviz_x1"
+            },
+            "y": {
+              "value": 0
+            },
+            "y2": {
+              "value": "height"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

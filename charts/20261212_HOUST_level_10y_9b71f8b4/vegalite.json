@@ -1,0 +1,548 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.json",
+  "usermeta": {
+    "econviz": {
+      "chart_id": "20261212_HOUST_level_10y_9b71f8b4"
+    }
+  },
+  "config": {
+    "font": "Inter, Helvetica, Arial, sans-serif",
+    "background": "#FFFFFF",
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Helvetica, Arial, sans-serif",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "color": "#111111",
+      "anchor": "start",
+      "subtitleFont": "Inter, Helvetica, Arial, sans-serif",
+      "subtitleFontSize": 12,
+      "subtitleColor": "#333333",
+      "subtitleFontWeight": 400,
+      "offset": 14,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelFont": "Inter, Helvetica, Arial, sans-serif",
+      "labelFontSize": 11,
+      "labelColor": "#333333",
+      "titleFont": "Inter, Helvetica, Arial, sans-serif",
+      "domainColor": "#8C8C8C",
+      "tickColor": "#8C8C8C",
+      "gridColor": "#E6E6E6",
+      "labelFlush": false
+    },
+    "axisX": {
+      "grid": false,
+      "labelAngle": 0,
+      "tickSize": 4,
+      "labelPadding": 4
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 6,
+      "tickCount": 6
+    },
+    "legend": {
+      "disable": true
+    },
+    "line": {
+      "strokeWidth": 2.0,
+      "strokeCap": "round",
+      "strokeJoin": "round"
+    },
+    "text": {
+      "font": "Inter, Helvetica, Arial, sans-serif"
+    }
+  },
+  "padding": {
+    "top": 18,
+    "left": 18,
+    "right": 18.0,
+    "bottom": 14.0
+  },
+  "title": {
+    "text": [
+      "Source: Census Bureau via FRED/ALFRED (HOUST, Housing starts). Latest revised data, vintage of 2026-11-18. Seasonally adjusted annual rate. Units: Thousands of Units.",
+      "Window: Nov 2016–Oct 2026 (default 10y).",
+      "Gray line: average since 2000, the mean of the plotted values from Jan 2000 to Oct 2026.",
+      "Shaded: pandemic shutdown and reopening, Mar 2020–Jun 2021.",
+      "As of 2026-12-12 10:38 UTC. Data checked 2026-12-05 12:04 UTC (loader run gh-47517674984-1). Chart 20261212_HOUST_level_10y_9b71f8b4."
+    ],
+    "orient": "bottom",
+    "anchor": "start",
+    "frame": "group",
+    "fontSize": 9.5,
+    "fontWeight": 400,
+    "color": "#5A5A5A",
+    "lineHeight": 12.83,
+    "offset": 16,
+    "font": "Inter, Helvetica, Arial, sans-serif"
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": [
+          "Housing starts: 1,309k in Oct 2026, from 1,191k in Sep 2026"
+        ],
+        "subtitle": [
+          "Thousands of Units. Seasonally adjusted annual rate."
+        ]
+      },
+      "width": 738.0,
+      "height": 362.77,
+      "data": {
+        "name": "plotted"
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"distortion:pandemic\""
+            },
+            {
+              "calculate": "toDate(datum.date)",
+              "as": "t"
+            },
+            {
+              "aggregate": [
+                {
+                  "op": "min",
+                  "field": "t",
+                  "as": "d0"
+                },
+                {
+                  "op": "max",
+                  "field": "t",
+                  "as": "d1"
+                }
+              ]
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "color": "#D9D9D9",
+            "opacity": 0.45
+          },
+          "encoding": {
+            "x": {
+              "field": "d0",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              }
+            },
+            "x2": {
+              "field": "d1"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"long_run_average:HOUST:level\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#6B6B6B",
+            "strokeWidth": 1.25,
+            "interpolate": "linear"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.0~f') + 'k'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"HOUST:level\""
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#0B2545",
+            "strokeWidth": 2.0,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.0~f') + 'k'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"HOUST:level\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#0B2545",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.0~f') + 'k'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"HOUST:level\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#0B2545",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.0~f') + 'k'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"long_run_average:HOUST:level\" && isValid(datum.label)"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#6B6B6B",
+            "fontSize": 10.5,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 14.9
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.0~f') + 'k'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "name": "hover_dots",
+          "transform": [
+            {
+              "filter": "(datum.key === \"HOUST:level\") && isValid(datum.value)"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 64,
+            "stroke": "#FFFFFF",
+            "strokeWidth": 1.5,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.0~f') + 'k'"
+              }
+            },
+            "color": {
+              "field": "key",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "HOUST:level"
+                ],
+                "range": [
+                  "#0B2545"
+                ]
+              }
+            },
+            "opacity": {
+              "condition": {
+                "param": "hover",
+                "empty": false,
+                "value": 1
+              },
+              "value": 0
+            }
+          }
+        },
+        {
+          "name": "hover",
+          "transform": [
+            {
+              "filter": "(datum.key === \"HOUST:level\") && isValid(datum.value)"
+            },
+            {
+              "calculate": "((((abs((datum.value * 1.0)) * 2) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 1) + floor(abs((datum.value * 1.0)) * 1) % 2) / 1 : toNumber(format(abs((datum.value * 1.0)), '.0f'))) == 0 ? '' : (datum.value * 1.0) < 0 ? \"−\" : \"\") + \"\" + format((((abs((datum.value * 1.0)) * 2) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 1) + floor(abs((datum.value * 1.0)) * 1) % 2) / 1 : toNumber(format(abs((datum.value * 1.0)), '.0f'))), ',.0f') + \"k\"",
+              "as": "econviz_value"
+            },
+            {
+              "pivot": "key",
+              "value": "econviz_value",
+              "groupby": [
+                "date"
+              ],
+              "op": "min"
+            },
+            {
+              "window": [
+                {
+                  "op": "lag",
+                  "field": "date",
+                  "as": "econviz_prev"
+                },
+                {
+                  "op": "lead",
+                  "field": "date",
+                  "as": "econviz_next"
+                }
+              ],
+              "sort": [
+                {
+                  "field": "date",
+                  "order": "ascending"
+                }
+              ]
+            },
+            {
+              "calculate": "clamp(isValid(datum.econviz_prev) ? (time(datum.econviz_prev) + time(datum.date)) / 2 : 1477958400000, 1477958400000, 1790812800000)",
+              "as": "econviz_x0"
+            },
+            {
+              "calculate": "clamp(isValid(datum.econviz_next) ? (time(datum.date) + time(datum.econviz_next)) / 2 : 1790812800000, 1477958400000, 1790812800000)",
+              "as": "econviz_x1"
+            },
+            {
+              "calculate": "utcFormat(toDate(datum.date), '%b %Y')",
+              "as": "econviz_period"
+            }
+          ],
+          "params": [
+            {
+              "name": "hover",
+              "select": {
+                "type": "point",
+                "fields": [
+                  "date"
+                ],
+                "on": "pointerover",
+                "clear": "pointerout"
+              }
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "fill": "transparent",
+            "strokeWidth": 0,
+            "clip": true,
+            "tooltip": {
+              "expr": "{'title': datum.econviz_period, \"Housing starts\": datum[\"HOUST:level\"]}"
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "econviz_x0",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": [
+                  1477958400000,
+                  1790812800000
+                ]
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": 5
+              }
+            },
+            "x2": {
+              "field": "econviz_x1"
+            },
+            "y": {
+              "value": 0
+            },
+            "y2": {
+              "value": "height"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

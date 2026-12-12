@@ -1,0 +1,70 @@
+{
+  "spec_version": "0.1",
+  "request": "Unemployment rate",
+  "series": [
+    {
+      "series_id": "UNRATE",
+      "transform": "level",
+      "name": "Unemployment rate"
+    }
+  ],
+  "output": {
+    "formats": [
+      "svg",
+      "png"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "chart_type": "line",
+  "window": {
+    "preset": "10y"
+  },
+  "context": [
+    "long_run_average",
+    "recession_shading"
+  ],
+  "title": {
+    "template": "latest_and_change"
+  },
+  "vintage": "latest",
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "level",
+      "reason": "request named no transform; recipe default for UNRATE"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe default for UNRATE"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "10y"
+      },
+      "reason": "recipe default for UNRATE"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "long_run_average",
+        "recession_shading"
+      ],
+      "reason": "recipe default for UNRATE"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for UNRATE"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261212_UNRATE_level_10y_ed021c80",
+  "as_of": "2026-12-12T10:38:40Z",
+  "db_current_through": "2026-12-05T12:04:36Z",
+  "loader_run_id": "gh-47517674984-1-20261205T120423472865Z",
+  "builder_version": "07e9ba527d62",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Unemployment rate",
+  "series": [
+    {
+      "series_id": "UNRATE",
+      "name": "Unemployment rate",
+      "source": "BLS via FRED/ALFRED",
+      "title": "Unemployment Rate",
+      "release_date": "2026-12-04",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Percent",
+      "transform": "level",
+      "transform_label": "Percent",
+      "frequency": "M",
+      "shift": null,
+      "color": "#0B2545",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "level"
+  ],
+  "window": [
+    "2016-12-01",
+    "2026-11-01"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "UNRATE:level",
+        "series_id": "UNRATE",
+        "period": "2026-11-01",
+        "value": 4.0,
+        "display": "4.0%",
+        "label": "Unemployment rate"
+      }
+    ],
+    "prior": [
+      {
+        "key": "UNRATE:level",
+        "series_id": "UNRATE",
+        "period": "2026-10-01",
+        "value": 4.1,
+        "display": "4.1%",
+        "label": "Unemployment rate"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": [
+      {
+        "key": "long_run_average",
+        "series_id": "UNRATE",
+        "period": null,
+        "value": 5.595342,
+        "display": "5.6%",
+        "label": "Average since 2000",
+        "from": "2000-01-01",
+        "to": "2026-11-01"
+      }
+    ]
+  },
+  "flags": [
+    "context_unavailable:recession_shading",
+    "distortion_in_window:pandemic",
+    "gap_in_window:UNRATE",
+    "known_gap:shutdown_2025_10"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series/0/transform",
+      "value": "level",
+      "reason": "request named no transform; recipe default for UNRATE"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe default for UNRATE"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "10y"
+      },
+      "reason": "recipe default for UNRATE"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "long_run_average",
+        "recession_shading"
+      ],
+      "reason": "recipe default for UNRATE"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for UNRATE"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "UNRATE": "open"
+        },
+        "license_reasons": {
+          "UNRATE": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Unemployment rate: 4.0% in Nov 2026, from 4.1% in Oct 2026",
+  "subtitle": "Percent. Seasonally adjusted.",
+  "footer": [
+    "Source: BLS via FRED/ALFRED (UNRATE, Unemployment rate). Latest revised data, vintage of 2026-12-04. Seasonally adjusted. Units: Percent.",
+    "Window: Dec 2016–Nov 2026 (default 10y).",
+    "Not shown: Unemployment rate values for Oct 2025: UNRATE has no value for Oct 2025, not published because of the October 2025 federal government shutdown.",
+    "Gray line: average since 2000, the mean of the plotted values from Jan 2000 to Nov 2026.",
+    "Shaded: pandemic shutdown and reopening, Mar 2020–Jun 2021.",
+    "As of 2026-12-12 10:38 UTC. Data checked 2026-12-05 12:04 UTC (loader run gh-47517674984-1). Chart 20261212_UNRATE_level_10y_ed021c80."
+  ],
+  "files": {
+    "chart.png": "6dbbe8bdc1caf367dba227f88d293d34975de5f58511a2ff031288f27b1f071f",
+    "chart.svg": "d60e19b2398938ae539ff8ab8160890e2c5919f3168a094890c5016c773eae0f",
+    "chartspec.json": "87a1af9fc9eae923fc28159b3427fcb5c2c79048d867f9ee25d840dcc187de02",
+    "data.csv": "71e755f05d064a19a75d7c329f53580fd858f995a71e0dd1d2e14e09d9187c0f",
+    "vegalite.json": "b015b646e7df8cdc0c2a50cfe9b40d8d5ff1a5d7f1231173ce986185a3b733d0"
+  }
+}

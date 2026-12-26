@@ -1,0 +1,1015 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.json",
+  "usermeta": {
+    "econviz": {
+      "chart_id": "20261226_DGS2-DGS10_level_5y_2e68f71c",
+      "view": {
+        "param": "econviz_view",
+        "opening": "5y",
+        "ranges": [
+          {
+            "id": "1y",
+            "label": "1Y",
+            "domain": [
+              1766448000000,
+              1797897600000
+            ]
+          },
+          {
+            "id": "3y",
+            "label": "3Y",
+            "domain": [
+              1703289600000,
+              1797897600000
+            ]
+          },
+          {
+            "id": "5y",
+            "label": "5Y",
+            "domain": [
+              1640217600000,
+              1797897600000
+            ]
+          },
+          {
+            "id": "all",
+            "label": "All",
+            "domain": [
+              -252374400000,
+              1797897600000
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "econviz_drag",
+      "value": null,
+      "on": [
+        {
+          "events": "@hover_marks:pointerdown[event.pointerType !== 'touch']",
+          "update": "{x: x(), w: group().width, v: econviz_view}"
+        }
+      ]
+    },
+    {
+      "name": "econviz_gesture",
+      "value": null,
+      "on": [
+        {
+          "events": "[@hover_marks:pointerdown[event.pointerType !== 'touch'], window:pointerup] > window:pointermove!",
+          "update": "{t: econviz_drag.v[0] - (x() - econviz_drag.x) / econviz_drag.w * (econviz_drag.v[1] - econviz_drag.v[0]), p: 0, s: econviz_drag.v[1] - econviz_drag.v[0]}"
+        },
+        {
+          "events": "@hover_marks:wheel![event.ctrlKey || event.metaKey]",
+          "update": "{t: econviz_view[0] + x(group()) / group().width * (econviz_view[1] - econviz_view[0]), p: x(group()) / group().width, s: (econviz_view[1] - econviz_view[0]) * pow(1.001, event.deltaY * pow(16, event.deltaMode))}"
+        },
+        {
+          "events": "@hover_marks:dblclick",
+          "update": "{t: 1640217600000, p: 0, s: 157680000000}"
+        }
+      ]
+    },
+    {
+      "name": "econviz_view",
+      "value": [
+        1640217600000,
+        1797897600000
+      ],
+      "on": [
+        {
+          "events": {
+            "signal": "econviz_gesture"
+          },
+          "update": "[clamp(econviz_gesture.t - econviz_gesture.p * clamp(econviz_gesture.s, 31449600000, 2050272000000), -252374400000, 1797897600000 - clamp(econviz_gesture.s, 31449600000, 2050272000000)), clamp(econviz_gesture.t - econviz_gesture.p * clamp(econviz_gesture.s, 31449600000, 2050272000000), -252374400000, 1797897600000 - clamp(econviz_gesture.s, 31449600000, 2050272000000)) + clamp(econviz_gesture.s, 31449600000, 2050272000000)]"
+        }
+      ]
+    }
+  ],
+  "config": {
+    "font": "Inter, Helvetica, Arial, sans-serif",
+    "background": "#FFFFFF",
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Helvetica, Arial, sans-serif",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "color": "#111111",
+      "anchor": "start",
+      "subtitleFont": "Inter, Helvetica, Arial, sans-serif",
+      "subtitleFontSize": 12,
+      "subtitleColor": "#333333",
+      "subtitleFontWeight": 400,
+      "offset": 14,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelFont": "Inter, Helvetica, Arial, sans-serif",
+      "labelFontSize": 11,
+      "labelColor": "#333333",
+      "titleFont": "Inter, Helvetica, Arial, sans-serif",
+      "domainColor": "#8C8C8C",
+      "tickColor": "#8C8C8C",
+      "gridColor": "#E6E6E6",
+      "labelFlush": false
+    },
+    "axisX": {
+      "grid": false,
+      "labelAngle": 0,
+      "tickSize": 4,
+      "labelPadding": 4
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 6,
+      "tickCount": 6
+    },
+    "legend": {
+      "disable": true
+    },
+    "line": {
+      "strokeWidth": 2.5,
+      "strokeCap": "round",
+      "strokeJoin": "round"
+    },
+    "text": {
+      "font": "Inter, Helvetica, Arial, sans-serif"
+    }
+  },
+  "padding": {
+    "top": 18,
+    "left": 18,
+    "right": 18.0,
+    "bottom": 14.0
+  },
+  "title": {
+    "text": [
+      "Source: Federal Reserve Board (H.15) via FRED/ALFRED (DGS2, 2-year Treasury yield; DGS10, 10-year Treasury yield). Latest revised data, vintage of 2026-12-23. Not seasonally adjusted. Units:",
+      "Percent.",
+      "Window: 23 Dec 2021–22 Dec 2026 (default 5y).",
+      "Shaded band: Fed funds target range set by the FOMC (econ_releases fed_funds_target).",
+      "As of 2026-12-26 04:24 UTC. Data checked 2026-12-23 22:11 UTC (loader run gh-51449998236-1,gh-51855376969-1). Chart 20261226_DGS2-DGS10_level_5y_2e68f71c."
+    ],
+    "orient": "bottom",
+    "anchor": "start",
+    "frame": "group",
+    "fontSize": 9.5,
+    "fontWeight": 400,
+    "color": "#5A5A5A",
+    "lineHeight": 12.83,
+    "offset": 16,
+    "font": "Inter, Helvetica, Arial, sans-serif"
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": [
+          "2-year 4.85%, 10-year 5.02% on 22 Dec 2026"
+        ],
+        "subtitle": [
+          "Percent. Not seasonally adjusted."
+        ]
+      },
+      "width": 779.0,
+      "height": 361.77,
+      "data": {
+        "name": "plotted"
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\""
+            },
+            {
+              "window": [
+                {
+                  "op": "lag",
+                  "field": "value",
+                  "as": "econviz_was"
+                },
+                {
+                  "op": "lag",
+                  "field": "value2",
+                  "as": "econviz_was2"
+                }
+              ],
+              "sort": [
+                {
+                  "field": "date",
+                  "order": "ascending"
+                }
+              ]
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "joinaggregate": [
+                {
+                  "op": "min",
+                  "field": "date",
+                  "as": "econviz_first"
+                },
+                {
+                  "op": "max",
+                  "field": "date",
+                  "as": "econviz_last"
+                }
+              ]
+            },
+            {
+              "filter": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) || datum.value !== datum.econviz_was || datum.value2 !== datum.econviz_was2 || time(datum.date) === time(datum.econviz_first) || time(datum.date) === time(datum.econviz_last)"
+            },
+            {
+              "fold": [
+                "value"
+              ],
+              "as": [
+                "econviz_fold",
+                "econviz_fold_value"
+              ]
+            }
+          ],
+          "mark": {
+            "type": "area",
+            "color": "#D9D9D9",
+            "opacity": 0.75,
+            "interpolate": "step-after"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "y2": {
+              "field": "value2"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\""
+            },
+            {
+              "window": [
+                {
+                  "op": "lag",
+                  "field": "value",
+                  "as": "econviz_was"
+                },
+                {
+                  "op": "lag",
+                  "field": "value2",
+                  "as": "econviz_was2"
+                }
+              ],
+              "sort": [
+                {
+                  "field": "date",
+                  "order": "ascending"
+                }
+              ]
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "joinaggregate": [
+                {
+                  "op": "min",
+                  "field": "date",
+                  "as": "econviz_first"
+                },
+                {
+                  "op": "max",
+                  "field": "date",
+                  "as": "econviz_last"
+                }
+              ]
+            },
+            {
+              "filter": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) || datum.value !== datum.econviz_was || datum.value2 !== datum.econviz_was2 || time(datum.date) === time(datum.econviz_first) || time(datum.date) === time(datum.econviz_last)"
+            },
+            {
+              "fold": [
+                "value"
+              ],
+              "as": [
+                "econviz_fold",
+                "econviz_fold_value"
+              ]
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#9A9A9A",
+            "strokeWidth": 0.75,
+            "interpolate": "step-after"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\""
+            },
+            {
+              "window": [
+                {
+                  "op": "lag",
+                  "field": "value",
+                  "as": "econviz_was"
+                },
+                {
+                  "op": "lag",
+                  "field": "value2",
+                  "as": "econviz_was2"
+                }
+              ],
+              "sort": [
+                {
+                  "field": "date",
+                  "order": "ascending"
+                }
+              ]
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "joinaggregate": [
+                {
+                  "op": "min",
+                  "field": "date",
+                  "as": "econviz_first"
+                },
+                {
+                  "op": "max",
+                  "field": "date",
+                  "as": "econviz_last"
+                }
+              ]
+            },
+            {
+              "filter": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) || datum.value !== datum.econviz_was || datum.value2 !== datum.econviz_was2 || time(datum.date) === time(datum.econviz_first) || time(datum.date) === time(datum.econviz_last)"
+            },
+            {
+              "fold": [
+                "value"
+              ],
+              "as": [
+                "econviz_fold",
+                "econviz_fold_value"
+              ]
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#9A9A9A",
+            "strokeWidth": 0.75,
+            "interpolate": "step-after"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value2",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS2:level\""
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "fold": [
+                "value"
+              ],
+              "as": [
+                "econviz_fold",
+                "econviz_fold_value"
+              ]
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#8F95A0",
+            "strokeWidth": 2.5,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS2:level\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#8F95A0",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS10:level\""
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "fold": [
+                "value"
+              ],
+              "as": [
+                "econviz_fold",
+                "econviz_fold_value"
+              ]
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#D93A12",
+            "strokeWidth": 2.5,
+            "opacity": 1.0,
+            "interpolate": "linear",
+            "invalid": "break-paths-show-domains"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS10:level\" && datum.isolated == 1"
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 22,
+            "color": "#D93A12",
+            "opacity": 1.0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS2:level\" && isValid(datum.label)"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#8F95A0",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 4.8
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"DGS10:level\" && isValid(datum.label)"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#D93A12",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"fed_target\" && isValid(datum.label)"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#6B6B6B",
+            "fontSize": 10.5,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 7,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value2",
+              "type": "quantitative",
+              "scale": {
+                "zero": false,
+                "nice": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.2~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "name": "hover_dots",
+          "transform": [
+            {
+              "filter": "(datum.key === \"DGS2:level\" || datum.key === \"DGS10:level\") && isValid(datum.value)"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "filter": {
+                "param": "hover",
+                "empty": false
+              }
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 64,
+            "stroke": "#FFFFFF",
+            "strokeWidth": 1.5,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "value": {
+                "expr": "scale('concat_0_y', datum.value)"
+              }
+            },
+            "color": {
+              "field": "key",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "DGS2:level",
+                  "DGS10:level"
+                ],
+                "range": [
+                  "#8F95A0",
+                  "#D93A12"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "hover",
+          "transform": [
+            {
+              "filter": "(datum.key === \"DGS2:level\" || datum.key === \"DGS10:level\") && isValid(datum.value)"
+            },
+            {
+              "calculate": "((((abs((datum.value * 1.0)) * 8) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 100) + floor(abs((datum.value * 1.0)) * 100) % 2) / 100 : toNumber(format(abs((datum.value * 1.0)), '.2f'))) == 0 ? '' : (datum.value * 1.0) < 0 ? \"−\" : \"\") + \"\" + format((((abs((datum.value * 1.0)) * 8) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 100) + floor(abs((datum.value * 1.0)) * 100) % 2) / 100 : toNumber(format(abs((datum.value * 1.0)), '.2f'))), ',.2f') + \"%\"",
+              "as": "econviz_value"
+            },
+            {
+              "pivot": "key",
+              "value": "econviz_value",
+              "groupby": [
+                "date"
+              ],
+              "op": "min"
+            },
+            {
+              "calculate": "utcFormat(toDate(datum.date), '%-d %b %Y')",
+              "as": "econviz_period"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) <= econviz_view[1]"
+            },
+            {
+              "window": [
+                {
+                  "op": "lag",
+                  "field": "date",
+                  "as": "econviz_prev"
+                },
+                {
+                  "op": "lead",
+                  "field": "date",
+                  "as": "econviz_next"
+                }
+              ],
+              "sort": [
+                {
+                  "field": "date",
+                  "order": "ascending"
+                }
+              ]
+            },
+            {
+              "calculate": "clamp(isValid(datum.econviz_prev) ? (time(datum.econviz_prev) + time(datum.date)) / 2 : econviz_view[0], econviz_view[0], econviz_view[1])",
+              "as": "econviz_x0"
+            },
+            {
+              "calculate": "clamp(isValid(datum.econviz_next) ? (time(datum.date) + time(datum.econviz_next)) / 2 : econviz_view[1], econviz_view[0], econviz_view[1])",
+              "as": "econviz_x1"
+            }
+          ],
+          "params": [
+            {
+              "name": "hover",
+              "select": {
+                "type": "point",
+                "fields": [
+                  "date"
+                ],
+                "on": "pointerover",
+                "clear": "pointerout"
+              }
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "fill": "transparent",
+            "strokeWidth": 0,
+            "tooltip": {
+              "expr": "{'title': datum.econviz_period, \"2-year\": datum[\"DGS2:level\"], \"10-year\": datum[\"DGS10:level\"]}"
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "econviz_x0",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? 5 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1640217600000 && econviz_view[1] === 1797897600000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "x2": {
+              "field": "econviz_x1"
+            },
+            "y": {
+              "value": 0
+            },
+            "y2": {
+              "value": "height"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

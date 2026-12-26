@@ -1,0 +1,226 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261226_DGS2-DGS10_level_5y_2e68f71c",
+  "as_of": "2026-12-26T04:24:22Z",
+  "db_current_through": "2026-12-23T22:11:23Z",
+  "loader_run_id": "gh-51449998236-1-20261223T221026158825Z,gh-51855376969-1-20261225T221012219685Z",
+  "builder_version": "a5f92fdfe9af",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "2- and 10-year Treasury yields with the Fed target",
+  "series": [
+    {
+      "series_id": "DGS2",
+      "name": "2-year",
+      "source": "Federal Reserve Board (H.15) via FRED/ALFRED",
+      "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis",
+      "release_date": "2026-12-23",
+      "vintage": "latest",
+      "seasonal_adjustment": "NSA",
+      "units": "Percent",
+      "transform": "level",
+      "transform_label": "Percent",
+      "frequency": "D",
+      "shift": null,
+      "color": "#8F95A0",
+      "license": "open"
+    },
+    {
+      "series_id": "DGS10",
+      "name": "10-year",
+      "source": "Federal Reserve Board (H.15) via FRED/ALFRED",
+      "title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
+      "release_date": "2026-12-23",
+      "vintage": "latest",
+      "seasonal_adjustment": "NSA",
+      "units": "Percent",
+      "transform": "level",
+      "transform_label": "Percent",
+      "frequency": "D",
+      "shift": null,
+      "color": "#D93A12",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "level"
+  ],
+  "window": [
+    "2021-12-23",
+    "2026-12-22"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "DGS2:level",
+        "series_id": "DGS2",
+        "period": "2026-12-22",
+        "value": 4.85,
+        "display": "4.85%",
+        "label": "2-year"
+      },
+      {
+        "key": "DGS10:level",
+        "series_id": "DGS10",
+        "period": "2026-12-22",
+        "value": 5.02,
+        "display": "5.02%",
+        "label": "10-year"
+      }
+    ],
+    "prior": [
+      {
+        "key": "DGS2:level",
+        "series_id": "DGS2",
+        "period": "2026-12-21",
+        "value": 4.86,
+        "display": "4.86%",
+        "label": "2-year"
+      },
+      {
+        "key": "DGS10:level",
+        "series_id": "DGS10",
+        "period": "2026-12-21",
+        "value": 5.02,
+        "display": "5.02%",
+        "label": "10-year"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": [
+      {
+        "key": "fed_target",
+        "series_id": null,
+        "period": "2026-12-22",
+        "value": 4.25,
+        "value_low": 4.0,
+        "display": "4.00–4.25%",
+        "label": "Fed funds target range"
+      }
+    ]
+  },
+  "flags": [],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series",
+      "value": [
+        "DGS2",
+        "DGS10"
+      ],
+      "reason": "from recipe treasury_yields"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe treasury_yields"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "5y"
+      },
+      "reason": "recipe treasury_yields"
+    },
+    {
+      "choice": "context",
+      "value": [
+        "fed_target"
+      ],
+      "reason": "recipe treasury_yields"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_each"
+      },
+      "reason": "recipe treasury_yields"
+    }
+  ],
+  "validation": {
+    "status": "pass",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": 12.3,
+          "normal_dE": 87.7,
+          "protan_dE": 56.6,
+          "deutan_dE": 66.5,
+          "tritan_dE": 93.6
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "DGS2": "open",
+          "DGS10": "open"
+        },
+        "license_reasons": {
+          "DGS2": "US federal government data, public domain; attribution given in the footer",
+          "DGS10": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "2-year 4.85%, 10-year 5.02% on 22 Dec 2026",
+  "subtitle": "Percent. Not seasonally adjusted.",
+  "footer": [
+    "Source: Federal Reserve Board (H.15) via FRED/ALFRED (DGS2, 2-year Treasury yield; DGS10, 10-year Treasury yield). Latest revised data, vintage of 2026-12-23. Not seasonally adjusted. Units: Percent.",
+    "Window: 23 Dec 2021–22 Dec 2026 (default 5y).",
+    "Shaded band: Fed funds target range set by the FOMC (econ_releases fed_funds_target).",
+    "As of 2026-12-26 04:24 UTC. Data checked 2026-12-23 22:11 UTC (loader run gh-51449998236-1,gh-51855376969-1). Chart 20261226_DGS2-DGS10_level_5y_2e68f71c."
+  ],
+  "files": {
+    "chart.png": "08df6bb094c2b1c7e78c137c7ce306c71ead9ffdc458ee5c268bf7e59b1e539e",
+    "chart.svg": "a1b73b4ada8782c4aa83bd7848baed18b6a1dcdf7e99a45021597e2b6c60368a",
+    "chartspec.json": "94bbbc5ad1e727365278602e9b859a5337cc2181aa2ce9df26c91aedccacaa03",
+    "data.csv": "20564e10296a1787263023357d4cc07e9504351e8edb4bf6590fe12998f10d1f",
+    "vegalite.json": "0f5b64a360f0de507ca6dd6e16d874c0a909e5141a957070deb7ec2896755544"
+  }
+}

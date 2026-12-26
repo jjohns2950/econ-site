@@ -1,0 +1,45 @@
+{
+  "spec_version": "0.1",
+  "request": "Core CPI inflation over 3, 6 and 12 months, for the Inflation page",
+  "chart_type": "line",
+  "series": [
+    {
+      "series_id": "CPILFESL",
+      "transform": "ann_3m_pct",
+      "name": "3-month rate"
+    },
+    {
+      "series_id": "CPILFESL",
+      "transform": "ann_6m_pct",
+      "name": "6-month rate"
+    },
+    {
+      "series_id": "CPILFESL",
+      "transform": "yoy_pct",
+      "name": "12-month rate"
+    }
+  ],
+  "window": {
+    "preset": "5y"
+  },
+  "context": [],
+  "title": {
+    "template": "pace"
+  },
+  "output": {
+    "formats": [
+      "svg",
+      "png"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "vintage": "latest",
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    }
+  ]
+}

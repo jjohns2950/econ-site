@@ -1,0 +1,1868 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's driving PCE | Economic Releases</title>
+<meta name="description" content="How many percentage points each component adds to or takes from US PCE inflation, over 1, 3, 6 and 12 months.">
+<link rel="preload" href="../../../assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/site.css?v=b2e7dec138">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181D'/%3E%3Cpath d='M6 22h6v-6h6v-7h8' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../assets/components.css?v=b2e7dec138"><link rel="alternate" type="application/atom+xml" title="Economic Releases" href="https://jjohns2950.github.io/econ-site/feed.xml"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="frame masthead-inner">
+    <a class="wordmark" href="../../../">Economic Releases</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../../../analyses/">Analyses</a></li>
+        <li><a href="../../../charts/">Charts</a></li>
+<li><a href="../../../inflation/" aria-current="page">Inflation</a></li><li><a href="../../../forecasts/core-cpi/">Forecasts</a></li>        <li><a href="../../../about/">About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="frame">
+<nav class="pc-crumbs" aria-label="Where you are">
+<a href="../../../inflation/">Inflation</a><span aria-hidden="true">/</span>  <a href="../../../inflation/pce/">PCE</a><span aria-hidden="true">/</span>
+</nav>
+<header class="pc-head">
+  <h1>What's driving PCE</h1>
+  <p id="pd-lead">How much each component adds to or takes from PCE inflation, in percentage points. 12 months to Nov 2026.</p>
+</header>
+
+<div class="chips pd-spans" role="group" aria-label="Period" hidden>
+<button class="chip" type="button" data-span="1" aria-pressed="false">1 month</button><button class="chip" type="button" data-span="3" aria-pressed="false">3 months</button><button class="chip" type="button" data-span="6" aria-pressed="false">6 months</button><button class="chip" type="button" data-span="12" aria-pressed="true">12 months</button></div>
+
+<section aria-label="The parts of PCE inflation">
+  <div class="pd-sum">
+    <div class="pd-part pd-all"><h2>PCE</h2><p class="pd-value"><span>3.75</span><small>%</small></p><p class="pd-what">The rate the other five add up to</p><svg role="img" aria-label="PCE inflation, each month since Jan 2022"></svg></div>
+    <div class="pd-part"><h2>Energy</h2><p class="pd-value"><span>0.55</span><small>pp</small></p><p class="pd-what">Gasoline, fuel oil, electricity and gas</p><svg role="img" aria-label="Points Energy added, each month since Jan 2022"></svg></div>
+    <div class="pd-part"><h2>Food</h2><p class="pd-value"><span>0.17</span><small>pp</small></p><p class="pd-what">Food and drink bought to eat at home</p><svg role="img" aria-label="Points Food added, each month since Jan 2022"></svg></div>
+    <div class="pd-part"><h2>Core goods</h2><p class="pd-value"><span>0.52</span><small>pp</small></p><p class="pd-what">Goods other than food and energy</p><svg role="img" aria-label="Points Core goods added, each month since Jan 2022"></svg></div>
+    <div class="pd-part"><h2>Housing</h2><p class="pd-value"><span>0.54</span><small>pp</small></p><p class="pd-what">Rent, and what owners would pay in rent</p><svg role="img" aria-label="Points Housing added, each month since Jan 2022"></svg></div>
+    <div class="pd-part"><h2>Services ex housing</h2><p class="pd-value"><span>1.99</span><small>pp</small></p><p class="pd-what">Leaves out energy services too</p><svg role="img" aria-label="Points Services ex housing added, each month since Jan 2022"></svg></div>
+  </div>
+  <p class="pc-read" id="pd-read" aria-live="off"></p>
+  <script type="application/json" id="pd-data">{"months": ["2022-01", "2022-02", "2022-03", "2022-04", "2022-05", "2022-06", "2022-07", "2022-08", "2022-09", "2022-10", "2022-11", "2022-12", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "parts": [{"h": {"1": [0.526, 0.614, 0.931, 0.23, 0.622, 0.963, 0.118, 0.235, 0.328, 0.507, 0.271, 0.128, 0.478, 0.275, 0.251, 0.269, 0.203, 0.234, 0.134, 0.309, 0.38, 0.127, 0.065, 0.102, 0.366, 0.333, 0.391, 0.159, 0.065, 0.109, 0.16, 0.154, 0.206, 0.271, 0.148, 0.255, 0.351, 0.277, 0.079, 0.234, 0.194, 0.255, 0.139, 0.255, 0.292, 0.148, 0.2, 0.32, 0.304, 0.348, 0.628, 0.436, 0.435, -0.103, 0.065, 0.338, 0.526, 0.337, 0.056], "12": [6.235, 6.51, 6.92, 6.634, 6.785, 7.218, 6.86, 6.683, 6.693, 6.506, 6.09, 5.606, 5.556, 5.2, 4.491, 4.532, 4.097, 3.346, 3.361, 3.438, 3.492, 3.1, 2.889, 2.862, 2.748, 2.807, 2.952, 2.839, 2.697, 2.57, 2.596, 2.437, 2.259, 2.406, 2.491, 2.648, 2.632, 2.575, 2.255, 2.331, 2.463, 2.612, 2.591, 2.694, 2.783, 2.657, 2.71, 2.777, 2.728, 2.801, 3.365, 3.574, 3.823, 3.453, 3.377, 3.463, 3.704, 3.899, 3.75], "3": [7.341, 7.129, 8.604, 7.329, 7.361, 7.498, 7.021, 5.384, 2.757, 4.363, 4.511, 3.681, 3.561, 3.579, 4.089, 3.227, 2.929, 2.86, 2.305, 2.741, 3.34, 3.311, 2.308, 1.181, 2.153, 3.252, 4.452, 3.592, 2.489, 1.342, 1.343, 1.703, 2.096, 2.549, 2.526, 2.728, 3.058, 3.59, 2.863, 2.381, 2.045, 2.764, 2.377, 2.623, 2.778, 2.816, 2.59, 2.704, 3.343, 3.956, 5.238, 5.794, 6.164, 3.113, 1.598, 1.206, 3.778, 4.911, 3.734], "6": [6.546, 7.0, 8.31, 7.335, 7.245, 8.05, 7.174, 6.368, 5.101, 5.683, 4.947, 3.218, 3.961, 4.044, 3.885, 3.394, 3.254, 3.473, 2.765, 2.835, 3.1, 2.807, 2.525, 2.255, 2.73, 2.779, 2.803, 2.87, 2.87, 2.885, 2.462, 2.095, 1.718, 1.945, 2.114, 2.411, 2.804, 3.056, 2.795, 2.719, 2.814, 2.813, 2.379, 2.334, 2.771, 2.596, 2.607, 2.741, 3.079, 3.271, 3.963, 4.561, 5.054, 4.17, 3.675, 3.656, 3.445, 3.242, 2.462]}, "name": "PCE"}, {"h": {"1": [0.045, 0.093, 0.491, -0.133, 0.229, 0.346, -0.268, -0.27, -0.076, 0.11, -0.023, -0.202, 0.089, -0.051, -0.086, -0.026, -0.103, 0.019, -0.005, 0.189, 0.084, -0.096, -0.078, -0.025, -0.028, 0.047, 0.075, -0.014, -0.051, -0.085, -0.001, -0.036, -0.047, 0.002, 0.003, 0.089, 0.041, -0.005, -0.052, -0.026, -0.027, 0.014, -0.022, 0.027, 0.055, -0.009, 0.062, 0.01, -0.064, 0.029, 0.41, 0.153, 0.159, -0.238, -0.056, 0.088, 0.212, 0.03, -0.19], "12": [1.029, 1.005, 1.343, 1.239, 1.429, 1.721, 1.378, 1.012, 0.851, 0.803, 0.616, 0.329, 0.376, 0.228, -0.351, -0.245, -0.578, -0.896, -0.632, -0.166, -0.003, -0.211, -0.269, -0.092, -0.209, -0.109, 0.055, 0.067, 0.117, 0.01, 0.015, -0.21, -0.342, -0.244, -0.163, -0.046, 0.024, -0.027, -0.156, -0.169, -0.145, -0.046, -0.067, -0.003, 0.1, 0.089, 0.149, 0.07, -0.036, -0.002, 0.472, 0.655, 0.845, 0.583, 0.546, 0.609, 0.771, 0.809, 0.548], "3": [1.13, 0.858, 2.622, 1.858, 2.42, 1.83, 1.249, -0.808, -2.483, -0.954, 0.049, -0.473, -0.553, -0.669, -0.202, -0.665, -0.873, -0.446, -0.36, 0.822, 1.089, 0.718, -0.364, -0.799, -0.53, -0.026, 0.384, 0.441, 0.042, -0.603, -0.551, -0.491, -0.339, -0.329, -0.171, 0.381, 0.541, 0.508, -0.066, -0.337, -0.424, -0.159, -0.14, 0.078, 0.245, 0.297, 0.438, 0.256, 0.031, -0.102, 1.542, 2.433, 2.968, 0.298, -0.546, -0.826, 0.995, 1.348, 0.203], "6": [1.202, 1.244, 2.12, 1.497, 1.645, 2.223, 1.551, 0.787, -0.365, 0.133, -0.376, -1.475, -0.753, -0.313, -0.337, -0.61, -0.772, -0.325, -0.512, -0.022, 0.323, 0.18, 0.226, 0.138, 0.09, -0.195, -0.21, -0.045, 0.008, -0.115, -0.06, -0.225, -0.471, -0.44, -0.331, 0.021, 0.107, 0.169, 0.157, 0.1, 0.039, -0.112, -0.238, -0.173, 0.044, 0.079, 0.259, 0.251, 0.164, 0.168, 0.896, 1.23, 1.433, 0.914, 0.924, 1.043, 0.647, 0.396, -0.312]}, "name": "Energy"}, {"h": {"1": [0.058, 0.102, 0.097, 0.082, 0.094, 0.084, 0.098, 0.058, 0.04, 0.047, 0.042, 0.03, 0.024, 0.021, -0.015, 0.012, 0.013, -0.001, 0.017, 0.012, 0.006, 0.026, -0.007, 0.003, 0.022, 0.016, -0.009, 0.002, 0.004, 0.006, 0.013, -0.001, 0.016, 0.014, 0.02, 0.016, 0.017, 0.002, 0.03, -0.01, 0.012, 0.018, -0.002, 0.028, 0.03, -0.001, -0.001, 0.03, 0.017, 0.019, -0.01, 0.035, 0.004, 0.018, -0.006, 0.002, -0.001, 0.029, 0.028], "12": [0.514, 0.611, 0.703, 0.761, 0.831, 0.864, 0.922, 0.95, 0.914, 0.891, 0.864, 0.855, 0.817, 0.733, 0.615, 0.544, 0.46, 0.372, 0.291, 0.245, 0.211, 0.189, 0.139, 0.112, 0.11, 0.104, 0.11, 0.099, 0.09, 0.097, 0.093, 0.08, 0.09, 0.079, 0.106, 0.12, 0.116, 0.101, 0.141, 0.128, 0.137, 0.15, 0.134, 0.163, 0.177, 0.162, 0.141, 0.155, 0.155, 0.172, 0.131, 0.177, 0.169, 0.169, 0.165, 0.139, 0.107, 0.138, 0.168], "3": [0.664, 0.81, 1.069, 1.162, 1.129, 1.072, 1.143, 0.985, 0.793, 0.591, 0.53, 0.486, 0.388, 0.303, 0.122, 0.075, 0.041, 0.096, 0.117, 0.114, 0.144, 0.179, 0.1, 0.085, 0.069, 0.162, 0.116, 0.035, -0.014, 0.044, 0.091, 0.073, 0.116, 0.12, 0.203, 0.203, 0.215, 0.143, 0.2, 0.089, 0.131, 0.081, 0.113, 0.177, 0.225, 0.231, 0.114, 0.113, 0.185, 0.268, 0.106, 0.181, 0.119, 0.23, 0.065, 0.056, -0.019, 0.124, 0.228], "6": [0.686, 0.836, 0.886, 0.915, 0.971, 1.071, 1.152, 1.057, 0.933, 0.865, 0.756, 0.639, 0.489, 0.416, 0.303, 0.231, 0.171, 0.109, 0.096, 0.077, 0.12, 0.148, 0.107, 0.114, 0.124, 0.131, 0.1, 0.052, 0.073, 0.08, 0.063, 0.03, 0.08, 0.105, 0.138, 0.16, 0.168, 0.173, 0.202, 0.152, 0.137, 0.14, 0.101, 0.154, 0.153, 0.172, 0.145, 0.169, 0.208, 0.191, 0.109, 0.183, 0.193, 0.169, 0.122, 0.088, 0.105, 0.094, 0.142]}, "name": "Food"}, {"h": {"1": [0.259, 0.136, -0.001, 0.022, 0.051, 0.129, 0.039, 0.108, 0.047, 0.015, -0.052, 0.019, 0.103, 0.034, 0.052, 0.028, 0.055, -0.031, -0.086, -0.012, -0.008, 0.059, -0.081, -0.046, -0.003, 0.047, 0.015, 0.025, -0.048, 0.0, -0.02, -0.028, 0.016, 0.02, -0.04, -0.047, 0.104, 0.071, -0.058, 0.047, 0.057, 0.08, 0.021, -0.018, 0.044, -0.003, -0.012, 0.078, 0.062, 0.14, 0.035, 0.04, -0.01, 0.007, 0.036, 0.015, 0.039, 0.084, -0.008], "12": [1.723, 1.885, 1.827, 1.533, 1.358, 1.336, 1.312, 1.333, 1.342, 1.13, 0.932, 0.784, 0.63, 0.526, 0.576, 0.581, 0.584, 0.419, 0.291, 0.17, 0.115, 0.16, 0.129, 0.063, -0.042, -0.028, -0.064, -0.066, -0.169, -0.138, -0.073, -0.09, -0.065, -0.104, -0.063, -0.066, 0.043, 0.069, -0.005, 0.018, 0.124, 0.206, 0.248, 0.257, 0.285, 0.262, 0.289, 0.415, 0.374, 0.446, 0.539, 0.532, 0.463, 0.389, 0.405, 0.438, 0.433, 0.521, 0.524], "3": [2.313, 2.304, 1.63, 0.649, 0.3, 0.834, 0.902, 1.13, 0.783, 0.69, 0.037, -0.077, 0.282, 0.629, 0.764, 0.459, 0.544, 0.208, -0.254, -0.524, -0.429, 0.16, -0.12, -0.272, -0.523, -0.008, 0.24, 0.352, -0.032, -0.093, -0.274, -0.197, -0.13, 0.032, -0.015, -0.273, 0.068, 0.519, 0.473, 0.243, 0.188, 0.745, 0.641, 0.335, 0.188, 0.092, 0.118, 0.257, 0.521, 1.141, 0.971, 0.881, 0.265, 0.146, 0.131, 0.233, 0.365, 0.564, 0.467], "6": [1.866, 1.966, 1.889, 1.473, 1.293, 1.228, 0.777, 0.721, 0.811, 0.796, 0.579, 0.352, 0.485, 0.336, 0.345, 0.371, 0.587, 0.484, 0.101, 0.008, -0.111, -0.047, -0.321, -0.35, -0.184, -0.064, -0.017, -0.085, -0.02, 0.072, 0.036, -0.115, -0.111, -0.121, -0.106, -0.201, 0.05, 0.252, 0.101, 0.156, 0.352, 0.61, 0.442, 0.261, 0.466, 0.366, 0.226, 0.223, 0.307, 0.63, 0.613, 0.7, 0.702, 0.555, 0.502, 0.249, 0.256, 0.346, 0.349]}, "name": "Core goods"}, {"h": {"1": [0.067, 0.074, 0.069, 0.077, 0.089, 0.109, 0.1, 0.108, 0.117, 0.102, 0.106, 0.119, 0.1, 0.109, 0.075, 0.088, 0.08, 0.076, 0.075, 0.062, 0.08, 0.071, 0.08, 0.067, 0.074, 0.072, 0.065, 0.062, 0.065, 0.046, 0.061, 0.066, 0.054, 0.066, 0.042, 0.051, 0.051, 0.048, 0.057, 0.053, 0.043, 0.047, 0.043, 0.053, 0.027, 0.023, 0.023, 0.048, 0.036, 0.032, 0.042, 0.084, 0.048, 0.035, 0.041, 0.029, 0.05, 0.045, 0.039], "12": [0.622, 0.661, 0.697, 0.74, 0.789, 0.853, 0.913, 0.98, 1.041, 1.074, 1.115, 1.174, 1.206, 1.241, 1.239, 1.251, 1.237, 1.196, 1.172, 1.125, 1.088, 1.054, 1.027, 0.976, 0.948, 0.91, 0.899, 0.873, 0.858, 0.828, 0.813, 0.817, 0.79, 0.785, 0.748, 0.733, 0.708, 0.683, 0.675, 0.666, 0.645, 0.645, 0.628, 0.615, 0.587, 0.543, 0.524, 0.52, 0.505, 0.489, 0.474, 0.506, 0.512, 0.5, 0.499, 0.475, 0.499, 0.522, 0.539], "3": [0.789, 0.825, 0.868, 0.908, 0.974, 1.138, 1.237, 1.303, 1.314, 1.329, 1.325, 1.33, 1.317, 1.331, 1.157, 1.104, 0.984, 0.989, 0.937, 0.863, 0.879, 0.862, 0.932, 0.875, 0.891, 0.863, 0.858, 0.805, 0.776, 0.699, 0.693, 0.697, 0.729, 0.751, 0.656, 0.645, 0.584, 0.609, 0.632, 0.641, 0.619, 0.579, 0.535, 0.575, 0.494, 0.414, 0.294, 0.38, 0.433, 0.471, 0.448, 0.648, 0.717, 0.678, 0.499, 0.419, 0.487, 0.507, 0.547], "6": [0.747, 0.81, 0.833, 0.849, 0.9, 1.006, 1.074, 1.142, 1.231, 1.286, 1.315, 1.321, 1.324, 1.329, 1.242, 1.21, 1.157, 1.073, 1.02, 0.923, 0.934, 0.899, 0.898, 0.878, 0.877, 0.897, 0.865, 0.847, 0.82, 0.779, 0.75, 0.737, 0.713, 0.721, 0.676, 0.686, 0.667, 0.632, 0.638, 0.613, 0.615, 0.605, 0.588, 0.597, 0.536, 0.474, 0.434, 0.437, 0.424, 0.382, 0.413, 0.54, 0.593, 0.565, 0.574, 0.567, 0.582, 0.502, 0.482]}, "name": "Housing"}, {"h": {"1": [0.104, 0.217, 0.282, 0.193, 0.167, 0.302, 0.155, 0.234, 0.2, 0.232, 0.199, 0.165, 0.168, 0.164, 0.224, 0.164, 0.155, 0.17, 0.133, 0.059, 0.217, 0.067, 0.152, 0.103, 0.302, 0.152, 0.246, 0.085, 0.094, 0.143, 0.107, 0.152, 0.165, 0.169, 0.121, 0.147, 0.14, 0.161, 0.1, 0.168, 0.108, 0.096, 0.1, 0.165, 0.137, 0.137, 0.127, 0.156, 0.256, 0.128, 0.152, 0.128, 0.237, 0.077, 0.05, 0.204, 0.226, 0.15, 0.187], "12": [2.448, 2.45, 2.446, 2.445, 2.455, 2.522, 2.417, 2.491, 2.625, 2.678, 2.629, 2.526, 2.585, 2.526, 2.456, 2.429, 2.409, 2.263, 2.243, 2.064, 2.081, 1.908, 1.861, 1.799, 1.933, 1.92, 1.944, 1.863, 1.801, 1.774, 1.749, 1.84, 1.785, 1.889, 1.861, 1.906, 1.742, 1.748, 1.599, 1.684, 1.698, 1.652, 1.644, 1.659, 1.631, 1.598, 1.605, 1.615, 1.731, 1.698, 1.753, 1.713, 1.847, 1.827, 1.777, 1.819, 1.91, 1.926, 1.989], "3": [2.521, 2.41, 2.507, 2.865, 2.654, 2.733, 2.574, 2.835, 2.386, 2.719, 2.578, 2.426, 2.158, 2.016, 2.265, 2.241, 2.201, 1.982, 1.85, 1.464, 1.658, 1.391, 1.759, 1.291, 2.245, 2.259, 2.857, 1.965, 1.721, 1.298, 1.387, 1.621, 1.712, 1.966, 1.842, 1.769, 1.652, 1.817, 1.626, 1.737, 1.519, 1.506, 1.225, 1.461, 1.625, 1.777, 1.622, 1.7, 2.189, 2.199, 2.193, 1.677, 2.131, 1.797, 1.47, 1.334, 1.955, 2.372, 2.292], "6": [2.109, 2.22, 2.667, 2.694, 2.533, 2.623, 2.719, 2.749, 2.564, 2.652, 2.707, 2.404, 2.438, 2.296, 2.345, 2.2, 2.11, 2.124, 2.045, 1.831, 1.819, 1.619, 1.613, 1.475, 1.822, 2.008, 2.066, 2.103, 1.989, 2.073, 1.676, 1.672, 1.505, 1.675, 1.731, 1.74, 1.808, 1.828, 1.697, 1.695, 1.669, 1.566, 1.48, 1.489, 1.566, 1.502, 1.542, 1.663, 1.983, 1.909, 1.943, 1.93, 2.162, 1.996, 1.576, 1.731, 1.876, 1.916, 1.809]}, "name": "Services ex housing"}]}</script>
+</section>
+
+<section class="section" aria-labelledby="pd-title">
+  <div class="pc-list-head">
+    <h2 id="pd-title">Ranked</h2>
+    <div class="pd-tools" hidden>
+      <div class="chips" role="group" aria-label="Detail"><button class="chip" type="button" data-level="c" aria-pressed="true">16 categories</button><button class="chip" type="button" data-level="i" aria-pressed="false">All 208 items</button></div>
+      <label>Order <select id="pd-order"><option value="">Adds most first</option><option value="change">Change from a year earlier</option></select></label>
+    </div>
+  </div>
+  <table class="pc-table pd-table">
+    <thead><tr><th scope="col">Component</th><th scope="col" class="pd-bars"><span id="pd-key" class="pc-wide"></span></th><th scope="col" class="pd-n" id="pd-h1">Adds to PCE</th><th scope="col" class="pd-m pc-wide" id="pd-h2">A year earlier</th><th scope="col" class="pd-m pc-wide">Price change</th><th scope="col" class="pd-m pc-wide">Share of spending</th></tr></thead>
+    <tbody>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0475, 0.0375], &#34;12&#34;: [0.6378, 0.6728], &#34;3&#34;: [0.6515, 0.3867], &#34;6&#34;: [0.5217, 0.5103]}" data-rates="{&#34;1&#34;: 0.2654, &#34;12&#34;: 3.5209, &#34;3&#34;: 3.624, &#34;6&#34;: 2.9106}">
+        <th scope="row"><a href="../../../inflation/pce/dhutrc/">Housing and utilities</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.64</td>
+        <td class="pc-share pc-wide">0.67</td>
+        <td class="pc-share pc-wide">3.5%</td>
+        <td class="pc-share pc-wide">17.9%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [-0.1941, 0.0491], &#34;12&#34;: [0.4861, 0.0293], &#34;3&#34;: [0.1371, 0.3624], &#34;6&#34;: [-0.3163, 0.207]}" data-rates="{&#34;1&#34;: -7.9197, &#34;12&#34;: 24.0051, &#34;3&#34;: 5.738, &#34;6&#34;: -12.5593}">
+        <th scope="row"><a href="../../../inflation/pce/dgoerc/">Gasoline and other energy goods</a><span class="measure" hidden>Nondurable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.49</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">24.0%</td>
+        <td class="pc-share pc-wide">2.3%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0144, 0.0439], &#34;12&#34;: [0.4294, 0.4752], &#34;3&#34;: [0.1982, 0.5727], &#34;6&#34;: [0.3224, 0.5424]}" data-rates="{&#34;1&#34;: 0.0846, &#34;12&#34;: 2.4802, &#34;3&#34;: 1.144, &#34;6&#34;: 1.8701}">
+        <th scope="row"><a href="../../../inflation/pce/dhlcrc/">Health care</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.43</td>
+        <td class="pc-share pc-wide">0.48</td>
+        <td class="pc-share pc-wide">2.5%</td>
+        <td class="pc-share pc-wide">17.0%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.1809, 0.0474], &#34;12&#34;: [0.4263, 0.0198], &#34;3&#34;: [0.1048, 0.3503], &#34;6&#34;: [-0.3395, 0.1968]}" data-rates="{&#34;1&#34;: -8.0964, &#34;12&#34;: 23.2307, &#34;3&#34;: 4.7576, &#34;6&#34;: -14.6768}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgasrc/">Gasoline and other motor fuel</a><span class="measure" hidden>Motor vehicle fuels, lubricants, and fluids</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.43</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">23.2%</td>
+        <td class="pc-share pc-wide">2.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0301, 0.0187], &#34;12&#34;: [0.4066, 0.3895], &#34;3&#34;: [0.4272, 0.2223], &#34;6&#34;: [0.3722, 0.3289]}" data-rates="{&#34;1&#34;: 0.2644, &#34;12&#34;: 3.5249, &#34;3&#34;: 3.74, &#34;6&#34;: 3.2711}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dostrc/">Owner-occupied stationary homes</a><span class="measure" hidden>Imputed rental of owner-occupied nonfarm housing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.41</td>
+        <td class="pc-share pc-wide">0.39</td>
+        <td class="pc-share pc-wide">3.5%</td>
+        <td class="pc-share pc-wide">11.4%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0278, 0.0393], &#34;12&#34;: [0.3439, 0.3831], &#34;3&#34;: [0.3381, 0.4283], &#34;6&#34;: [0.284, 0.4134]}" data-rates="{&#34;1&#34;: 0.3456, &#34;12&#34;: 4.2539, &#34;3&#34;: 4.1963, &#34;6&#34;: 3.5192}">
+        <th scope="row"><a href="../../../inflation/pce/difsrc/">Financial services and insurance</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.34</td>
+        <td class="pc-share pc-wide">0.38</td>
+        <td class="pc-share pc-wide">4.3%</td>
+        <td class="pc-share pc-wide">8.0%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0554, 0.0094], &#34;12&#34;: [0.3225, 0.1799], &#34;3&#34;: [0.5005, 0.1418], &#34;6&#34;: [0.2959, 0.1768]}" data-rates="{&#34;1&#34;: 0.7737, &#34;12&#34;: 4.5382, &#34;3&#34;: 7.0921, &#34;6&#34;: 4.1645}">
+        <th scope="row"><a href="../../../inflation/pce/dfsarc/">Food services and accommodations</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.32</td>
+        <td class="pc-share pc-wide">0.18</td>
+        <td class="pc-share pc-wide">4.5%</td>
+        <td class="pc-share pc-wide">7.2%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0279, 0.0088], &#34;12&#34;: [0.2948, 0.1319], &#34;3&#34;: [0.3563, 0.1819], &#34;6&#34;: [0.2961, 0.2115]}" data-rates="{&#34;1&#34;: 0.8251, &#34;12&#34;: 8.8919, &#34;3&#34;: 10.902, &#34;6&#34;: 9.0609}">
+        <th scope="row"><a href="../../../inflation/pce/dtrsrc/">Transportation services</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.29</td>
+        <td class="pc-share pc-wide">0.13</td>
+        <td class="pc-share pc-wide">8.9%</td>
+        <td class="pc-share pc-wide">3.4%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [-0.0239, -0.0152], &#34;12&#34;: [0.2673, -0.035], &#34;3&#34;: [-0.1223, -0.1314], &#34;6&#34;: [0.1056, -0.1229]}" data-rates="{&#34;1&#34;: -0.6869, &#34;12&#34;: 8.1355, &#34;3&#34;: -3.392, &#34;6&#34;: 3.1613}">
+        <th scope="row"><a href="../../../inflation/pce/dreqrc/">Recreational goods and vehicles</a><span class="measure" hidden>Durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.27</td>
+        <td class="pc-share pc-wide">−0.04</td>
+        <td class="pc-share pc-wide">8.1%</td>
+        <td class="pc-share pc-wide">3.5%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0368, 0.0342], &#34;12&#34;: [0.2525, 0.271], &#34;3&#34;: [0.3079, 0.2563], &#34;6&#34;: [0.3261, 0.1678]}" data-rates="{&#34;1&#34;: 0.4437, &#34;12&#34;: 3.0075, &#34;3&#34;: 3.6962, &#34;6&#34;: 3.9621}">
+        <th scope="row"><a href="../../../inflation/pce/dotsrc/">Other services</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.25</td>
+        <td class="pc-share pc-wide">0.27</td>
+        <td class="pc-share pc-wide">3.0%</td>
+        <td class="pc-share pc-wide">8.3%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0202, -0.0014], &#34;12&#34;: [0.1691, 0.0934], &#34;3&#34;: [0.2356, 0.0333], &#34;6&#34;: [0.0995, 0.0067]}" data-rates="{&#34;1&#34;: 0.5272, &#34;12&#34;: 4.375, &#34;3&#34;: 6.1966, &#34;6&#34;: 2.5838}">
+        <th scope="row"><a href="../../../inflation/pce/drcarc/">Recreation services</a><span class="measure" hidden>Household consumption expenditures (for services)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.17</td>
+        <td class="pc-share pc-wide">0.09</td>
+        <td class="pc-share pc-wide">4.4%</td>
+        <td class="pc-share pc-wide">3.8%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0279, -0.001], &#34;12&#34;: [0.1676, 0.141], &#34;3&#34;: [0.2282, 0.1135], &#34;6&#34;: [0.1419, 0.145]}" data-rates="{&#34;1&#34;: 0.3987, &#34;12&#34;: 2.3407, &#34;3&#34;: 3.2376, &#34;6&#34;: 2.013}">
+        <th scope="row"><a href="../../../inflation/pce/dfxarc/">Food and beverages purchased for off-premises consumption</a><span class="measure" hidden>Nondurable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.17</td>
+        <td class="pc-share pc-wide">0.14</td>
+        <td class="pc-share pc-wide">2.3%</td>
+        <td class="pc-share pc-wide">7.0%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0057, -0.0027], &#34;12&#34;: [0.167, -0.0525], &#34;3&#34;: [-0.0833, -0.0674], &#34;6&#34;: [-0.0096, -0.1549]}" data-rates="{&#34;1&#34;: -0.4928, &#34;12&#34;: 16.366, &#34;3&#34;: -6.916, &#34;6&#34;: -0.7405}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcpsrc/">Computer software and accessories</a><span class="measure" hidden>Information processing equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.17</td>
+        <td class="pc-share pc-wide">−0.05</td>
+        <td class="pc-share pc-wide">16.4%</td>
+        <td class="pc-share pc-wide">1.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0243, 0.0035], &#34;12&#34;: [0.1617, 0.0501], &#34;3&#34;: [0.1372, 0.1316], &#34;6&#34;: [0.1017, 0.1196]}" data-rates="{&#34;1&#34;: 2.3729, &#34;12&#34;: 17.5056, &#34;3&#34;: 14.1473, &#34;6&#34;: 10.4763}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/daitrc/">Air transportation</a><span class="measure" hidden>Public transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.16</td>
+        <td class="pc-share pc-wide">0.05</td>
+        <td class="pc-share pc-wide">17.5%</td>
+        <td class="pc-share pc-wide">1.1%</td>
+      </tr>
+      <tr data-in="ci" data-adds="{&#34;1&#34;: [0.0001, -0.0085], &#34;12&#34;: [0.1396, 0.0417], &#34;3&#34;: [0.3164, -0.0092], &#34;6&#34;: [0.1489, -0.0016]}" data-rates="{&#34;1&#34;: 0.0045, &#34;12&#34;: 4.6292, &#34;3&#34;: 10.6509, &#34;6&#34;: 4.9152}">
+        <th scope="row"><a href="../../../inflation/pce/dnpirc/">Final consumption expenditures of nonprofit institutions serving households (NPISHs)</a><span class="measure" hidden>Services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.14</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">4.6%</td>
+        <td class="pc-share pc-wide">3.1%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0214, 0.0008], &#34;12&#34;: [0.1392, 0.1634], &#34;3&#34;: [0.4346, 0.1055], &#34;6&#34;: [0.2374, 0.0861]}" data-rates="{&#34;1&#34;: 0.2594, &#34;12&#34;: 1.6522, &#34;3&#34;: 5.3031, &#34;6&#34;: 2.87}">
+        <th scope="row"><a href="../../../inflation/pce/dongrc/">Other nondurable goods</a><span class="measure" hidden>Nondurable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.14</td>
+        <td class="pc-share pc-wide">0.16</td>
+        <td class="pc-share pc-wide">1.7%</td>
+        <td class="pc-share pc-wide">8.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0098, 0.0245], &#34;12&#34;: [0.1172, 0.2059], &#34;3&#34;: [0.1012, 0.3068], &#34;6&#34;: [0.1512, 0.2524]}" data-rates="{&#34;1&#34;: 0.1891, &#34;12&#34;: 2.1972, &#34;3&#34;: 1.9257, &#34;6&#34;: 2.8814}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnphrc/">Nonprofit hospitals&#39; services to households</a><span class="measure" hidden>Hospitals</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.12</td>
+        <td class="pc-share pc-wide">0.21</td>
+        <td class="pc-share pc-wide">2.2%</td>
+        <td class="pc-share pc-wide">5.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0076, 0.0031], &#34;12&#34;: [0.1087, 0.1074], &#34;3&#34;: [0.0955, 0.0571], &#34;6&#34;: [0.0889, 0.0834]}" data-rates="{&#34;1&#34;: 0.2171, &#34;12&#34;: 3.0328, &#34;3&#34;: 2.693, &#34;6&#34;: 2.5166}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/la000629/">Tenant-occupied stationary homes and landlord durables</a><span class="measure" hidden>Rental of tenant-occupied nonfarm housing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.11</td>
+        <td class="pc-share pc-wide">0.11</td>
+        <td class="pc-share pc-wide">3.0%</td>
+        <td class="pc-share pc-wide">3.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0083, 0.0071], &#34;12&#34;: [0.0991, 0.1], &#34;3&#34;: [0.1263, 0.0597], &#34;6&#34;: [0.112, 0.0937]}" data-rates="{&#34;1&#34;: 0.3469, &#34;12&#34;: 4.1856, &#34;3&#34;: 5.3118, &#34;6&#34;: 4.769}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmoerc/">Meals at other eating places</a><span class="measure" hidden>Other purchased meals</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.10</td>
+        <td class="pc-share pc-wide">0.10</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">2.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0087, 0.005], &#34;12&#34;: [0.0941, 0.0799], &#34;3&#34;: [0.1032, 0.0619], &#34;6&#34;: [0.0752, 0.0588]}" data-rates="{&#34;1&#34;: 0.3314, &#34;12&#34;: 3.6011, &#34;3&#34;: 3.9178, &#34;6&#34;: 2.8691}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmlsrc/">Meals at limited service eating places</a><span class="measure" hidden>Other purchased meals</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.09</td>
+        <td class="pc-share pc-wide">0.08</td>
+        <td class="pc-share pc-wide">3.6%</td>
+        <td class="pc-share pc-wide">2.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0049, 0.0025], &#34;12&#34;: [0.094, 0.0925], &#34;3&#34;: [0.0966, 0.0489], &#34;6&#34;: [0.1128, 0.1031]}" data-rates="{&#34;1&#34;: 0.3831, &#34;12&#34;: 7.4972, &#34;3&#34;: 7.6417, &#34;6&#34;: 9.12}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dimcrc/">Commercial banks</a><span class="measure" hidden>Financial services furnished without payment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.09</td>
+        <td class="pc-share pc-wide">0.09</td>
+        <td class="pc-share pc-wide">7.5%</td>
+        <td class="pc-share pc-wide">1.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0018, 0.0152], &#34;12&#34;: [0.0902, 0.1569], &#34;3&#34;: [0.0344, 0.1919], &#34;6&#34;: [0.065, 0.1672]}" data-rates="{&#34;1&#34;: 0.1061, &#34;12&#34;: 5.4984, &#34;3&#34;: 2.0255, &#34;6&#34;: 3.9182}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpmirc/">Portfolio management and investment advice services</a><span class="measure" hidden>Financial service charges, fees, and commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.09</td>
+        <td class="pc-share pc-wide">0.16</td>
+        <td class="pc-share pc-wide">5.5%</td>
+        <td class="pc-share pc-wide">1.7%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [-0.005, -0.009], &#34;12&#34;: [0.0856, -0.0093], &#34;3&#34;: [-0.014, -0.0063], &#34;6&#34;: [-0.0141, 0.0195]}" data-rates="{&#34;1&#34;: -0.1818, &#34;12&#34;: 3.1938, &#34;3&#34;: -0.4992, &#34;6&#34;: -0.5137}">
+        <th scope="row"><a href="../../../inflation/pce/dclorc/">Clothing and footwear</a><span class="measure" hidden>Nondurable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.09</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">3.2%</td>
+        <td class="pc-share pc-wide">2.7%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0366, -0.0049], &#34;12&#34;: [0.0849, -0.0435], &#34;3&#34;: [0.2393, -0.0087], &#34;6&#34;: [0.0674, -0.0269]}" data-rates="{&#34;1&#34;: 5.0062, &#34;12&#34;: 11.7328, &#34;3&#34;: 37.1936, &#34;6&#34;: 9.1344}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dhotrc/">Hotels and motels</a><span class="measure" hidden>Accommodations</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.08</td>
+        <td class="pc-share pc-wide">−0.04</td>
+        <td class="pc-share pc-wide">11.7%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0082, 0.0039], &#34;12&#34;: [0.0846, 0.0922], &#34;3&#34;: [0.1037, 0.0422], &#34;6&#34;: [0.1253, 0.1208]}" data-rates="{&#34;1&#34;: 0.6453, &#34;12&#34;: 6.5357, &#34;3&#34;: 8.2348, &#34;6&#34;: 9.9846}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dvmrrc/">Motor vehicle maintenance and repair</a><span class="measure" hidden>Motor vehicle services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.08</td>
+        <td class="pc-share pc-wide">0.09</td>
+        <td class="pc-share pc-wide">6.5%</td>
+        <td class="pc-share pc-wide">1.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0045, 0.0001], &#34;12&#34;: [0.0841, 0.0118], &#34;3&#34;: [0.14, 0.0013], &#34;6&#34;: [0.1178, -0.0439]}" data-rates="{&#34;1&#34;: -0.9401, &#34;12&#34;: 19.193, &#34;3&#34;: 33.7135, &#34;6&#34;: 28.0814}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmagrc/">Newspapers and periodicals</a><span class="measure" hidden>Magazines, newspapers, and stationery</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.08</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">19.2%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0051, 0.0041], &#34;12&#34;: [0.0787, 0.05], &#34;3&#34;: [0.0525, 0.0501], &#34;6&#34;: [0.0479, 0.0482]}" data-rates="{&#34;1&#34;: 0.3788, &#34;12&#34;: 5.8155, &#34;3&#34;: 3.8598, &#34;6&#34;: 3.5365}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dhinrc/">Net health insurance</a><span class="measure" hidden>Insurance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.08</td>
+        <td class="pc-share pc-wide">0.05</td>
+        <td class="pc-share pc-wide">5.8%</td>
+        <td class="pc-share pc-wide">1.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0632, 0.0266], &#34;3&#34;: [-0.0074, 0.0112], &#34;6&#34;: [0.0234, 0.0273]}" data-rates="{&#34;1&#34;: 0.0, &#34;12&#34;: 4.7016, &#34;3&#34;: -0.5201, &#34;6&#34;: 1.6925}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/domsrc/">Specialty outpatient care facilities and health and allied services</a><span class="measure" hidden>Other professional medical services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.06</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">4.7%</td>
+        <td class="pc-share pc-wide">1.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.003, -0.0018], &#34;12&#34;: [0.0596, 0.0036], &#34;3&#34;: [0.1569, -0.0165], &#34;6&#34;: [0.0904, 0.0002]}" data-rates="{&#34;1&#34;: -0.4207, &#34;12&#34;: 8.7109, &#34;3&#34;: 24.5747, &#34;6&#34;: 13.6833}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddolrc/">Games, toys, and hobbies</a><span class="measure" hidden>Recreational items</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.06</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">8.7%</td>
+        <td class="pc-share pc-wide">0.7%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.004, 0.0025], &#34;12&#34;: [0.0558, 0.0285], &#34;3&#34;: [0.0334, 0.0006], &#34;6&#34;: [0.0147, 0.0627]}" data-rates="{&#34;1&#34;: -0.4227, &#34;12&#34;: 5.8722, &#34;3&#34;: 3.5434, &#34;6&#34;: 1.5501}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddenrc/">Dental services</a><span class="measure" hidden>Outpatient services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.06</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">5.9%</td>
+        <td class="pc-share pc-wide">0.9%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0204, 0.0086], &#34;12&#34;: [0.0551, 0.0396], &#34;3&#34;: [0.1783, 0.0448], &#34;6&#34;: [0.0286, 0.0875]}" data-rates="{&#34;1&#34;: 1.4088, &#34;12&#34;: 3.7031, &#34;3&#34;: 12.7602, &#34;6&#34;: 1.9226}">
+        <th scope="row"><a href="../../../inflation/pce/dodgrc/">Other durable goods</a><span class="measure" hidden>Durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.06</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">1.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0013, 0.0009], &#34;12&#34;: [0.0541, 0.036], &#34;3&#34;: [0.0212, 0.0235], &#34;6&#34;: [0.0167, 0.0189]}" data-rates="{&#34;1&#34;: 0.0344, &#34;12&#34;: 1.3489, &#34;3&#34;: 0.5306, &#34;6&#34;: 0.4191}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dphyrc/">Physician services</a><span class="measure" hidden>Outpatient services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.05</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">1.3%</td>
+        <td class="pc-share pc-wide">3.9%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0117, 0.0085], &#34;12&#34;: [0.052, 0.0334], &#34;3&#34;: [0.1111, 0.0367], &#34;6&#34;: [0.0041, 0.0694]}" data-rates="{&#34;1&#34;: 2.7923, &#34;12&#34;: 12.5342, &#34;3&#34;: 29.3902, &#34;6&#34;: 0.8966}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/djlyrc/">Jewelry</a><span class="measure" hidden>Jewelry and watches</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.05</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">12.5%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0135, -0.0068], &#34;12&#34;: [0.0518, -0.0015], &#34;3&#34;: [-0.0142, -0.051], &#34;6&#34;: [0.059, -0.0296]}" data-rates="{&#34;1&#34;: -2.5363, &#34;12&#34;: 10.513, &#34;3&#34;: -2.5224, &#34;6&#34;: 12.2186}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcpprc/">Personal computers/tablets and peripheral equipment</a><span class="measure" hidden>Information processing equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.05</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">10.5%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0154, 0.0016], &#34;12&#34;: [0.0514, 0.0119], &#34;3&#34;: [0.0179, 0.0158], &#34;6&#34;: [0.0055, 0.014]}" data-rates="{&#34;1&#34;: -12.0329, &#34;12&#34;: 51.9372, &#34;3&#34;: 14.6939, &#34;6&#34;: 3.677}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/doilrc/">Fuel oil</a><span class="measure" hidden>Fuel oil and other fuels</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.05</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">51.9%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0095, 0.0147], &#34;12&#34;: [0.0485, 0.0882], &#34;3&#34;: [0.1034, 0.1031], &#34;6&#34;: [0.0224, 0.0754]}" data-rates="{&#34;1&#34;: 0.7232, &#34;12&#34;: 3.7355, &#34;3&#34;: 7.9244, &#34;6&#34;: 1.5726}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/delcrc/">Electricity</a><span class="measure" hidden>Electricity and gas</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.05</td>
+        <td class="pc-share pc-wide">0.09</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">1.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0257, 0.0033], &#34;12&#34;: [0.0439, 0.0358], &#34;3&#34;: [0.0751, 0.0367], &#34;6&#34;: [0.0441, 0.0306]}" data-rates="{&#34;1&#34;: 3.227, &#34;12&#34;: 5.4792, &#34;3&#34;: 9.4551, &#34;6&#34;: 5.4334}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgalrc/">Legal services</a><span class="measure" hidden>Professional and other services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.04</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">5.5%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0123, -0.0013], &#34;12&#34;: [0.0387, 0.0092], &#34;3&#34;: [0.08, 0.0198], &#34;6&#34;: [0.0492, 0.0032]}" data-rates="{&#34;1&#34;: 1.0568, &#34;12&#34;: 3.2613, &#34;3&#34;: 6.9099, &#34;6&#34;: 4.2204}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dofdrc/">Food products, not elsewhere classified</a><span class="measure" hidden>Food purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.04</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">1.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0046, 0.0035], &#34;12&#34;: [0.0378, 0.035], &#34;3&#34;: [0.0505, 0.0466], &#34;6&#34;: [0.0427, 0.0646]}" data-rates="{&#34;1&#34;: -0.7314, &#34;12&#34;: 6.3391, &#34;3&#34;: 8.5169, &#34;6&#34;: 7.2366}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmpcrc/">Miscellaneous personal care services</a><span class="measure" hidden>Personal care services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.04</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">6.3%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0077, -0.0045], &#34;12&#34;: [0.0375, -0.0107], &#34;3&#34;: [-0.0421, -0.0202], &#34;6&#34;: [-0.034, -0.0098]}" data-rates="{&#34;1&#34;: 0.6251, &#34;12&#34;: 3.1082, &#34;3&#34;: -3.309, &#34;6&#34;: -2.7068}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dwgcrc/">Women&#39;s and girls&#39; clothing</a><span class="measure" hidden>Garments</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.04</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">3.1%</td>
+        <td class="pc-share pc-wide">1.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.003, 0.0075], &#34;12&#34;: [0.036, 0.0638], &#34;3&#34;: [0.0314, 0.0935], &#34;6&#34;: [0.0463, 0.0773]}" data-rates="{&#34;1&#34;: 0.1883, &#34;12&#34;: 2.1973, &#34;3&#34;: 1.9258, &#34;6&#34;: 2.8799}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgvhrc/">Government hospitals</a><span class="measure" hidden>Hospitals</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.04</td>
+        <td class="pc-share pc-wide">0.06</td>
+        <td class="pc-share pc-wide">2.2%</td>
+        <td class="pc-share pc-wide">1.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0022], &#34;12&#34;: [0.034, 0.0224], &#34;3&#34;: [-0.0057, 0.0225], &#34;6&#34;: [-0.0184, -0.0042]}" data-rates="{&#34;1&#34;: 0.1731, &#34;12&#34;: 11.9322, &#34;3&#34;: -1.721, &#34;6&#34;: -5.3906}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/la000233/">Video streaming and rental</a><span class="measure" hidden>Video and audio streaming and rental</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">11.9%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0014, -0.0032], &#34;12&#34;: [0.0329, -0.0005], &#34;3&#34;: [0.026, 0.0049], &#34;6&#34;: [0.0308, -0.0033]}" data-rates="{&#34;1&#34;: -0.1863, &#34;12&#34;: 4.427, &#34;3&#34;: 3.4617, &#34;6&#34;: 4.1396}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmbcrc/">Men&#39;s and boys&#39; clothing</a><span class="measure" hidden>Garments</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.4%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0014, -0.0004], &#34;12&#34;: [0.0308, 0.0007], &#34;3&#34;: [0.0647, 0.0058], &#34;6&#34;: [0.0461, 0.0027]}" data-rates="{&#34;1&#34;: -0.6446, &#34;12&#34;: 16.548, &#34;3&#34;: 37.1734, &#34;6&#34;: 25.721}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtaxrc/">Taxicabs and ride sharing services</a><span class="measure" hidden>Road transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">16.5%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0079, -0.0029], &#34;12&#34;: [0.0299, 0.0011], &#34;3&#34;: [0.0615, -0.0239], &#34;6&#34;: [-0.0012, 0.0137]}" data-rates="{&#34;1&#34;: 2.5113, &#34;12&#34;: 9.4891, &#34;3&#34;: 20.8819, &#34;6&#34;: -0.3756}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dvegrc/">Vegetables (fresh)</a><span class="measure" hidden>Fresh fruits and vegetables</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">9.5%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0032, 0.004], &#34;12&#34;: [0.0288, 0.0365], &#34;3&#34;: [0.0326, 0.0448], &#34;6&#34;: [0.0205, 0.0424]}" data-rates="{&#34;1&#34;: 0.6612, &#34;12&#34;: 5.8163, &#34;3&#34;: 6.8959, &#34;6&#34;: 4.319}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtobrc/">Tobacco</a><span class="measure" hidden>Other nondurable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">5.8%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0006, 0.001], &#34;12&#34;: [0.0286, 0.0211], &#34;3&#34;: [0.0281, 0.0171], &#34;6&#34;: [0.0147, 0.0217]}" data-rates="{&#34;1&#34;: -0.0828, &#34;12&#34;: 3.7326, &#34;3&#34;: 3.7218, &#34;6&#34;: 1.9366}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcasrc/">Casino gambling</a><span class="measure" hidden>Gambling</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0014, 0.0024], &#34;12&#34;: [0.0278, 0.0322], &#34;3&#34;: [-0.0005, 0.0424], &#34;6&#34;: [0.0157, 0.0226]}" data-rates="{&#34;1&#34;: 0.1518, &#34;12&#34;: 2.9485, &#34;3&#34;: -0.0522, &#34;6&#34;: 1.6709}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfpnrc/">Proprietary and government nursing homes</a><span class="measure" hidden>Nursing homes</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">2.9%</td>
+        <td class="pc-share pc-wide">0.9%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0019, 0.0], &#34;12&#34;: [0.025, 0.006], &#34;3&#34;: [0.0495, 0.0281], &#34;6&#34;: [0.0243, 0.0152]}" data-rates="{&#34;1&#34;: 0.3414, &#34;12&#34;: 4.5441, &#34;3&#34;: 9.2954, &#34;6&#34;: 4.4655}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/djnbrc/">Mineral waters, soft drinks, and vegetable juices</a><span class="measure" hidden>Nonalcoholic beverages purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.03</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.5%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0246, 0.0105], &#34;3&#34;: [-0.0028, 0.0043], &#34;6&#34;: [0.009, 0.0108]}" data-rates="{&#34;1&#34;: 0.0, &#34;12&#34;: 4.7013, &#34;3&#34;: -0.5201, &#34;6&#34;: 1.6927}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/domorc/">All other professional medical services</a><span class="measure" hidden>Other professional medical services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.7%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0071, 0.0007], &#34;12&#34;: [0.0238, 0.0258], &#34;3&#34;: [0.041, 0.0275], &#34;6&#34;: [0.0215, 0.0309]}" data-rates="{&#34;1&#34;: 1.2335, &#34;12&#34;: 4.0053, &#34;3&#34;: 7.1638, &#34;6&#34;: 3.6992}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlifrc/">Life insurance</a><span class="measure" hidden>Insurance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0026, 0.0011], &#34;12&#34;: [0.0235, 0.0199], &#34;3&#34;: [0.0196, 0.0176], &#34;6&#34;: [0.0183, 0.0191]}" data-rates="{&#34;1&#34;: 0.5619, &#34;12&#34;: 5.0372, &#34;3&#34;: 4.231, &#34;6&#34;: 3.9551}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dwsmrc/">Water supply and sewage maintenance</a><span class="measure" hidden>Water supply and sanitation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">5.0%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0012, 0.0024], &#34;12&#34;: [0.0221, 0.023], &#34;3&#34;: [0.0252, 0.0215], &#34;6&#34;: [0.0205, 0.0248]}" data-rates="{&#34;1&#34;: 0.2064, &#34;12&#34;: 3.6653, &#34;3&#34;: 4.2797, &#34;6&#34;: 3.4425}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfamrc/">Individual and family services</a><span class="measure" hidden>Social assistance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [0.0219, 0.0584], &#34;3&#34;: [0.0751, 0.0448], &#34;6&#34;: [0.0019, 0.0827]}" data-rates="{&#34;1&#34;: -0.0026, &#34;12&#34;: 0.9278, &#34;3&#34;: 3.0876, &#34;6&#34;: 0.049}">
+        <th scope="row"><a href="../../../inflation/pce/dfdhrc/">Furnishings and durable household equipment</a><span class="measure" hidden>Durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.06</td>
+        <td class="pc-share pc-wide">0.9%</td>
+        <td class="pc-share pc-wide">2.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0001, 0.0008], &#34;12&#34;: [0.0215, 0.0212], &#34;3&#34;: [0.0048, 0.0168], &#34;6&#34;: [0.0151, 0.0298]}" data-rates="{&#34;1&#34;: -0.012, &#34;12&#34;: 2.6453, &#34;3&#34;: 0.5697, &#34;6&#34;: 1.8632}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dapmrc/">Alcohol in purchased meals</a><span class="measure" hidden>Purchased meals and beverages</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">2.6%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0093, -0.0023], &#34;12&#34;: [0.0211, -0.0006], &#34;3&#34;: [-0.0007, -0.0009], &#34;6&#34;: [-0.0018, 0.0155]}" data-rates="{&#34;1&#34;: -1.5751, &#34;12&#34;: 3.6357, &#34;3&#34;: -0.0793, &#34;6&#34;: -0.2898}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dshurc/">Shoes and other footwear</a><span class="measure" hidden>Other clothing materials and footwear</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.6%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0008, 0.0014], &#34;12&#34;: [0.0208, 0.01], &#34;3&#34;: [0.0324, 0.0128], &#34;6&#34;: [0.0298, 0.0106]}" data-rates="{&#34;1&#34;: 0.1411, &#34;12&#34;: 3.7448, &#34;3&#34;: 5.9837, &#34;6&#34;: 5.5166}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgedrc/">Proprietary and public higher education</a><span class="measure" hidden>Higher education</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0017, 0.0042], &#34;12&#34;: [0.02, 0.0353], &#34;3&#34;: [0.0174, 0.0522], &#34;6&#34;: [0.0258, 0.043]}" data-rates="{&#34;1&#34;: 0.1883, &#34;12&#34;: 2.1963, &#34;3&#34;: 1.9256, &#34;6&#34;: 2.8796}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfphrc/">Proprietary hospitals</a><span class="measure" hidden>Hospitals</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">2.2%</td>
+        <td class="pc-share pc-wide">0.9%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0031, 0.0009], &#34;12&#34;: [0.0199, 0.0187], &#34;3&#34;: [0.0256, 0.0242], &#34;6&#34;: [0.0291, 0.0222]}" data-rates="{&#34;1&#34;: 0.6704, &#34;12&#34;: 4.2744, &#34;3&#34;: 5.5009, &#34;6&#34;: 6.392}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dbbbrc/">Hairdressing salons and personal grooming establishments</a><span class="measure" hidden>Personal care services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">4.3%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0029, -0.0028], &#34;12&#34;: [0.0193, 0.0063], &#34;3&#34;: [0.0441, -0.018], &#34;6&#34;: [0.0178, -0.0028]}" data-rates="{&#34;1&#34;: 0.6893, &#34;12&#34;: 4.4349, &#34;3&#34;: 10.8798, &#34;6&#34;: 4.2938}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dorsrc/">Amusement parks, campgrounds, and related recreational services</a><span class="measure" hidden>Membership clubs, sports centers, parks, theaters, and museums</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.4%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, -0.0031], &#34;12&#34;: [0.0174, -0.0024], &#34;3&#34;: [0.0169, -0.0189], &#34;6&#34;: [0.0072, -0.0238]}" data-rates="{&#34;1&#34;: 0.0526, &#34;12&#34;: 1.4783, &#34;3&#34;: 1.4159, &#34;6&#34;: 0.6094}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dimnrc/">Other depository institutions and regulated investment companies</a><span class="measure" hidden>Financial services furnished without payment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.5%</td>
+        <td class="pc-share pc-wide">1.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0007, -0.0027], &#34;12&#34;: [0.0173, 0.0147], &#34;3&#34;: [0.0056, -0.0043], &#34;6&#34;: [0.0071, 0.0037]}" data-rates="{&#34;1&#34;: 0.1194, &#34;12&#34;: 2.8526, &#34;3&#34;: 0.9279, &#34;6&#34;: 1.1829}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dbakrc/">Bakery products</a><span class="measure" hidden>Cereals and bakery products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">2.9%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0005, 0.001], &#34;12&#34;: [0.0173, 0.0166], &#34;3&#34;: [0.0042, 0.0217], &#34;6&#34;: [0.0108, 0.0156]}" data-rates="{&#34;1&#34;: 0.05, &#34;12&#34;: 1.6365, &#34;3&#34;: 0.3918, &#34;6&#34;: 1.0175}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dhhcrc/">Home health care</a><span class="measure" hidden>Paramedical services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">1.6%</td>
+        <td class="pc-share pc-wide">1.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0037, -0.0038], &#34;12&#34;: [0.017, -0.0091], &#34;3&#34;: [-0.002, -0.0144], &#34;6&#34;: [-0.0056, -0.0018]}" data-rates="{&#34;1&#34;: -2.4551, &#34;12&#34;: 12.0525, &#34;3&#34;: -1.2874, &#34;6&#34;: -3.5912}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dchnrc/">Dishes and flatware</a><span class="measure" hidden>Glassware, tableware, and household utensils</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">12.1%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0027, 0.0], &#34;12&#34;: [0.0167, 0.0083], &#34;3&#34;: [0.017, 0.0234], &#34;6&#34;: [0.0151, 0.0089]}" data-rates="{&#34;1&#34;: 0.4489, &#34;12&#34;: 2.8101, &#34;3&#34;: 2.8512, &#34;6&#34;: 2.5658}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dophrc/">Hair, dental, shaving, and miscellaneous personal care products except electrical products</a><span class="measure" hidden>Personal care products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">2.8%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0051, -0.0024], &#34;12&#34;: [0.0166, -0.0004], &#34;3&#34;: [-0.0255, -0.0073], &#34;6&#34;: [-0.0113, 0.0065]}" data-rates="{&#34;1&#34;: -0.8057, &#34;12&#34;: 2.7462, &#34;3&#34;: -3.8976, &#34;6&#34;: -1.7515}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dspgrc/">Sporting equipment, supplies, guns, and ammunition</a><span class="measure" hidden>Recreational goods and vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.7%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0013, 0.002], &#34;12&#34;: [0.0164, 0.0238], &#34;3&#34;: [0.0596, -0.0037], &#34;6&#34;: [0.0236, 0.0305]}" data-rates="{&#34;1&#34;: -0.3473, &#34;12&#34;: 4.2972, &#34;3&#34;: 16.3859, &#34;6&#34;: 6.2311}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dflorc/">Flowers, seeds, and potted plants</a><span class="measure" hidden>Recreational items</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">4.3%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0027, 0.0], &#34;12&#34;: [0.016, -0.0023], &#34;3&#34;: [0.0158, -0.0039], &#34;6&#34;: [0.0207, 0.0015]}" data-rates="{&#34;1&#34;: 0.9284, &#34;12&#34;: 5.5135, &#34;3&#34;: 5.5454, &#34;6&#34;: 7.3293}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfrurc/">Fruit (fresh)</a><span class="measure" hidden>Fresh fruits and vegetables</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.5%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0012, 0.0007], &#34;12&#34;: [0.0157, 0.015], &#34;3&#34;: [0.0165, 0.0086], &#34;6&#34;: [0.0144, 0.0127]}" data-rates="{&#34;1&#34;: 0.2644, &#34;12&#34;: 3.5241, &#34;3&#34;: 3.74, &#34;6&#34;: 3.2711}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/domhrc/">Owner-occupied mobile homes</a><span class="measure" hidden>Imputed rental of owner-occupied nonfarm housing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.5%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0025, -0.0042], &#34;12&#34;: [0.0155, -0.0137], &#34;3&#34;: [0.0415, -0.0275], &#34;6&#34;: [0.0219, -0.0394]}" data-rates="{&#34;1&#34;: 1.1572, &#34;12&#34;: 7.1458, &#34;3&#34;: 20.3734, &#34;6&#34;: 10.3765}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dsperc/">Spectator sports</a><span class="measure" hidden>Admissions to specified spectator amusements</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">7.1%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0009, 0.003], &#34;12&#34;: [0.0153, 0.0249], &#34;3&#34;: [0.005, 0.0316], &#34;6&#34;: [0.0056, 0.0261]}" data-rates="{&#34;1&#34;: -0.2597, &#34;12&#34;: 4.1998, &#34;3&#34;: 1.3566, &#34;6&#34;: 1.5385}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dswerc/">Sugar and sweets</a><span class="measure" hidden>Food purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.001], &#34;12&#34;: [0.0152, 0.0073], &#34;3&#34;: [0.0237, 0.0093], &#34;6&#34;: [0.0217, 0.0077]}" data-rates="{&#34;1&#34;: 0.1411, &#34;12&#34;: 3.7458, &#34;3&#34;: 5.9838, &#34;6&#34;: 5.5166}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpedrc/">Nonprofit private higher education services to households</a><span class="measure" hidden>Higher education</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0006, -0.0002], &#34;12&#34;: [0.0151, 0.0003], &#34;3&#34;: [0.0321, 0.0027], &#34;6&#34;: [0.0228, 0.0012]}" data-rates="{&#34;1&#34;: -0.6448, &#34;12&#34;: 16.5481, &#34;3&#34;: 37.1732, &#34;6&#34;: 25.7191}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dimtrc/">Intracity mass transit</a><span class="measure" hidden>Road transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.02</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">16.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0024, 0.0007], &#34;12&#34;: [0.0145, 0.0189], &#34;3&#34;: [0.0094, 0.0203], &#34;6&#34;: [0.0137, 0.0214]}" data-rates="{&#34;1&#34;: 0.6702, &#34;12&#34;: 3.9465, &#34;3&#34;: 2.5287, &#34;6&#34;: 3.7537}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dvetrc/">Veterinary and other services for pets</a><span class="measure" hidden>Other recreational services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">3.9%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0016, -0.0023], &#34;12&#34;: [0.0141, 0.0017], &#34;3&#34;: [0.0095, -0.0114], &#34;6&#34;: [0.0107, -0.0058]}" data-rates="{&#34;1&#34;: 0.6311, &#34;12&#34;: 5.7659, &#34;3&#34;: 3.773, &#34;6&#34;: 4.3423}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlugrc/">Luggage and similar personal items</a><span class="measure" hidden>Other durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.8%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0055, -0.0018], &#34;12&#34;: [0.0138, 0.032], &#34;3&#34;: [-0.0374, -0.0274], &#34;6&#34;: [-0.0186, -0.0237]}" data-rates="{&#34;1&#34;: -1.6652, &#34;12&#34;: 3.46, &#34;3&#34;: -10.467, &#34;6&#34;: -5.3842}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgherc/">Natural gas</a><span class="measure" hidden>Electricity and gas</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.03</td>
+        <td class="pc-share pc-wide">3.5%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0015, 0.0004], &#34;12&#34;: [0.0135, 0.0091], &#34;3&#34;: [0.0192, -0.0005], &#34;6&#34;: [0.0175, 0.0057]}" data-rates="{&#34;1&#34;: 0.7283, &#34;12&#34;: 6.947, &#34;3&#34;: 9.8424, &#34;6&#34;: 9.1191}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drefrc/">Garbage and trash collection</a><span class="measure" hidden>Water supply and sanitation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">6.9%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0059, -0.0001], &#34;12&#34;: [0.0134, 0.0009], &#34;3&#34;: [-0.0027, 0.0043], &#34;6&#34;: [0.0054, 0.0032]}" data-rates="{&#34;1&#34;: 19.8651, &#34;12&#34;: 47.8124, &#34;3&#34;: -14.3715, &#34;6&#34;: 10.7867}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dicvrc/">Over-the-counter equity securities</a><span class="measure" hidden>Indirect commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">47.8%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0002, -0.0012], &#34;12&#34;: [0.0132, 0.002], &#34;3&#34;: [0.0077, -0.0023], &#34;6&#34;: [0.0104, 0.001]}" data-rates="{&#34;1&#34;: -0.0408, &#34;12&#34;: 2.3935, &#34;3&#34;: 1.3939, &#34;6&#34;: 1.8963}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dprprc/">Pets and related products</a><span class="measure" hidden>Recreational items</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.4%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0026, -0.002], &#34;12&#34;: [0.0108, 0.0006], &#34;3&#34;: [-0.0058, -0.0082], &#34;6&#34;: [0.0033, 0.0035]}" data-rates="{&#34;1&#34;: -0.6944, &#34;12&#34;: 2.9826, &#34;3&#34;: -1.5344, &#34;6&#34;: 0.9299}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcosrc/">Cosmetic, perfumes, bath, nail preparations and implements</a><span class="measure" hidden>Personal care products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.0%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0008, 0.0008], &#34;12&#34;: [0.0107, 0.0148], &#34;3&#34;: [0.0036, 0.012], &#34;6&#34;: [0.013, 0.0141]}" data-rates="{&#34;1&#34;: 0.242, &#34;12&#34;: 3.324, &#34;3&#34;: 1.1073, &#34;6&#34;: 4.0919}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dchcrc/">Child care</a><span class="measure" hidden>Social services and religious activities</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0009, 0.0007], &#34;12&#34;: [0.0106, 0.0086], &#34;3&#34;: [0.0142, 0.0092], &#34;6&#34;: [0.0145, 0.0094]}" data-rates="{&#34;1&#34;: 0.3946, &#34;12&#34;: 4.888, &#34;3&#34;: 6.611, &#34;6&#34;: 6.8842}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/descrc/">Elementary and secondary schools</a><span class="measure" hidden>Nursery, elementary, and secondary schools</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.9%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, -0.0017], &#34;12&#34;: [0.0104, 0.0011], &#34;3&#34;: [0.0722, -0.0081], &#34;6&#34;: [0.0077, 0.0022]}" data-rates="{&#34;1&#34;: 0.0, &#34;12&#34;: 1.5051, &#34;3&#34;: 11.2004, &#34;6&#34;: 1.1421}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfeerc/">Financial service charges and fees</a><span class="measure" hidden>Financial service charges, fees, and commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.5%</td>
+        <td class="pc-share pc-wide">0.7%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0041, 0.0039], &#34;12&#34;: [0.0103, 0.0476], &#34;3&#34;: [0.0152, 0.0477], &#34;6&#34;: [0.0038, 0.0617]}" data-rates="{&#34;1&#34;: 1.3707, &#34;12&#34;: 3.2973, &#34;3&#34;: 5.0362, &#34;6&#34;: 1.2368}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dbeerc/">Beef and veal</a><span class="measure" hidden>Meats and poultry</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.05</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0005, 0.0009], &#34;12&#34;: [0.0103, 0.0125], &#34;3&#34;: [-0.0002, 0.0164], &#34;6&#34;: [0.0058, 0.0087]}" data-rates="{&#34;1&#34;: 0.1525, &#34;12&#34;: 2.9491, &#34;3&#34;: -0.0522, &#34;6&#34;: 1.6723}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnpnrc/">Nonprofit nursing homes&#39; services to households</a><span class="measure" hidden>Nursing homes</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">2.9%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0032, 0.0024], &#34;12&#34;: [0.0095, 0.0084], &#34;3&#34;: [0.0337, 0.0232], &#34;6&#34;: [0.0264, 0.0108]}" data-rates="{&#34;1&#34;: 0.2465, &#34;12&#34;: 0.6985, &#34;3&#34;: 2.5405, &#34;6&#34;: 1.9728}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/la001081/">New domestic light trucks</a><span class="measure" hidden>New light trucks</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">0.7%</td>
+        <td class="pc-share pc-wide">1.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0012, -0.0013], &#34;12&#34;: [0.0095, 0.0029], &#34;3&#34;: [0.0075, -0.0019], &#34;6&#34;: [0.0074, 0.002]}" data-rates="{&#34;1&#34;: 0.5591, &#34;12&#34;: 4.2199, &#34;3&#34;: 3.3507, &#34;6&#34;: 3.3298}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpfvrc/">Processed fruits and vegetables</a><span class="measure" hidden>Food purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0022], &#34;12&#34;: [0.0094, 0.0061], &#34;3&#34;: [0.009, 0.0154], &#34;6&#34;: [0.0064, 0.0115]}" data-rates="{&#34;1&#34;: 0.3571, &#34;12&#34;: 5.4036, &#34;3&#34;: 5.2058, &#34;6&#34;: 3.7036}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddmsrc/">Domestic services</a><span class="measure" hidden>Household maintenance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">5.4%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0002, 0.0003], &#34;12&#34;: [0.0091, 0.0057], &#34;3&#34;: [0.009, 0.005], &#34;6&#34;: [0.0047, 0.0061]}" data-rates="{&#34;1&#34;: -0.0828, &#34;12&#34;: 3.7327, &#34;3&#34;: 3.7188, &#34;6&#34;: 1.9351}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlotrc/">Lotteries</a><span class="measure" hidden>Gambling</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0004, 0.0012], &#34;12&#34;: [0.009, 0.0135], &#34;3&#34;: [0.0126, 0.0039], &#34;6&#34;: [0.0084, 0.0143]}" data-rates="{&#34;1&#34;: 0.1599, &#34;12&#34;: 3.6582, &#34;3&#34;: 5.167, &#34;6&#34;: 3.4324}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dhdwrc/">Tools, hardware, and supplies</a><span class="measure" hidden>Tools and equipment for house and garden</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0074, 0.0026], &#34;12&#34;: [0.0089, 0.0129], &#34;3&#34;: [0.0251, 0.0131], &#34;6&#34;: [-0.0003, 0.0044]}" data-rates="{&#34;1&#34;: 2.3821, &#34;12&#34;: 3.2995, &#34;3&#34;: 8.0104, &#34;6&#34;: -0.3775}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dligrc/">Live entertainment, excluding sports</a><span class="measure" hidden>Admissions to specified spectator amusements</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0005, -0.0027], &#34;12&#34;: [0.0087, 0.0002], &#34;3&#34;: [0.0082, -0.0089], &#34;6&#34;: [0.0036, -0.0058]}" data-rates="{&#34;1&#34;: -0.2949, &#34;12&#34;: 5.6643, &#34;3&#34;: 5.3458, &#34;6&#34;: 2.2934}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dstyrc/">Stationery and miscellaneous printed materials</a><span class="measure" hidden>Magazines, newspapers, and stationery</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.7%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0002], &#34;12&#34;: [0.0084, 0.0013], &#34;3&#34;: [0.025, 0.0011], &#34;6&#34;: [0.0157, 0.0022]}" data-rates="{&#34;1&#34;: 1.0785, &#34;12&#34;: 16.8783, &#34;3&#34;: 59.0933, &#34;6&#34;: 34.2154}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dovarc/">Other video equipment</a><span class="measure" hidden>Video and audio equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">16.9%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0005], &#34;12&#34;: [0.0081, 0.0074], &#34;3&#34;: [0.0091, 0.004], &#34;6&#34;: [0.0092, 0.007]}" data-rates="{&#34;1&#34;: 0.2935, &#34;12&#34;: 3.6541, &#34;3&#34;: 4.132, &#34;6&#34;: 4.2434}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dschrc/">Housing at schools</a><span class="measure" hidden>Accommodations</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0017, 0.0018], &#34;12&#34;: [0.0079, 0.0124], &#34;3&#34;: [0.0096, 0.0185], &#34;6&#34;: [0.0114, 0.0082]}" data-rates="{&#34;1&#34;: -0.5478, &#34;12&#34;: 2.4385, &#34;3&#34;: 3.1088, &#34;6&#34;: 3.6781}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dctvrc/">Cable, satellite, and other live television services</a><span class="measure" hidden>Audio-video, photographic, and information processing equipment services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">2.4%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0003, -0.0036], &#34;12&#34;: [0.0077, -0.001], &#34;3&#34;: [0.0308, -0.0215], &#34;6&#34;: [0.016, -0.0084]}" data-rates="{&#34;1&#34;: -0.0783, &#34;12&#34;: 1.8967, &#34;3&#34;: 7.9305, &#34;6&#34;: 4.0742}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmdfrc/">Membership clubs and participant sports centers</a><span class="measure" hidden>Membership clubs, sports centers, parks, theaters, and museums</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.9%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0007, 0.0015], &#34;12&#34;: [0.0076, 0.0086], &#34;3&#34;: [-0.0013, 0.0153], &#34;6&#34;: [0.0003, 0.014]}" data-rates="{&#34;1&#34;: -0.1473, &#34;12&#34;: 1.5235, &#34;3&#34;: -0.2557, &#34;6&#34;: 0.0672}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmltrc/">Beer</a><span class="measure" hidden>Alcoholic beverages purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">1.5%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0024, -0.0015], &#34;12&#34;: [0.0072, 0.0098], &#34;3&#34;: [0.0268, 0.0003], &#34;6&#34;: [0.0156, 0.0135]}" data-rates="{&#34;1&#34;: 0.8324, &#34;12&#34;: 2.4095, &#34;3&#34;: 9.3715, &#34;6&#34;: 5.3797}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpaprc/">Household paper products</a><span class="measure" hidden>Household supplies</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">2.4%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0039, -0.0008], &#34;12&#34;: [0.007, -0.0001], &#34;3&#34;: [-0.0148, 0.0021], &#34;6&#34;: [0.0092, 0.0088]}" data-rates="{&#34;1&#34;: -2.351, &#34;12&#34;: 3.98, &#34;3&#34;: -8.5285, &#34;6&#34;: 5.199}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dboarc/">Pleasure boats</a><span class="measure" hidden>Pleasure boats, aircraft, and other recreational vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0037, -0.0009], &#34;12&#34;: [0.0069, -0.0005], &#34;3&#34;: [-0.0141, 0.0035], &#34;6&#34;: [0.0088, 0.0121]}" data-rates="{&#34;1&#34;: -2.3505, &#34;12&#34;: 3.98, &#34;3&#34;: -8.5268, &#34;6&#34;: 5.1996}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drevrc/">Other recreational vehicles</a><span class="measure" hidden>Pleasure boats, aircraft, and other recreational vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0013, -0.0003], &#34;12&#34;: [0.0069, 0.0014], &#34;3&#34;: [0.0047, 0.0087], &#34;6&#34;: [0.0079, 0.0096]}" data-rates="{&#34;1&#34;: 1.4984, &#34;12&#34;: 8.0153, &#34;3&#34;: 5.3301, &#34;6&#34;: 9.3981}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dwtcrc/">Watches</a><span class="measure" hidden>Jewelry and watches</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">8.0%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0002], &#34;12&#34;: [0.0068, 0.0089], &#34;3&#34;: [0.0072, 0.002], &#34;6&#34;: [0.0086, 0.0106]}" data-rates="{&#34;1&#34;: 0.1441, &#34;12&#34;: 1.6071, &#34;3&#34;: 1.7101, &#34;6&#34;: 2.0626}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dvedrc/">Commercial and vocational schools</a><span class="measure" hidden>Education services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">1.6%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0005], &#34;12&#34;: [0.0067, 0.0068], &#34;3&#34;: [0.0085, 0.0041], &#34;6&#34;: [0.0075, 0.0064]}" data-rates="{&#34;1&#34;: 0.3465, &#34;12&#34;: 4.1799, &#34;3&#34;: 5.311, &#34;6&#34;: 4.7602}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcfdrc/">Food supplied to civilians</a><span class="measure" hidden>Food furnished to employees (including military)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0016, -0.0012], &#34;12&#34;: [0.0066, -0.0131], &#34;3&#34;: [0.0161, -0.0166], &#34;6&#34;: [0.0189, -0.0031]}" data-rates="{&#34;1&#34;: 0.9075, &#34;12&#34;: 3.7595, &#34;3&#34;: 9.476, &#34;6&#34;: 11.4527}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtvsrc/">Televisions</a><span class="measure" hidden>Video and audio equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">3.8%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0013, 0.0005], &#34;12&#34;: [0.0066, 0.0045], &#34;3&#34;: [0.0023, 0.0045], &#34;6&#34;: [0.0021, 0.0048]}" data-rates="{&#34;1&#34;: -2.4143, &#34;12&#34;: 12.9664, &#34;3&#34;: 4.3176, &#34;6&#34;: 3.9613}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dodsrc/">Other delivery services (by non-U.S. postal facilities)</a><span class="measure" hidden>Postal and delivery services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">13.0%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0089, 0.0067], &#34;12&#34;: [0.0063, -0.0222], &#34;3&#34;: [0.0439, 0.0115], &#34;6&#34;: [0.055, -0.0149]}" data-rates="{&#34;1&#34;: 1.1305, &#34;12&#34;: 0.8483, &#34;3&#34;: 5.5733, &#34;6&#34;: 7.1939}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcelrc/">Cellular telephone services</a><span class="measure" hidden>Telecommunication services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">−0.02</td>
+        <td class="pc-share pc-wide">0.8%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0054, -0.0028], &#34;12&#34;: [0.0062, 0.0038], &#34;3&#34;: [0.0422, -0.0227], &#34;6&#34;: [0.0133, -0.0148]}" data-rates="{&#34;1&#34;: 1.7423, &#34;12&#34;: 1.9742, &#34;3&#34;: 14.0979, &#34;6&#34;: 4.2004}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dclfrc/">Clocks, lamps, lighting fixtures, and other household decorative items</a><span class="measure" hidden>Furniture and furnishings</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.0%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0017, -0.0006], &#34;12&#34;: [0.006, -0.0012], &#34;3&#34;: [-0.0066, -0.0065], &#34;6&#34;: [0.0002, -0.0007]}" data-rates="{&#34;1&#34;: 1.15, &#34;12&#34;: 4.0301, &#34;3&#34;: -4.4126, &#34;6&#34;: 0.1131}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmilrc/">Fresh milk</a><span class="measure" hidden>Milk, dairy products, and eggs</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0015, 0.0023], &#34;12&#34;: [0.0059, 0.0087], &#34;3&#34;: [0.0202, 0.0231], &#34;6&#34;: [-0.0024, 0.0259]}" data-rates="{&#34;1&#34;: 1.0116, &#34;12&#34;: 4.0956, &#34;3&#34;: 14.5469, &#34;6&#34;: -1.6892}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnecrc/">Nonelectric cookware and tableware</a><span class="measure" hidden>Glassware, tableware, and household utensils</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.1%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0027, 0.0], &#34;12&#34;: [0.0059, 0.0021], &#34;3&#34;: [0.0147, 0.0043], &#34;6&#34;: [0.0079, 0.0047]}" data-rates="{&#34;1&#34;: 2.609, &#34;12&#34;: 5.6799, &#34;3&#34;: 14.7868, &#34;6&#34;: 7.7036}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmhprc/">Miscellaneous household products</a><span class="measure" hidden>Household supplies</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.7%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0023, -0.002], &#34;12&#34;: [0.0059, -0.0002], &#34;3&#34;: [0.0247, -0.0077], &#34;6&#34;: [0.0061, -0.004]}" data-rates="{&#34;1&#34;: 4.53, &#34;12&#34;: 11.4626, &#34;3&#34;: 63.7069, &#34;6&#34;: 11.9959}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dicorc/">Other imputed commissions</a><span class="measure" hidden>Indirect commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">11.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0013, 0.0015], &#34;12&#34;: [0.0058, 0.0058], &#34;3&#34;: [0.0062, 0.0106], &#34;6&#34;: [0.0043, 0.0068]}" data-rates="{&#34;1&#34;: 1.2689, &#34;12&#34;: 5.4708, &#34;3&#34;: 5.9634, &#34;6&#34;: 4.1038}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfisrc/">Fish and seafood</a><span class="measure" hidden>Food purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">5.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0035, 0.0034], &#34;12&#34;: [0.0057, 0.0038], &#34;3&#34;: [0.0139, 0.0377], &#34;6&#34;: [0.013, 0.0059]}" data-rates="{&#34;1&#34;: 0.9493, &#34;12&#34;: 1.4919, &#34;3&#34;: 3.7183, &#34;6&#34;: 3.4917}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgrarc/">Cereals</a><span class="measure" hidden>Cereals and bakery products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.5%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0017], &#34;12&#34;: [0.0057, 0.0051], &#34;3&#34;: [0.0073, 0.0107], &#34;6&#34;: [0.0068, 0.0086]}" data-rates="{&#34;1&#34;: 0.408, &#34;12&#34;: 3.8298, &#34;3&#34;: 4.9092, &#34;6&#34;: 4.6657}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmenrc/">Residential mental health and substance abuse</a><span class="measure" hidden>Social assistance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.8%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0011, 0.0005], &#34;12&#34;: [0.0055, -0.0008], &#34;3&#34;: [0.0076, 0.0001], &#34;6&#34;: [0.0147, -0.0017]}" data-rates="{&#34;1&#34;: 1.7605, &#34;12&#34;: 9.3464, &#34;3&#34;: 12.7386, &#34;6&#34;: 27.7234}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlubrc/">Lubricants and fluids</a><span class="measure" hidden>Motor vehicle fuels, lubricants, and fluids</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">9.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0042, 0.0], &#34;12&#34;: [0.0053, -0.0039], &#34;3&#34;: [0.0209, -0.0014], &#34;6&#34;: [0.0094, -0.0068]}" data-rates="{&#34;1&#34;: 7.7468, &#34;12&#34;: 9.6999, &#34;3&#34;: 44.1345, &#34;6&#34;: 17.9858}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpicrc/">Photo studios</a><span class="measure" hidden>Audio-video, photographic, and information processing equipment services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">9.7%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0008, -0.0007], &#34;12&#34;: [0.0053, 0.0018], &#34;3&#34;: [0.0125, -0.0049], &#34;6&#34;: [0.0051, -0.0007]}" data-rates="{&#34;1&#34;: 0.6886, &#34;12&#34;: 4.4374, &#34;3&#34;: 10.8785, &#34;6&#34;: 4.2898}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dholrc/">Package tours</a><span class="measure" hidden>Other recreational services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.4%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0006, 0.0008], &#34;12&#34;: [0.0052, 0.0051], &#34;3&#34;: [0.0207, 0.0075], &#34;6&#34;: [0.0028, 0.0022]}" data-rates="{&#34;1&#34;: -0.154, &#34;12&#34;: 1.4035, &#34;3&#34;: 5.7865, &#34;6&#34;: 0.7855}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpourc/">Poultry</a><span class="measure" hidden>Meats and poultry</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">1.4%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.0004], &#34;12&#34;: [0.0051, 0.0015], &#34;3&#34;: [0.006, 0.0074], &#34;6&#34;: [0.0058, 0.0031]}" data-rates="{&#34;1&#34;: 1.5121, &#34;12&#34;: 12.1408, &#34;3&#34;: 15.1285, &#34;6&#34;: 13.7626}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddcerc/">Exchange-listed equities</a><span class="measure" hidden>Direct commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">12.1%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0004, 0.0003], &#34;12&#34;: [0.005, 0.0093], &#34;3&#34;: [0.0051, 0.0046], &#34;6&#34;: [0.0045, 0.0068]}" data-rates="{&#34;1&#34;: 0.2638, &#34;12&#34;: 3.5624, &#34;3&#34;: 3.7393, &#34;6&#34;: 3.2706}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfarrc/">Rental value of farm dwellings</a><span class="measure" hidden>Housing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">3.6%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0004, 0.0006], &#34;12&#34;: [0.005, 0.0055], &#34;3&#34;: [0.0027, 0.0033], &#34;6&#34;: [-0.0004, 0.0046]}" data-rates="{&#34;1&#34;: 0.3259, &#34;12&#34;: 4.218, &#34;3&#34;: 2.2074, &#34;6&#34;: -0.3418}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtherc/">Other personal business services</a><span class="measure" hidden>Accounting and other business services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0004, 0.0026], &#34;12&#34;: [0.0049, 0.0211], &#34;3&#34;: [-0.007, 0.031], &#34;6&#34;: [0.0098, 0.0217]}" data-rates="{&#34;1&#34;: -0.1945, &#34;12&#34;: 2.4669, &#34;3&#34;: -3.3746, &#34;6&#34;: 5.0176}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmhsrc/">Other household services</a><span class="measure" hidden>Household maintenance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">2.5%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0007, 0.0], &#34;12&#34;: [0.0048, 0.0019], &#34;3&#34;: [0.0057, 0.0033], &#34;6&#34;: [0.0057, 0.0043]}" data-rates="{&#34;1&#34;: 0.3583, &#34;12&#34;: 2.4483, &#34;3&#34;: 2.902, &#34;6&#34;: 2.9616}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dclerc/">Household cleaning products</a><span class="measure" hidden>Household supplies</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.4%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.001, 0.022], &#34;12&#34;: [0.0048, 0.0215], &#34;3&#34;: [0.0042, 0.0895], &#34;6&#34;: [0.0104, 0.0514]}" data-rates="{&#34;1&#34;: 0.8537, &#34;12&#34;: 3.6026, &#34;3&#34;: 3.4002, &#34;6&#34;: 8.2295}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtrurc/">Trust, fiduciary, and custody activities</a><span class="measure" hidden>Financial service charges, fees, and commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">3.6%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0002, 0.0], &#34;12&#34;: [0.0047, 0.0034], &#34;3&#34;: [0.0024, 0.0023], &#34;6&#34;: [0.001, 0.0019]}" data-rates="{&#34;1&#34;: 0.136, &#34;12&#34;: 3.0503, &#34;3&#34;: 1.599, &#34;6&#34;: 0.6692}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfunrc/">Funeral and burial services</a><span class="measure" hidden>Professional and other services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.1%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0012, 0.0045], &#34;12&#34;: [0.0046, 0.0151], &#34;3&#34;: [0.0167, 0.0273], &#34;6&#34;: [0.0356, 0.0292]}" data-rates="{&#34;1&#34;: 0.4815, &#34;12&#34;: 1.9846, &#34;3&#34;: 6.9745, &#34;6&#34;: 15.824}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtaprc/">Tax preparation and other related services</a><span class="measure" hidden>Accounting and other business services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">2.0%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0004, 0.0003], &#34;12&#34;: [0.0045, 0.0047], &#34;3&#34;: [0.0057, 0.0028], &#34;6&#34;: [0.0051, 0.0044]}" data-rates="{&#34;1&#34;: 0.3472, &#34;12&#34;: 4.1805, &#34;3&#34;: 5.3109, &#34;6&#34;: 4.7601}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dhslrc/">Higher education school lunches</a><span class="measure" hidden>Meals at schools</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0001, 0.0], &#34;12&#34;: [0.0042, 0.0014], &#34;3&#34;: [0.0009, 0.0006], &#34;6&#34;: [0.0018, 0.0013]}" data-rates="{&#34;1&#34;: -0.1801, &#34;12&#34;: 7.5888, &#34;3&#34;: 1.6251, &#34;6&#34;: 3.1733}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/la000232/">Audio streaming and radio services (including satellite radio)</a><span class="measure" hidden>Video and audio streaming and rental</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">7.6%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0009, 0.0008], &#34;12&#34;: [0.0041, 0.0053], &#34;3&#34;: [0.0064, 0.0064], &#34;6&#34;: [0.0015, 0.0047]}" data-rates="{&#34;1&#34;: 0.6675, &#34;12&#34;: 2.9477, &#34;3&#34;: 4.6494, &#34;6&#34;: 1.0383}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpftrc/">Parking fees and tolls</a><span class="measure" hidden>Other motor vehicle services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">2.9%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.005, -0.0006], &#34;12&#34;: [0.0039, 0.0025], &#34;3&#34;: [-0.0169, 0.001], &#34;6&#34;: [-0.0037, -0.0019]}" data-rates="{&#34;1&#34;: 7.7972, &#34;12&#34;: 6.173, &#34;3&#34;: -21.9963, &#34;6&#34;: -5.2438}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/doverc/">Video discs, tapes, and permanent digital downloads</a><span class="measure" hidden>Recording media</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">6.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [0.0038, 0.0033], &#34;3&#34;: [0.0016, 0.0014], &#34;6&#34;: [0.0024, 0.0043]}" data-rates="{&#34;1&#34;: -0.0354, &#34;12&#34;: 5.2377, &#34;3&#34;: 2.2124, &#34;6&#34;: 3.3975}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddryrc/">Laundry and drycleaning services</a><span class="measure" hidden>Clothing and footwear services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0002, 0.0003], &#34;12&#34;: [0.0038, 0.0025], &#34;3&#34;: [0.0044, 0.0014], &#34;6&#34;: [0.0027, 0.0023]}" data-rates="{&#34;1&#34;: 0.2508, &#34;12&#34;: 4.4984, &#34;3&#34;: 5.2208, &#34;6&#34;: 3.2054}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcforc/">Community food and housing, emergency, other relief services</a><span class="measure" hidden>Social assistance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0003, -0.0002], &#34;12&#34;: [0.0035, 0.0037], &#34;3&#34;: [0.0023, -0.0006], &#34;6&#34;: [0.0046, -0.0006]}" data-rates="{&#34;1&#34;: 0.3186, &#34;12&#34;: 3.9262, &#34;3&#34;: 2.658, &#34;6&#34;: 5.3635}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dunsrc/">Labor organization dues</a><span class="measure" hidden>Professional and other services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.9%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0002, 0.0002], &#34;12&#34;: [0.0034, 0.0047], &#34;3&#34;: [0.0011, 0.0038], &#34;6&#34;: [0.0041, 0.0044]}" data-rates="{&#34;1&#34;: 0.2427, &#34;12&#34;: 3.3232, &#34;3&#34;: 1.1073, &#34;6&#34;: 4.0888}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnscrc/">Day care and nursery schools</a><span class="measure" hidden>Nursery, elementary, and secondary schools</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0002, 0.0005], &#34;12&#34;: [0.0034, 0.0015], &#34;3&#34;: [0.0032, 0.0054], &#34;6&#34;: [0.0021, 0.0008]}" data-rates="{&#34;1&#34;: 0.1889, &#34;12&#34;: 2.7626, &#34;3&#34;: 2.7274, &#34;6&#34;: 1.7138}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dsadrc/">Social advocacy and civic and social organizations</a><span class="measure" hidden>Social services and religious activities</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.8%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0018, 0.0003], &#34;12&#34;: [0.0032, 0.0032], &#34;3&#34;: [0.0052, 0.0033], &#34;6&#34;: [0.0029, 0.0028]}" data-rates="{&#34;1&#34;: 3.2266, &#34;12&#34;: 5.4705, &#34;3&#34;: 9.4484, &#34;6&#34;: 5.4163}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/daxsrc/">Professional association dues</a><span class="measure" hidden>Professional and other services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0], &#34;12&#34;: [0.0031, 0.0073], &#34;3&#34;: [0.0003, 0.0], &#34;6&#34;: [0.003, 0.0031]}" data-rates="{&#34;1&#34;: 0.0273, &#34;12&#34;: 1.2092, &#34;3&#34;: 0.1287, &#34;6&#34;: 1.1916}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmlbrc/">Medical laboratories</a><span class="measure" hidden>Paramedical services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">1.2%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0011, -0.0003], &#34;12&#34;: [0.0029, -0.0016], &#34;3&#34;: [0.0068, -0.0038], &#34;6&#34;: [0.0031, -0.0021]}" data-rates="{&#34;1&#34;: 3.9649, &#34;12&#34;: 10.5382, &#34;3&#34;: 26.4858, &#34;6&#34;: 11.3062}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlpfrc/">Other fuels</a><span class="measure" hidden>Fuel oil and other fuels</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">10.5%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0005, 0.0004], &#34;12&#34;: [0.0028, 0.0041], &#34;3&#34;: [0.0056, 0.006], &#34;6&#34;: [0.0045, 0.0049]}" data-rates="{&#34;1&#34;: 0.247, &#34;12&#34;: 1.3904, &#34;3&#34;: 2.8422, &#34;6&#34;: 2.3089}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/deldrc/">Homes for the elderly</a><span class="measure" hidden>Social assistance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.4%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0019, 0.003], &#34;12&#34;: [0.0027, 0.0074], &#34;3&#34;: [-0.0074, 0.0148], &#34;6&#34;: [-0.0007, 0.0103]}" data-rates="{&#34;1&#34;: 1.1829, &#34;12&#34;: 1.8212, &#34;3&#34;: -4.5079, &#34;6&#34;: -0.4402}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dwctrc/">Window coverings</a><span class="measure" hidden>Furniture and furnishings</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">1.8%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0019, 0.0009], &#34;12&#34;: [0.0027, 0.004], &#34;3&#34;: [0.0063, 0.0045], &#34;6&#34;: [-0.0007, 0.0016]}" data-rates="{&#34;1&#34;: 2.3818, &#34;12&#34;: 3.3062, &#34;3&#34;: 8.0263, &#34;6&#34;: -0.3249}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmusrc/">Museums and libraries</a><span class="measure" hidden>Membership clubs, sports centers, parks, theaters, and museums</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0001], &#34;12&#34;: [0.0027, 0.001], &#34;3&#34;: [0.0022, 0.0019], &#34;6&#34;: [0.0016, 0.0023]}" data-rates="{&#34;1&#34;: 0.4615, &#34;12&#34;: 13.2728, &#34;3&#34;: 11.0984, &#34;6&#34;: 7.9732}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpstrc/">First-class postal service (by U.S. Postal Service)</a><span class="measure" hidden>Postal and delivery services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">13.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0008, 0.0005], &#34;12&#34;: [0.0024, 0.002], &#34;3&#34;: [0.0085, 0.0051], &#34;6&#34;: [0.0067, 0.0024]}" data-rates="{&#34;1&#34;: 0.2464, &#34;12&#34;: 0.6984, &#34;3&#34;: 2.5403, &#34;6&#34;: 1.9726}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/la001083/">New foreign light trucks</a><span class="measure" hidden>New light trucks</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.7%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0001, 0.0001], &#34;12&#34;: [0.0023, 0.0017], &#34;3&#34;: [0.0042, -0.0006], &#34;6&#34;: [0.0025, 0.002]}" data-rates="{&#34;1&#34;: -0.1696, &#34;12&#34;: 3.1619, &#34;3&#34;: 5.8955, &#34;6&#34;: 3.4376}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dvocrc/">Vocational rehabilitation services</a><span class="measure" hidden>Social assistance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0029, 0.0006], &#34;12&#34;: [0.0021, 0.0041], &#34;3&#34;: [0.0303, -0.0005], &#34;6&#34;: [0.0051, 0.0102]}" data-rates="{&#34;1&#34;: 1.1906, &#34;12&#34;: 0.7636, &#34;3&#34;: 12.813, &#34;6&#34;: 1.9574}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtmerc/">Therapeutic medical equipment</a><span class="measure" hidden>Therapeutic appliances and equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.8%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, -0.0004], &#34;12&#34;: [0.0021, 0.0086], &#34;3&#34;: [0.0004, -0.0072], &#34;6&#34;: [-0.0006, 0.004]}" data-rates="{&#34;1&#34;: null, &#34;12&#34;: null, &#34;3&#34;: null, &#34;6&#34;: null}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnfrrc/">Net expenditures abroad by U.S. residents</a><span class="measure" hidden>Other nondurable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">–</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0001], &#34;12&#34;: [0.0021, 0.0021], &#34;3&#34;: [0.0019, 0.0011], &#34;6&#34;: [0.0017, 0.0016]}" data-rates="{&#34;1&#34;: 0.2164, &#34;12&#34;: 3.0329, &#34;3&#34;: 2.6931, &#34;6&#34;: 2.5167}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtmhrc/">Tenant-occupied mobile homes</a><span class="measure" hidden>Rental of tenant-occupied nonfarm housing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.0%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0002, 0.0002], &#34;12&#34;: [0.002, 0.0021], &#34;3&#34;: [0.0027, 0.0028], &#34;6&#34;: [0.0023, 0.0039]}" data-rates="{&#34;1&#34;: -0.7308, &#34;12&#34;: 6.3397, &#34;3&#34;: 8.5168, &#34;6&#34;: 7.2364}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlgrrc/">Clothing repair, rental, and alterations</a><span class="measure" hidden>Clothing and footwear services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">6.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0003], &#34;12&#34;: [0.0019, 0.0013], &#34;3&#34;: [0.0036, 0.0024], &#34;6&#34;: [0.0021, 0.001]}" data-rates="{&#34;1&#34;: 0.0512, &#34;12&#34;: 1.4705, &#34;3&#34;: 2.849, &#34;6&#34;: 1.6787}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dndcrc/">New domestic autos</a><span class="measure" hidden>New autos</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0002, 0.0001], &#34;12&#34;: [0.0019, 0.0014], &#34;3&#34;: [0.0007, 0.0015], &#34;6&#34;: [0.002, 0.0009]}" data-rates="{&#34;1&#34;: -0.3521, &#34;12&#34;: 3.5567, &#34;3&#34;: 1.3374, &#34;6&#34;: 3.7383}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dapirc/">Repair and rental of audio-visual, photographic, and information processing equipment</a><span class="measure" hidden>Audio-video, photographic, and information processing equipment services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.6%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0001, -0.0004], &#34;12&#34;: [0.0019, 0.0126], &#34;3&#34;: [-0.001, 0.0041], &#34;6&#34;: [-0.002, 0.0026]}" data-rates="{&#34;1&#34;: -0.035, &#34;12&#34;: 0.4671, &#34;3&#34;: -0.2496, &#34;6&#34;: -0.5143}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpenrc/">Pension funds</a><span class="measure" hidden>Financial services furnished without payment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">0.5%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0003, 0.0], &#34;12&#34;: [0.0017, 0.0008], &#34;3&#34;: [0.0017, 0.0023], &#34;6&#34;: [0.0015, 0.0009]}" data-rates="{&#34;1&#34;: 0.4481, &#34;12&#34;: 2.8101, &#34;3&#34;: 2.8512, &#34;6&#34;: 2.5658}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/deaprc/">Electric appliances for personal care</a><span class="measure" hidden>Personal care products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.8%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0014, 0.0005], &#34;12&#34;: [0.0017, 0.0028], &#34;3&#34;: [0.0043, 0.0027], &#34;6&#34;: [-0.0006, 0.0009]}" data-rates="{&#34;1&#34;: 2.3827, &#34;12&#34;: 3.2878, &#34;3&#34;: 8.0077, &#34;6&#34;: -0.3786}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmovrc/">Motion picture theaters</a><span class="measure" hidden>Admissions to specified spectator amusements</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0001], &#34;12&#34;: [0.0016, 0.0016], &#34;3&#34;: [0.0021, 0.001], &#34;6&#34;: [0.0018, 0.0015]}" data-rates="{&#34;1&#34;: 0.3469, &#34;12&#34;: 4.18, &#34;3&#34;: 5.3121, &#34;6&#34;: 4.7592}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmdprc/">Meals at drinking places</a><span class="measure" hidden>Other purchased meals</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0002], &#34;12&#34;: [0.0016, 0.0014], &#34;3&#34;: [0.0018, 0.0002], &#34;6&#34;: [0.0016, 0.0008]}" data-rates="{&#34;1&#34;: 0.233, &#34;12&#34;: 3.3123, &#34;3&#34;: 3.7583, &#34;6&#34;: 3.3401}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgivrc/">Foundations and grantmaking and giving services to households</a><span class="measure" hidden>Social services and religious activities</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0015, 0.0016], &#34;12&#34;: [0.0015, 0.0151], &#34;3&#34;: [-0.0034, 0.0109], &#34;6&#34;: [-0.0061, 0.0175]}" data-rates="{&#34;1&#34;: 1.2354, &#34;12&#34;: 1.1889, &#34;3&#34;: -2.6259, &#34;6&#34;: -4.6425}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dctmrc/">Coffee, tea, and other beverage materials</a><span class="measure" hidden>Nonalcoholic beverages purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">1.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0008, -0.0002], &#34;12&#34;: [0.0014, 0.0], &#34;3&#34;: [-0.0032, 0.0006], &#34;6&#34;: [0.0018, 0.0022]}" data-rates="{&#34;1&#34;: -2.3503, &#34;12&#34;: 3.9801, &#34;3&#34;: -8.5287, &#34;6&#34;: 5.1991}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dbcyrc/">Bicycles and accessories</a><span class="measure" hidden>Sports and recreational vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0014, 0.0023], &#34;3&#34;: [0.0024, 0.002], &#34;6&#34;: [0.001, 0.0022]}" data-rates="{&#34;1&#34;: 0.013, &#34;12&#34;: 3.0958, &#34;3&#34;: 5.4782, &#34;6&#34;: 2.233}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmscrc/">Musical instruments</a><span class="measure" hidden>Recreational goods and vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.1%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0007, -0.0002], &#34;12&#34;: [0.0014, 0.0], &#34;3&#34;: [-0.0027, 0.0002], &#34;6&#34;: [0.0008, 0.0015]}" data-rates="{&#34;1&#34;: -1.6514, &#34;12&#34;: 3.4028, &#34;3&#34;: -6.4985, &#34;6&#34;: 1.9974}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drrerc/">Maintenance and repair of recreational vehicles and sports equipment</a><span class="measure" hidden>Other recreational services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.4%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0003, -0.0001], &#34;12&#34;: [0.0014, 0.0011], &#34;3&#34;: [0.0016, 0.0006], &#34;6&#34;: [0.0013, 0.0013]}" data-rates="{&#34;1&#34;: 0.8588, &#34;12&#34;: 4.0064, &#34;3&#34;: 4.6656, &#34;6&#34;: 3.8064}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dsiarc/">Other social assistance, not elsewhere classified</a><span class="measure" hidden>Social assistance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0003, -0.0005], &#34;12&#34;: [0.0013, 0.0], &#34;3&#34;: [-0.0001, -0.0021], &#34;6&#34;: [0.002, 0.0009]}" data-rates="{&#34;1&#34;: -0.5916, &#34;12&#34;: 2.1967, &#34;3&#34;: -0.1935, &#34;6&#34;: 3.4972}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dsearc/">Small electric household appliances</a><span class="measure" hidden>Household appliances</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0002, 0.0], &#34;12&#34;: [0.0013, 0.0001], &#34;3&#34;: [0.0023, -0.001], &#34;6&#34;: [0.002, -0.0013]}" data-rates="{&#34;1&#34;: -0.4159, &#34;12&#34;: 2.9861, &#34;3&#34;: 5.2101, &#34;6&#34;: 4.6994}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/debkrc/">Educational books</a><span class="measure" hidden>Other durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0], &#34;12&#34;: [0.0013, 0.0012], &#34;3&#34;: [0.001, -0.0002], &#34;6&#34;: [0.0018, 0.0017]}" data-rates="{&#34;1&#34;: 0.2932, &#34;12&#34;: 3.9746, &#34;3&#34;: 3.0473, &#34;6&#34;: 5.6649}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/deslrc/">Elementary and secondary school lunches</a><span class="measure" hidden>Meals at schools</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0002], &#34;12&#34;: [0.0011, 0.0008], &#34;3&#34;: [0.002, 0.0014], &#34;6&#34;: [0.0012, 0.0006]}" data-rates="{&#34;1&#34;: 0.0503, &#34;12&#34;: 1.47, &#34;3&#34;: 2.8481, &#34;6&#34;: 1.6781}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnfcrc/">New foreign autos</a><span class="measure" hidden>New autos</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0011, 0.0008], &#34;3&#34;: [0.0011, 0.0007], &#34;6&#34;: [0.0006, 0.0008]}" data-rates="{&#34;1&#34;: -0.0828, &#34;12&#34;: 3.7321, &#34;3&#34;: 3.719, &#34;6&#34;: 1.9352}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dparrc/">Pari-mutuel net receipts</a><span class="measure" hidden>Gambling</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.7%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.001, 0.0004], &#34;3&#34;: [0.0002, 0.0002], &#34;6&#34;: [0.0004, 0.0003]}" data-rates="{&#34;1&#34;: -0.1802, &#34;12&#34;: 7.5886, &#34;3&#34;: 1.6263, &#34;6&#34;: 3.1719}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drtdrc/">Audio discs, tapes, vinyl, and permanent digital downloads</a><span class="measure" hidden>Recording media</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">7.6%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0009, 0.0015], &#34;3&#34;: [0.0001, 0.0], &#34;6&#34;: [0.0009, 0.0003]}" data-rates="{&#34;1&#34;: 0.1531, &#34;12&#34;: 2.5723, &#34;3&#34;: 0.3614, &#34;6&#34;: 2.6502}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlocrc/">Land-line telephone services, local charges</a><span class="measure" hidden>Telecommunication services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.6%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0045, -0.0036], &#34;12&#34;: [0.0008, -0.0068], &#34;3&#34;: [-0.0067, -0.0362], &#34;6&#34;: [0.0089, -0.0171]}" data-rates="{&#34;1&#34;: -1.3234, &#34;12&#34;: 0.2458, &#34;3&#34;: -1.9185, &#34;6&#34;: 2.6322}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddairc/">Processed dairy products</a><span class="measure" hidden>Milk, dairy products, and eggs</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">0.2%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0001], &#34;12&#34;: [0.0008, 0.0057], &#34;3&#34;: [0.0013, 0.0156], &#34;6&#34;: [0.0009, 0.0091]}" data-rates="{&#34;1&#34;: 0.1088, &#34;12&#34;: 0.9649, &#34;3&#34;: 1.5618, &#34;6&#34;: 1.1058}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfinrc/">Net household insurance</a><span class="measure" hidden>Insurance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">1.0%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0011, 0.0], &#34;12&#34;: [0.0007, -0.0026], &#34;3&#34;: [0.0067, 0.0024], &#34;6&#34;: [0.0112, -0.0004]}" data-rates="{&#34;1&#34;: 0.7168, &#34;12&#34;: 0.4563, &#34;3&#34;: 4.5343, &#34;6&#34;: 7.8136}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfatrc/">Fats and oils</a><span class="measure" hidden>Food purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0005, 0.0001], &#34;12&#34;: [0.0007, -0.0007], &#34;3&#34;: [0.002, 0.0012], &#34;6&#34;: [0.0003, 0.0028]}" data-rates="{&#34;1&#34;: 4.0111, &#34;12&#34;: 4.9569, &#34;3&#34;: 15.1115, &#34;6&#34;: 2.2432}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcsmrc/">Clothing materials</a><span class="measure" hidden>Other clothing materials and footwear</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0006, 0.0012], &#34;3&#34;: [0.0003, -0.0015], &#34;6&#34;: [0.0002, 0.0019]}" data-rates="{&#34;1&#34;: -0.0326, &#34;12&#34;: 1.3277, &#34;3&#34;: 0.6363, &#34;6&#34;: 0.4004}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlwnrc/">Outdoor equipment and supplies</a><span class="measure" hidden>Tools and equipment for house and garden</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, -0.0006], &#34;12&#34;: [0.0006, -0.0067], &#34;3&#34;: [0.0022, -0.0071], &#34;6&#34;: [0.0011, -0.0072]}" data-rates="{&#34;1&#34;: 0.0187, &#34;12&#34;: 0.3127, &#34;3&#34;: 1.2476, &#34;6&#34;: 0.6143}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtlerc/">Truck leasing</a><span class="measure" hidden>Motor vehicle leasing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">0.3%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0044, -0.0003], &#34;12&#34;: [0.0006, -0.0038], &#34;3&#34;: [-0.0211, -0.0029], &#34;6&#34;: [0.0017, -0.0171]}" data-rates="{&#34;1&#34;: -3.1239, &#34;12&#34;: 0.2031, &#34;3&#34;: -13.9594, &#34;6&#34;: 0.8598}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmvrrc/">Motor vehicle rental</a><span class="measure" hidden>Other motor vehicle services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.2%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0006, 0.0009], &#34;3&#34;: [0.0001, 0.0], &#34;6&#34;: [0.0006, 0.0002]}" data-rates="{&#34;1&#34;: 0.1524, &#34;12&#34;: 2.5716, &#34;3&#34;: 0.3586, &#34;6&#34;: 2.6503}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dldtrc/">Land-line telephone services, long-distance charges</a><span class="measure" hidden>Telecommunication services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">2.6%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0041, -0.0017], &#34;12&#34;: [0.0005, 0.0075], &#34;3&#34;: [-0.0091, -0.0073], &#34;6&#34;: [-0.0028, 0.0081]}" data-rates="{&#34;1&#34;: -1.5293, &#34;12&#34;: 0.2502, &#34;3&#34;: -3.2683, &#34;6&#34;: -0.9892}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtatrc/">Tires</a><span class="measure" hidden>Motor vehicle parts and accessories</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">0.3%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0003, -0.0001], &#34;12&#34;: [0.0005, -0.0001], &#34;3&#34;: [-0.0011, 0.0002], &#34;6&#34;: [0.0006, 0.0008]}" data-rates="{&#34;1&#34;: -2.351, &#34;12&#34;: 3.9799, &#34;3&#34;: -8.5283, &#34;6&#34;: 5.1989}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dairrc/">Pleasure aircraft</a><span class="measure" hidden>Pleasure boats, aircraft, and other recreational vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0005, 0.0005], &#34;3&#34;: [0.0004, 0.0003], &#34;6&#34;: [0.0004, 0.0004]}" data-rates="{&#34;1&#34;: 0.2165, &#34;12&#34;: 3.0326, &#34;3&#34;: 2.6935, &#34;6&#34;: 2.5171}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgrhrc/">Group housing</a><span class="measure" hidden>Housing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0005, 0.0005], &#34;3&#34;: [0.0006, 0.0003], &#34;6&#34;: [0.0006, 0.0005]}" data-rates="{&#34;1&#34;: 0.3465, &#34;12&#34;: 4.1798, &#34;3&#34;: 5.308, &#34;6&#34;: 4.7587}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmfdrc/">Food supplied to military</a><span class="measure" hidden>Food furnished to employees (including military)</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">4.2%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0005, 0.0001], &#34;12&#34;: [0.0004, 0.0007], &#34;3&#34;: [0.0054, -0.0001], &#34;6&#34;: [0.0009, 0.0018]}" data-rates="{&#34;1&#34;: 1.1906, &#34;12&#34;: 0.7636, &#34;3&#34;: 12.817, &#34;6&#34;: 1.9574}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/domprc/">Other medical products</a><span class="measure" hidden>Pharmaceutical and other medical products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.8%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0058, 0.0013], &#34;12&#34;: [0.0003, 0.0108], &#34;3&#34;: [0.0189, 0.0042], &#34;6&#34;: [0.0254, 0.0188]}" data-rates="{&#34;1&#34;: 3.5112, &#34;12&#34;: -0.1172, &#34;3&#34;: 11.6245, &#34;6&#34;: 16.4505}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drbkrc/">Recreational books</a><span class="measure" hidden>Recreational goods and vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−0.1%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0002, 0.0], &#34;12&#34;: [0.0003, -0.0003], &#34;3&#34;: [0.0008, 0.0005], &#34;6&#34;: [0.0001, 0.0011]}" data-rates="{&#34;1&#34;: 4.011, &#34;12&#34;: 4.9559, &#34;3&#34;: 15.1112, &#34;6&#34;: 2.2431}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dsewrc/">Sewing items</a><span class="measure" hidden>Household supplies</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">5.0%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, -0.0003], &#34;12&#34;: [0.0003, -0.0033], &#34;3&#34;: [0.0011, -0.0035], &#34;6&#34;: [0.0005, -0.0036]}" data-rates="{&#34;1&#34;: 0.0179, &#34;12&#34;: 0.3126, &#34;3&#34;: 1.2473, &#34;6&#34;: 0.6142}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dalerc/">Auto leasing</a><span class="measure" hidden>Motor vehicle leasing</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [0.0003, 0.0015], &#34;3&#34;: [0.0008, 0.0014], &#34;6&#34;: [0.0009, 0.0016]}" data-rates="{&#34;1&#34;: 0.1081, &#34;12&#34;: 0.7799, &#34;3&#34;: 1.8315, &#34;6&#34;: 2.0581}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drelrc/">Religious organizations&#39; services to households</a><span class="measure" hidden>Social services and religious activities</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.8%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0001, 0.0], &#34;3&#34;: [0.0012, 0.0001], &#34;6&#34;: [0.0001, 0.0001]}" data-rates="{&#34;1&#34;: 0.0, &#34;12&#34;: 1.2283, &#34;3&#34;: 30.0013, &#34;6&#34;: 2.3454}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dffdrc/">Food produced and consumed on farms</a><span class="measure" hidden>Food and beverages purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">1.2%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0001, 0.0], &#34;3&#34;: [0.0, 0.0], &#34;6&#34;: [0.0, 0.0001]}" data-rates="{&#34;1&#34;: 0.1864, &#34;12&#34;: 3.8106, &#34;3&#34;: 2.036, &#34;6&#34;: 1.6725}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmicrc/">Standard clothing issued to military personnel</a><span class="measure" hidden>Other clothing materials and footwear</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">3.8%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0001, 0.0], &#34;3&#34;: [-0.0003, 0.0], &#34;6&#34;: [-0.0001, 0.0]}" data-rates="{&#34;1&#34;: 0.1299, &#34;12&#34;: 0.5404, &#34;3&#34;: -1.5014, &#34;6&#34;: -0.384}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/ddcorc/">Other direct commissions</a><span class="measure" hidden>Direct commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.5%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0001, 0.0001], &#34;3&#34;: [0.0002, 0.0002], &#34;6&#34;: [0.0001, 0.0002]}" data-rates="{&#34;1&#34;: -0.7314, &#34;12&#34;: 6.3393, &#34;3&#34;: 8.5171, &#34;6&#34;: 7.2367}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dsclrc/">Repair and hire of footwear</a><span class="measure" hidden>Clothing and footwear services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">6.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [0.0, 0.0], &#34;3&#34;: [0.0, 0.0], &#34;6&#34;: [0.0, 0.0]}" data-rates="{&#34;1&#34;: 0.0, &#34;12&#34;: 0.001, &#34;3&#34;: 0.0, &#34;6&#34;: 0.0}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmcyrc/">Motorcycles</a><span class="measure" hidden>Sports and recreational vehicles</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">0.0%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [0.0, 0.0003], &#34;3&#34;: [-0.0009, 0.0002], &#34;6&#34;: [-0.0004, 0.0001]}" data-rates="{&#34;1&#34;: 0.0834, &#34;12&#34;: -0.2922, &#34;3&#34;: -10.8671, &#34;6&#34;: -4.6528}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dgenrc/">Employment agency services</a><span class="measure" hidden>Accounting and other business services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−0.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [-0.0001, -0.0001], &#34;3&#34;: [0.0009, 0.0002], &#34;6&#34;: [-0.0001, -0.0003]}" data-rates="{&#34;1&#34;: 0.3096, &#34;12&#34;: -1.3089, &#34;3&#34;: 13.4283, &#34;6&#34;: -1.731}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dirrrc/">Railway transportation</a><span class="measure" hidden>Ground transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [-0.0001, -0.0001], &#34;3&#34;: [0.0007, 0.0002], &#34;6&#34;: [-0.0001, -0.0002]}" data-rates="{&#34;1&#34;: 0.3095, &#34;12&#34;: -1.3097, &#34;3&#34;: 13.426, &#34;6&#34;: -1.7307}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/diburc/">Intercity buses</a><span class="measure" hidden>Road transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0001, 0.0], &#34;12&#34;: [-0.0001, 0.0], &#34;3&#34;: [-0.0002, -0.0002], &#34;6&#34;: [-0.0005, 0.0001]}" data-rates="{&#34;1&#34;: -2.2301, &#34;12&#34;: -1.4522, &#34;3&#34;: -3.1617, &#34;6&#34;: -7.3606}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfdvrc/">Photo processing</a><span class="measure" hidden>Audio-video, photographic, and information processing equipment services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.5%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0001], &#34;12&#34;: [-0.0001, 0.0012], &#34;3&#34;: [-0.0023, 0.0011], &#34;6&#34;: [0.0008, 0.0004]}" data-rates="{&#34;1&#34;: 0.0805, &#34;12&#34;: -0.3388, &#34;3&#34;: -19.9672, &#34;6&#34;: 9.9459}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfrerc/">Repair of furniture, furnishings, and floor coverings</a><span class="measure" hidden>Household maintenance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−0.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [-0.0002, -0.0001], &#34;3&#34;: [0.0002, 0.0], &#34;6&#34;: [0.0, -0.0001]}" data-rates="{&#34;1&#34;: 1.8537, &#34;12&#34;: -11.4741, &#34;3&#34;: 12.2903, &#34;6&#34;: -2.0229}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/doiprc/">Calculators, typewriters, and other information processing equipment</a><span class="measure" hidden>Information processing equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−11.5%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0001, 0.0013], &#34;12&#34;: [-0.0002, 0.0081], &#34;3&#34;: [-0.0003, 0.0127], &#34;6&#34;: [0.0022, 0.0125]}" data-rates="{&#34;1&#34;: -0.0519, &#34;12&#34;: -0.0944, &#34;3&#34;: -0.1055, &#34;6&#34;: 0.9431}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/deyerc/">Corrective eyeglasses and contact lenses</a><span class="measure" hidden>Therapeutic appliances and equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−0.1%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0007], &#34;12&#34;: [-0.0003, 0.007], &#34;3&#34;: [-0.013, 0.0063], &#34;6&#34;: [0.0051, 0.0023]}" data-rates="{&#34;1&#34;: 0.0805, &#34;12&#34;: -0.3386, &#34;3&#34;: -19.9678, &#34;6&#34;: 9.9449}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dererc/">Repair of household appliances</a><span class="measure" hidden>Household maintenance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−0.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0001, 0.0004], &#34;12&#34;: [-0.0005, -0.0005], &#34;3&#34;: [0.0045, 0.001], &#34;6&#34;: [-0.0006, -0.0014]}" data-rates="{&#34;1&#34;: 0.3096, &#34;12&#34;: -1.3089, &#34;3&#34;: 13.4275, &#34;6&#34;: -1.7309}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dwatrc/">Water transportation</a><span class="measure" hidden>Public transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.3%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0, 0.0], &#34;12&#34;: [-0.0006, 0.0008], &#34;3&#34;: [-0.0008, 0.0], &#34;6&#34;: [-0.0017, 0.0013]}" data-rates="{&#34;1&#34;: 0.0, &#34;12&#34;: -7.4513, &#34;3&#34;: -11.1616, &#34;6&#34;: -22.0535}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dflmrc/">Film and photographic supplies</a><span class="measure" hidden>Recreational items</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−7.5%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0007, 0.0018], &#34;12&#34;: [-0.001, 0.0157], &#34;3&#34;: [-0.0042, 0.0205], &#34;6&#34;: [-0.0034, 0.0153]}" data-rates="{&#34;1&#34;: -0.1429, &#34;12&#34;: -0.1995, &#34;3&#34;: -0.81, &#34;6&#34;: -0.6513}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtinrc/">Net motor vehicle and other transportation insurance</a><span class="measure" hidden>Insurance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">−0.2%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0002, 0.0001], &#34;12&#34;: [-0.0011, 0.0019], &#34;3&#34;: [-0.0021, 0.001], &#34;6&#34;: [-0.0026, 0.0028]}" data-rates="{&#34;1&#34;: -0.7499, &#34;12&#34;: -3.9491, &#34;3&#34;: -7.6004, &#34;6&#34;: -9.3257}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcamrc/">Photographic equipment</a><span class="measure" hidden>Video, audio, photographic, and information processing equipment and media</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−3.9%</td>
+        <td class="pc-share pc-wide">&lt;0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.001, -0.0002], &#34;12&#34;: [-0.0015, 0.0016], &#34;3&#34;: [-0.0035, 0.003], &#34;6&#34;: [-0.0012, 0.0048]}" data-rates="{&#34;1&#34;: -1.7547, &#34;12&#34;: -2.6655, &#34;3&#34;: -5.9794, &#34;6&#34;: -2.0417}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmutrc/">Mutual fund sales charges</a><span class="measure" hidden>Securities commissions</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−2.7%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0015, -0.0009], &#34;12&#34;: [-0.0015, -0.0038], &#34;3&#34;: [0.0094, -0.006], &#34;6&#34;: [-0.0026, -0.0081]}" data-rates="{&#34;1&#34;: 1.3586, &#34;12&#34;: -1.311, &#34;3&#34;: 8.6084, &#34;6&#34;: -2.3956}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmserc/">Moving, storage, and freight services</a><span class="measure" hidden>Household maintenance</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.3%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0003, -0.0005], &#34;12&#34;: [-0.0018, 0.0121], &#34;3&#34;: [-0.0004, 0.0208], &#34;6&#34;: [0.0101, 0.0215]}" data-rates="{&#34;1&#34;: 0.1153, &#34;12&#34;: -0.748, &#34;3&#34;: -0.1613, &#34;6&#34;: 4.52}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmearc/">Other meats</a><span class="measure" hidden>Meats and poultry</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−0.7%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0032, 0.001], &#34;12&#34;: [-0.002, 0.004], &#34;3&#34;: [0.0332, 0.0134], &#34;6&#34;: [0.0066, -0.0013]}" data-rates="{&#34;1&#34;: 0.8705, &#34;12&#34;: -0.6106, &#34;3&#34;: 9.1397, &#34;6&#34;: 1.7449}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dmharc/">Major household appliances</a><span class="measure" hidden>Household appliances</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−0.6%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0006, 0.002], &#34;12&#34;: [-0.0024, -0.0022], &#34;3&#34;: [0.0238, 0.0054], &#34;6&#34;: [-0.0036, -0.0078]}" data-rates="{&#34;1&#34;: 0.3085, &#34;12&#34;: -1.31, &#34;3&#34;: 13.4237, &#34;6&#34;: -1.733}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dortrc/">Other road transportation service</a><span class="measure" hidden>Road transportation</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.3%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0009, 0.0019], &#34;12&#34;: [-0.0026, -0.0041], &#34;3&#34;: [0.0578, 0.0177], &#34;6&#34;: [0.0142, -0.0121]}" data-rates="{&#34;1&#34;: 0.1532, &#34;12&#34;: -0.4312, &#34;3&#34;: 9.8405, &#34;6&#34;: 2.3064}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnrdrc/">Nonprescription drugs</a><span class="measure" hidden>Pharmaceutical products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−0.4%</td>
+        <td class="pc-share pc-wide">0.6%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0033, -0.0002], &#34;12&#34;: [-0.0036, 0.0054], &#34;3&#34;: [-0.0152, 0.0035], &#34;6&#34;: [-0.0085, 0.0066]}" data-rates="{&#34;1&#34;: -2.3921, &#34;12&#34;: -2.4584, &#34;3&#34;: -10.2974, &#34;6&#34;: -5.9521}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dflrrc/">Carpets and other floor coverings</a><span class="measure" hidden>Furniture and furnishings</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−2.5%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0026, -0.0003], &#34;12&#34;: [-0.0036, 0.002], &#34;3&#34;: [-0.0184, 0.0017], &#34;6&#34;: [-0.0158, 0.0031]}" data-rates="{&#34;1&#34;: -1.1429, &#34;12&#34;: -1.5452, &#34;3&#34;: -7.7103, &#34;6&#34;: -6.6917}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dporrc/">Pork</a><span class="measure" hidden>Meats and poultry</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.5%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0037, -0.0012], &#34;12&#34;: [-0.0042, 0.0142], &#34;3&#34;: [-0.0099, -0.005], &#34;6&#34;: [-0.0079, 0.01]}" data-rates="{&#34;1&#34;: -2.4799, &#34;12&#34;: -2.7155, &#34;3&#34;: -6.3038, &#34;6&#34;: -5.1454}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/daudrc/">Audio equipment</a><span class="measure" hidden>Video and audio equipment</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>0.00</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−2.7%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0043, 0.0002], &#34;12&#34;: [-0.005, 0.0129], &#34;3&#34;: [-0.0329, 0.0115], &#34;6&#34;: [-0.0099, 0.0188]}" data-rates="{&#34;1&#34;: -1.191, &#34;12&#34;: -1.3153, &#34;3&#34;: -8.5989, &#34;6&#34;: -2.6221}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dpaarc/">Accessories and parts</a><span class="measure" hidden>Motor vehicle parts and accessories</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−1.3%</td>
+        <td class="pc-share pc-wide">0.4%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0006, 0.0012], &#34;12&#34;: [-0.0053, 0.0011], &#34;3&#34;: [0.0004, 0.0066], &#34;6&#34;: [-0.0042, 0.003]}" data-rates="{&#34;1&#34;: -0.1673, &#34;12&#34;: -1.4959, &#34;3&#34;: 0.1199, &#34;6&#34;: -1.2153}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dwinrc/">Wine</a><span class="measure" hidden>Alcoholic beverages purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−1.5%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0025, 0.001], &#34;12&#34;: [-0.0067, 0.0031], &#34;3&#34;: [0.0007, 0.0086], &#34;6&#34;: [-0.0094, 0.0142]}" data-rates="{&#34;1&#34;: -1.8371, &#34;12&#34;: -4.7538, &#34;3&#34;: 0.5762, &#34;6&#34;: -6.7032}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dcicrc/">Children&#39;s and infants&#39; clothing</a><span class="measure" hidden>Garments</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.00</td>
+        <td class="pc-share pc-wide">−4.8%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0013, -0.0001], &#34;12&#34;: [-0.0068, 0.0061], &#34;3&#34;: [-0.0176, 0.0023], &#34;6&#34;: [-0.0072, 0.0065]}" data-rates="{&#34;1&#34;: -0.5154, &#34;12&#34;: -2.5409, &#34;3&#34;: -6.523, &#34;6&#34;: -2.7188}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dliqrc/">Spirits</a><span class="measure" hidden>Alcoholic beverages purchased for off-premises consumption</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−2.5%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0056, -0.0034], &#34;12&#34;: [-0.0077, 0.01], &#34;3&#34;: [-0.0079, -0.0692], &#34;6&#34;: [-0.0229, -0.1485]}" data-rates="{&#34;1&#34;: null, &#34;12&#34;: null, &#34;3&#34;: null, &#34;6&#34;: null}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dforrc/">Net foreign travel</a><span class="measure" hidden>Other services</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">–</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0018, 0.0022], &#34;12&#34;: [-0.0084, 0.0213], &#34;3&#34;: [-0.0491, 0.0167], &#34;6&#34;: [-0.0292, 0.0279]}" data-rates="{&#34;1&#34;: -0.3293, &#34;12&#34;: -1.4577, &#34;3&#34;: -8.391, &#34;6&#34;: -5.0968}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dintrc/">Internet access</a><span class="measure" hidden>Communication</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">−1.5%</td>
+        <td class="pc-share pc-wide">0.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0102, 0.0026], &#34;12&#34;: [-0.0086, 0.0056], &#34;3&#34;: [-0.0285, 0.0183], &#34;6&#34;: [-0.0096, 0.0078]}" data-rates="{&#34;1&#34;: 3.0509, &#34;12&#34;: -2.4305, &#34;3&#34;: -7.9889, &#34;6&#34;: -2.7691}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dlinrc/">Household linens</a><span class="measure" hidden>Household supplies</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">0.01</td>
+        <td class="pc-share pc-wide">−2.4%</td>
+        <td class="pc-share pc-wide">0.3%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0011, -0.0047], &#34;12&#34;: [-0.0104, -0.0119], &#34;3&#34;: [-0.0066, -0.0527], &#34;6&#34;: [0.0073, -0.0445]}" data-rates="{&#34;1&#34;: -1.3329, &#34;12&#34;: -11.7824, &#34;3&#34;: -7.8037, &#34;6&#34;: 9.4259}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dggsrc/">Eggs</a><span class="measure" hidden>Milk, dairy products, and eggs</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.01</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">−11.8%</td>
+        <td class="pc-share pc-wide">0.1%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.005, -0.0001], &#34;12&#34;: [-0.0152, 0.0235], &#34;3&#34;: [-0.0086, 0.027], &#34;6&#34;: [-0.0115, 0.0406]}" data-rates="{&#34;1&#34;: -0.6396, &#34;12&#34;: -1.8858, &#34;3&#34;: -1.1021, &#34;6&#34;: -1.487}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dfnrrc/">Furniture</a><span class="measure" hidden>Furniture and furnishings</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.02</td>
+        <td class="pc-share pc-wide">0.02</td>
+        <td class="pc-share pc-wide">−1.9%</td>
+        <td class="pc-share pc-wide">0.8%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0032, 0.0009], &#34;12&#34;: [-0.0212, -0.0093], &#34;3&#34;: [0.0207, -0.0005], &#34;6&#34;: [-0.0034, -0.0072]}" data-rates="{&#34;1&#34;: 1.8542, &#34;12&#34;: -11.477, &#34;3&#34;: 12.2957, &#34;6&#34;: -2.0239}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dtcerc/">Telephone and related communication equipment</a><span class="measure" hidden>Other durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.02</td>
+        <td class="pc-share pc-wide">−0.01</td>
+        <td class="pc-share pc-wide">−11.5%</td>
+        <td class="pc-share pc-wide">0.2%</td>
+      </tr>
+      <tr data-in="c" data-adds="{&#34;1&#34;: [-0.0206, 0.003], &#34;12&#34;: [-0.0449, 0.072], &#34;3&#34;: [-0.0849, 0.0609], &#34;6&#34;: [-0.0107, 0.0734]}" data-rates="{&#34;1&#34;: -0.5946, &#34;12&#34;: -1.2463, &#34;3&#34;: -2.394, &#34;6&#34;: -0.3418}">
+        <th scope="row"><a href="../../../inflation/pce/dmotrc/">Motor vehicles and parts</a><span class="measure" hidden>Durable goods</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.04</td>
+        <td class="pc-share pc-wide">0.07</td>
+        <td class="pc-share pc-wide">−1.2%</td>
+        <td class="pc-share pc-wide">3.5%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [-0.0163, 0.0011], &#34;12&#34;: [-0.0553, 0.0389], &#34;3&#34;: [-0.0908, 0.0245], &#34;6&#34;: [-0.0344, 0.0316]}" data-rates="{&#34;1&#34;: -1.5547, &#34;12&#34;: -4.9518, &#34;3&#34;: -8.1744, &#34;6&#34;: -3.2008}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/dnpvrc/">Net purchases of used motor vehicles</a><span class="measure" hidden>Motor vehicles and parts</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.06</td>
+        <td class="pc-share pc-wide">0.04</td>
+        <td class="pc-share pc-wide">−5.0%</td>
+        <td class="pc-share pc-wide">1.0%</td>
+      </tr>
+      <tr data-in="i" data-adds="{&#34;1&#34;: [0.0096, -0.0004], &#34;12&#34;: [-0.1098, 0.0507], &#34;3&#34;: [-0.0657, 0.0362], &#34;6&#34;: [-0.0814, 0.022]}" data-rates="{&#34;1&#34;: 0.3411, &#34;12&#34;: -3.8206, &#34;3&#34;: -2.3467, &#34;6&#34;: -2.9056}" hidden>
+        <th scope="row"><a href="../../../inflation/pce/drxdrc/">Prescription drugs</a><span class="measure" hidden>Pharmaceutical products</span></th>
+        <td><div class="pd-bar"></div></td>
+        <td>−0.11</td>
+        <td class="pc-share pc-wide">0.05</td>
+        <td class="pc-share pc-wide">−3.8%</td>
+        <td class="pc-share pc-wide">2.8%</td>
+      </tr>
+    </tbody>
+  </table>
+  <button class="chip pd-more" type="button" hidden></button>
+</section>
+
+<details class="record">
+<summary>About these numbers</summary>
+<div class="pc-notes">
+  <p>"Adds to PCE" is the part of the PCE inflation rate that comes from one component, in percentage points (pp). It depends on how much the component's price changed and how much people spend on it. A minus sign means it held inflation down. 3- and 6-month figures are at annual rates.</p>
+  <p>The parts are calculated with the Bureau of Economic Analysis's formula for contributions, from the detail it publishes. The bureau's own index uses finer detail, so the parts don't add up exactly: in the months shown they miss the published rate by at most 0.12 points.</p>
+  <p>Food is what people buy to eat at home; restaurant meals count in services. Energy is gasoline, fuel oil, electricity and gas. A net figure, such as spending by nonprofits less what they charge, counts as one item.</p>
+  <p>The five small charts share one scale; PCE has its own.</p>
+  <p>Source: Bureau of Economic Analysis, tables 2.4.4U and 2.4.5U, revised 23 Dec 2026. Rates, shares and points are calculated from them.</p>
+</div>
+</details>
+</main>
+<footer class="colophon">
+  <div class="frame">
+    <p>This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis. This product uses the Bureau of Economic Analysis (BEA) Data API but is not endorsed or certified by BEA.</p>
+    <p>Personal research, not investment advice. <a href="../../../about/#sources">Sources and terms</a> &middot; <a href="https://jjohns2950.github.io/econ-site/feed.xml">Subscribe</a></p>
+  </div>
+</footer>
+<script src="../../../assets/drivers.js?v=b2e7dec138" defer></script></body>
+</html>

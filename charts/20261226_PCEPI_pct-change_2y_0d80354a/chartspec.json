@@ -1,0 +1,44 @@
+{
+  "spec_version": "0.1",
+  "request": "PCE inflation, month by month, for the Inflation page",
+  "chart_type": "bar",
+  "series": [
+    {
+      "series_id": "PCEPI",
+      "transform": "pct_change",
+      "name": "PCE price index"
+    }
+  ],
+  "window": {
+    "preset": "2y"
+  },
+  "context": [
+    "zero_line"
+  ],
+  "output": {
+    "formats": [
+      "svg",
+      "png"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "title": {
+    "template": "latest_and_change"
+  },
+  "vintage": "latest",
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for PCEPI"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.json",
+  "usermeta": {
+    "econviz": {
+      "chart_id": "20261226_PCEPILFE_pct-change_2y_1a566cc3",
+      "view": {
+        "param": "econviz_view",
+        "opening": "2y",
+        "ranges": [
+          {
+            "id": "1y",
+            "label": "1Y",
+            "domain": [
+              1764547200000,
+              1796083200000
+            ]
+          },
+          {
+            "id": "2y",
+            "label": "2Y",
+            "domain": [
+              1733011200000,
+              1796083200000
+            ]
+          },
+          {
+            "id": "3y",
+            "label": "3Y",
+            "domain": [
+              1701388800000,
+              1796083200000
+            ]
+          },
+          {
+            "id": "5y",
+            "label": "5Y",
+            "domain": [
+              1638316800000,
+              1796083200000
+            ]
+          },
+          {
+            "id": "all",
+            "label": "All",
+            "domain": [
+              -344476800000,
+              1796083200000
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "params": [
+    {
+      "name": "econviz_drag",
+      "value": null,
+      "on": [
+        {
+          "events": "@hover_marks:pointerdown[event.pointerType !== 'touch']",
+          "update": "{x: x(), w: group().width, v: econviz_view}"
+        }
+      ]
+    },
+    {
+      "name": "econviz_gesture",
+      "value": null,
+      "on": [
+        {
+          "events": "[@hover_marks:pointerdown[event.pointerType !== 'touch'], window:pointerup] > window:pointermove!",
+          "update": "{t: econviz_drag.v[0] - (x() - econviz_drag.x) / econviz_drag.w * (econviz_drag.v[1] - econviz_drag.v[0]), p: 0, s: econviz_drag.v[1] - econviz_drag.v[0]}"
+        },
+        {
+          "events": "@hover_marks:wheel![event.ctrlKey || event.metaKey]",
+          "update": "{t: econviz_view[0] + x(group()) / group().width * (econviz_view[1] - econviz_view[0]), p: x(group()) / group().width, s: (econviz_view[1] - econviz_view[0]) * pow(1.001, event.deltaY * pow(16, event.deltaMode))}"
+        },
+        {
+          "events": "@hover_marks:dblclick",
+          "update": "{t: 1733011200000, p: 0, s: 63072000000}"
+        }
+      ]
+    },
+    {
+      "name": "econviz_view",
+      "value": [
+        1733011200000,
+        1796083200000
+      ],
+      "on": [
+        {
+          "events": {
+            "signal": "econviz_gesture"
+          },
+          "update": "[clamp(econviz_gesture.t - econviz_gesture.p * clamp(econviz_gesture.s, 31536000000, 2140560000000), -344476800000, 1796083200000 - clamp(econviz_gesture.s, 31536000000, 2140560000000)), clamp(econviz_gesture.t - econviz_gesture.p * clamp(econviz_gesture.s, 31536000000, 2140560000000), -344476800000, 1796083200000 - clamp(econviz_gesture.s, 31536000000, 2140560000000)) + clamp(econviz_gesture.s, 31536000000, 2140560000000)]"
+        }
+      ]
+    }
+  ],
+  "config": {
+    "font": "Inter, Helvetica, Arial, sans-serif",
+    "background": "#FFFFFF",
+    "view": {
+      "stroke": null
+    },
+    "title": {
+      "font": "Inter, Helvetica, Arial, sans-serif",
+      "fontSize": 18,
+      "fontWeight": 600,
+      "color": "#111111",
+      "anchor": "start",
+      "subtitleFont": "Inter, Helvetica, Arial, sans-serif",
+      "subtitleFontSize": 12,
+      "subtitleColor": "#333333",
+      "subtitleFontWeight": 400,
+      "offset": 14,
+      "subtitlePadding": 6
+    },
+    "axis": {
+      "labelFont": "Inter, Helvetica, Arial, sans-serif",
+      "labelFontSize": 11,
+      "labelColor": "#333333",
+      "titleFont": "Inter, Helvetica, Arial, sans-serif",
+      "domainColor": "#8C8C8C",
+      "tickColor": "#8C8C8C",
+      "gridColor": "#E6E6E6",
+      "labelFlush": false
+    },
+    "axisX": {
+      "grid": false,
+      "labelAngle": 0,
+      "tickSize": 4,
+      "labelPadding": 4
+    },
+    "axisY": {
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 6,
+      "tickCount": 6
+    },
+    "legend": {
+      "disable": true
+    },
+    "line": {
+      "strokeWidth": 2.5,
+      "strokeCap": "round",
+      "strokeJoin": "round"
+    },
+    "text": {
+      "font": "Inter, Helvetica, Arial, sans-serif"
+    }
+  },
+  "padding": {
+    "top": 18,
+    "left": 18,
+    "right": 18.0,
+    "bottom": 14.0
+  },
+  "title": {
+    "text": [
+      "Source: BEA via FRED/ALFRED (PCEPILFE, Core PCE price index). Latest revised data, vintage of 2026-12-23. Seasonally adjusted. Units: Index 2017=100; plotted as % change, m/m.",
+      "Window: Dec 2024–Nov 2026 (2y; default for this chart is 10y).",
+      "As of 2026-12-26 08:16 UTC. Data checked 2026-12-23 22:10 UTC (loader run gh-51449998236-1). Chart 20261226_PCEPILFE_pct-change_2y_1a566cc3."
+    ],
+    "orient": "bottom",
+    "anchor": "start",
+    "frame": "group",
+    "fontSize": 9.5,
+    "fontWeight": 400,
+    "color": "#5A5A5A",
+    "lineHeight": 12.83,
+    "offset": 16,
+    "font": "Inter, Helvetica, Arial, sans-serif"
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": [
+          "Core PCE price index: +0.2% m/m in Nov 2026, from +0.3% in Oct 2026"
+        ],
+        "subtitle": [
+          "% change, m/m. Seasonally adjusted."
+        ]
+      },
+      "width": 846.0,
+      "height": 382.42,
+      "data": {
+        "name": "plotted"
+      },
+      "layer": [
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"zero_line\""
+            },
+            {
+              "calculate": "time(datum.date) === 1733011200000 ? econviz_view[0] : econviz_view[1]",
+              "as": "econviz_edge"
+            }
+          ],
+          "mark": {
+            "type": "line",
+            "color": "#9A9A9A",
+            "strokeWidth": 1,
+            "interpolate": "linear"
+          },
+          "encoding": {
+            "x": {
+              "field": "econviz_edge",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%b %Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? 6 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              },
+              "title": "date"
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPILFE:pct_change\""
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) < econviz_view[1]"
+            }
+          ],
+          "mark": {
+            "type": "bar",
+            "color": "#D93A12",
+            "width": {
+              "band": 0.8
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "timeUnit": "utcyearmonth",
+              "bandPosition": 0.5,
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%b %Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? 6 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.key === \"PCEPILFE:pct_change\" && isValid(datum.label)"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) < econviz_view[1]"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "color": "#D93A12",
+            "fontSize": 12,
+            "fontWeight": 600,
+            "align": "left",
+            "baseline": "middle",
+            "dx": 4,
+            "dy": 0
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "timeUnit": "utcyearmonth",
+              "bandPosition": 1,
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%b %Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? 6 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "scale": {
+                "zero": true
+              },
+              "axis": {
+                "title": null,
+                "labelExpr": "datum.value * 1.0 == 0 ? '0' : (datum.value * 1.0 < 0 ? '−' : '') + '' + format(abs(datum.value * 1.0), ',.1~f') + '%'"
+              }
+            },
+            "text": {
+              "field": "label"
+            }
+          }
+        },
+        {
+          "name": "hover_dots",
+          "transform": [
+            {
+              "filter": "(datum.key === \"PCEPILFE:pct_change\") && isValid(datum.value)"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) < econviz_view[1]"
+            },
+            {
+              "filter": {
+                "param": "hover",
+                "empty": false
+              }
+            }
+          ],
+          "mark": {
+            "type": "point",
+            "filled": true,
+            "size": 64,
+            "stroke": "#FFFFFF",
+            "strokeWidth": 1.5,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "timeUnit": "utcyearmonth",
+              "bandPosition": 0.5,
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%b %Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? 6 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "y": {
+              "value": {
+                "expr": "scale('concat_0_y', datum.value)"
+              }
+            },
+            "color": {
+              "field": "key",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "PCEPILFE:pct_change"
+                ],
+                "range": [
+                  "#D93A12"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "hover",
+          "transform": [
+            {
+              "filter": "(datum.key === \"PCEPILFE:pct_change\") && isValid(datum.value)"
+            },
+            {
+              "calculate": "((((abs((datum.value * 1.0)) * 4) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 10) + floor(abs((datum.value * 1.0)) * 10) % 2) / 10 : toNumber(format(abs((datum.value * 1.0)), '.1f'))) == 0 ? '' : (datum.value * 1.0) < 0 ? \"−\" : \"+\") + \"\" + format((((abs((datum.value * 1.0)) * 4) % 2 == 1) ? (floor(abs((datum.value * 1.0)) * 10) + floor(abs((datum.value * 1.0)) * 10) % 2) / 10 : toNumber(format(abs((datum.value * 1.0)), '.1f'))), ',.1f') + \"%\"",
+              "as": "econviz_value"
+            },
+            {
+              "pivot": "key",
+              "value": "econviz_value",
+              "groupby": [
+                "date"
+              ],
+              "op": "min"
+            },
+            {
+              "calculate": "utcFormat(toDate(datum.date), '%b %Y')",
+              "as": "econviz_period"
+            },
+            {
+              "filter": "time(datum.date) >= econviz_view[0] && time(datum.date) < econviz_view[1]"
+            },
+            {
+              "timeUnit": "utcyearmonth",
+              "field": "date",
+              "as": "econviz_band"
+            },
+            {
+              "calculate": "clamp(time(datum.econviz_band), econviz_view[0], econviz_view[1])",
+              "as": "econviz_x0"
+            },
+            {
+              "calculate": "clamp(time(utcOffset('month', datum.econviz_band, 1)), econviz_view[0], econviz_view[1])",
+              "as": "econviz_x1"
+            }
+          ],
+          "params": [
+            {
+              "name": "hover",
+              "select": {
+                "type": "point",
+                "fields": [
+                  "date"
+                ],
+                "on": "pointerover",
+                "clear": "pointerout"
+              }
+            }
+          ],
+          "mark": {
+            "type": "rect",
+            "fill": "transparent",
+            "strokeWidth": 0,
+            "tooltip": {
+              "expr": "{'title': datum.econviz_period, \"Core PCE price index\": datum[\"PCEPILFE:pct_change\"]}"
+            }
+          },
+          "encoding": {
+            "x": {
+              "field": "econviz_x0",
+              "type": "temporal",
+              "scale": {
+                "type": "utc",
+                "domain": {
+                  "expr": "econviz_view"
+                }
+              },
+              "axis": {
+                "format": "%b %Y",
+                "title": null,
+                "tickCount": {
+                  "expr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? 6 : min(9, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 8 ? max(4, round(((econviz_view[1] - econviz_view[0]) / 31557600000.0) / 2)) : ((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? round(((econviz_view[1] - econviz_view[0]) / 31557600000.0)) : 6))"
+                },
+                "labelExpr": "(econviz_view[0] === 1733011200000 && econviz_view[1] === 1796083200000) ? datum.label : utcFormat(datum.value, (((econviz_view[1] - econviz_view[0]) / 31557600000.0) >= 3 ? \"%Y\" : \"%b %Y\"))"
+              }
+            },
+            "x2": {
+              "field": "econviz_x1"
+            },
+            "y": {
+              "value": 0
+            },
+            "y2": {
+              "value": "height"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

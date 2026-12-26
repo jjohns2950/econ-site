@@ -1,0 +1,32 @@
+/* The page on long-run inflation expectations (expectations.html, expectations.js). Each group keeps
+   its color through the page; its short run is grey. Colors come from site.css. */
+.ex-forecasters { --group: var(--ink); }
+.ex-market { --group: var(--plot-blue); }
+.ex-households { --group: var(--plot-red); }
+.ex-head h1 { max-width: 14em; }
+.pc-crumbs + .ex-head { padding-top: 0.5rem; }
+.ex-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; list-style: none; font-variant-numeric: tabular-nums lining-nums; }
+.state + .ex-row { margin-top: 1.5rem; }
+.ex-row li { padding-top: 0.75rem; border-top: 6px solid var(--group); }
+.ex-row span { display: block; }
+.ex-plot { margin-top: 2.25rem; }
+.ex-plot .plot { margin-top: 1.25rem; }
+.ex-canvas { height: clamp(21rem, 56vh, 30rem); }
+.ex-note { min-height: 1.4em; margin-top: 0.6rem; font-size: 0.875rem; color: var(--muted); }
+.ex-what { max-width: 44rem; margin-top: 0.6rem; color: var(--soft); }
+.ex-bars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; margin-top: 1.75rem; list-style: none; font-variant-numeric: tabular-nums lining-nums; }
+.ex-bars h3 { margin-bottom: 0.75rem; }
+.ex-bar { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 0.75rem; align-items: center; min-height: 2.5rem; font-size: 0.9375rem; line-height: 1.25; }
+.ex-bar > span:first-child { color: var(--muted); }
+.ex-track { position: relative; height: 1.5rem; }
+.ex-track i { position: absolute; top: 0; bottom: 0; background: var(--group); }
+.ex-track .ex-short { background: var(--plot-grey); }
+.ex-track u { position: absolute; top: -0.35rem; bottom: -0.35rem; border-left: 1px solid var(--plot-axis); }
+.ex-track b { position: absolute; top: 50%; margin-left: 0.5rem; transform: translateY(-50%); font-size: 1.25rem; font-weight: 800; font-stretch: 88%; white-space: nowrap; }
+@media (max-width: 60rem) { .ex-bars { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 44rem) {
+  .ex-row { gap: 0.9rem; }
+  .ex-row .lead-value { font-size: 2.75rem; }
+  .ex-row .lead-name { font-size: 0.9375rem; }
+  .ex-row .lead-sub { font-size: 0.8125rem; }
+}

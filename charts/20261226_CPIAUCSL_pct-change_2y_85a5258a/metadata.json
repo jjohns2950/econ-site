@@ -1,0 +1,159 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261226_CPIAUCSL_pct-change_2y_85a5258a",
+  "as_of": "2026-12-26T08:16:29Z",
+  "db_current_through": "2026-12-19T09:19:32Z",
+  "loader_run_id": "gh-50469968378-1-20261219T091920034464Z",
+  "builder_version": "77ef958b4989",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "CPI inflation, month by month, for the Inflation page",
+  "series": [
+    {
+      "series_id": "CPIAUCSL",
+      "name": "CPI all items (seasonally adjusted)",
+      "source": "BLS via FRED/ALFRED",
+      "title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "release_date": "2026-12-10",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 1982-1984=100",
+      "transform": "pct_change",
+      "transform_label": "% change, m/m",
+      "frequency": "M",
+      "shift": null,
+      "color": "#8F95A0",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "pct_change"
+  ],
+  "window": [
+    "2024-12-01",
+    "2026-11-01"
+  ],
+  "window_rule": "preset_not_default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "CPIAUCSL:pct_change",
+        "series_id": "CPIAUCSL",
+        "period": "2026-11-01",
+        "value": -0.082969,
+        "display": "−0.1%",
+        "label": "CPI all items (seasonally adjusted)"
+      }
+    ],
+    "prior": [
+      {
+        "key": "CPIAUCSL:pct_change",
+        "series_id": "CPIAUCSL",
+        "period": "2026-10-01",
+        "value": 0.350285,
+        "display": "+0.4%",
+        "label": "CPI all items (seasonally adjusted)"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [
+    "gap_in_window:CPIAUCSL",
+    "known_gap:shutdown_2025_10",
+    "non_default_window"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for CPIAUCSL"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "preset_not_default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "CPIAUCSL": "open"
+        },
+        "license_reasons": {
+          "CPIAUCSL": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "CPI all items (seasonally adjusted): −0.1% m/m in Nov 2026, from +0.4% in Oct 2026",
+  "subtitle": "% change, m/m. Seasonally adjusted.",
+  "footer": [
+    "Source: BLS via FRED/ALFRED (CPIAUCSL, CPI all items (seasonally adjusted)). Latest revised data, vintage of 2026-12-10. Seasonally adjusted. Units: Index 1982-1984=100; plotted as % change, m/m.",
+    "Window: Dec 2024–Nov 2026 (2y; default for this chart is 10y).",
+    "Not shown: CPI all items (seasonally adjusted) m/m for Oct 2025 and Nov 2025: CPIAUCSL has no value for Oct 2025, not published because of the October 2025 federal government shutdown.",
+    "As of 2026-12-26 08:16 UTC. Data checked 2026-12-19 09:19 UTC (loader run gh-50469968378-1). Chart 20261226_CPIAUCSL_pct-change_2y_85a5258a."
+  ],
+  "files": {
+    "chart.png": "c5fa01a710d1543258dd8f93ab4c1a2fee16c20e97a4214c74fc837313a6fb36",
+    "chart.svg": "ba84025681c52c62ffe76e217c2a96d91fe239ec7a492e8ce414d2399881c191",
+    "chartspec.json": "803324eba1d64dac17d32dec1b1cc4dbf52fa870c658f84dd53e4240f503f96f",
+    "data.csv": "41391cfea75a3ff612b37930f3551ecef5b341b7962c6fd871e23eb4b31fc06c",
+    "vegalite.json": "d67feb2dcf8c3365340698f967acfb8a1142937d544eb9ec6cfd2feba3567e2f"
+  }
+}

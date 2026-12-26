@@ -1,0 +1,156 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261226_PCEPILFE_pct-change_2y_1a566cc3",
+  "as_of": "2026-12-26T08:16:24Z",
+  "db_current_through": "2026-12-23T22:10:56Z",
+  "loader_run_id": "gh-51449998236-1-20261223T221026158825Z",
+  "builder_version": "77ef958b4989",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Core PCE inflation, month by month, for the Inflation page",
+  "series": [
+    {
+      "series_id": "PCEPILFE",
+      "name": "Core PCE price index",
+      "source": "BEA via FRED/ALFRED",
+      "title": "Personal Consumption Expenditures Excluding Food and Energy (Chain-Type Price Index)",
+      "release_date": "2026-12-23",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 2017=100",
+      "transform": "pct_change",
+      "transform_label": "% change, m/m",
+      "frequency": "M",
+      "shift": null,
+      "color": "#D93A12",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "pct_change"
+  ],
+  "window": [
+    "2024-12-01",
+    "2026-11-01"
+  ],
+  "window_rule": "preset_not_default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "PCEPILFE:pct_change",
+        "series_id": "PCEPILFE",
+        "period": "2026-11-01",
+        "value": 0.245839,
+        "display": "+0.2%",
+        "label": "Core PCE price index"
+      }
+    ],
+    "prior": [
+      {
+        "key": "PCEPILFE:pct_change",
+        "series_id": "PCEPILFE",
+        "period": "2026-10-01",
+        "value": 0.313032,
+        "display": "+0.3%",
+        "label": "Core PCE price index"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [
+    "non_default_window"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for PCEPILFE"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "preset_not_default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "PCEPILFE": "open"
+        },
+        "license_reasons": {
+          "PCEPILFE": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Core PCE price index: +0.2% m/m in Nov 2026, from +0.3% in Oct 2026",
+  "subtitle": "% change, m/m. Seasonally adjusted.",
+  "footer": [
+    "Source: BEA via FRED/ALFRED (PCEPILFE, Core PCE price index). Latest revised data, vintage of 2026-12-23. Seasonally adjusted. Units: Index 2017=100; plotted as % change, m/m.",
+    "Window: Dec 2024–Nov 2026 (2y; default for this chart is 10y).",
+    "As of 2026-12-26 08:16 UTC. Data checked 2026-12-23 22:10 UTC (loader run gh-51449998236-1). Chart 20261226_PCEPILFE_pct-change_2y_1a566cc3."
+  ],
+  "files": {
+    "chart.png": "36385fb1f057d4613c64cf16d7d56030fb1058407e67693c0ae0f746fa24b14b",
+    "chart.svg": "c289f5094742f22703ab3f74d5cc19aac4653cb48b70f2dd78b82a55651cda34",
+    "chartspec.json": "c7fa50e28e5e1aff546dd36ac89c425e605aba08f7ffac6ca5d903d1a942723d",
+    "data.csv": "21f9e07460e2df6c7cd7a686269e5173ac567a471fbd198fb7e5b928c5b04a64",
+    "vegalite.json": "a43dbeda5b57cec7522d8bb74e7ff9921ad7d73ba312d253c090fcd6769016ae"
+  }
+}

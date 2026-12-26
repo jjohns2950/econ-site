@@ -1,0 +1,73 @@
+{
+  "spec_version": "0.1",
+  "request": "Initial jobless claims",
+  "recipe": "jobless_claims",
+  "output": {
+    "formats": [
+      "svg",
+      "png"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "chart_type": "line",
+  "window": {
+    "preset": "3y"
+  },
+  "context": [],
+  "title": {
+    "template": "latest_and_change"
+  },
+  "vintage": "latest",
+  "series": [
+    {
+      "series_id": "ICSA",
+      "transform": "level",
+      "name": "Weekly"
+    },
+    {
+      "series_id": "ICSA",
+      "transform": "ma_4w",
+      "name": "4-week average"
+    }
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series",
+      "value": [
+        "ICSA",
+        "ICSA"
+      ],
+      "reason": "from recipe jobless_claims"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe jobless_claims"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "3y"
+      },
+      "reason": "recipe jobless_claims"
+    },
+    {
+      "choice": "context",
+      "value": [],
+      "reason": "recipe jobless_claims"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe jobless_claims"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261226_ICSA_level-ma-4w_3y_9ec9195a",
+  "as_of": "2026-12-26T04:24:29Z",
+  "db_current_through": "2026-12-24T22:09:31Z",
+  "loader_run_id": "gh-51675700140-1-20261224T220904404933Z",
+  "builder_version": "a5f92fdfe9af",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "Initial jobless claims",
+  "series": [
+    {
+      "series_id": "ICSA",
+      "name": "Weekly",
+      "source": "U.S. Employment and Training Administration via FRED/ALFRED",
+      "title": "Initial Claims",
+      "release_date": "2026-12-24",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Number",
+      "transform": "level",
+      "transform_label": "Thousands of initial claims",
+      "frequency": "W",
+      "shift": null,
+      "color": "#D93A12",
+      "license": "open"
+    },
+    {
+      "series_id": "ICSA",
+      "name": "4-week average",
+      "source": "U.S. Employment and Training Administration via FRED/ALFRED",
+      "title": "Initial Claims",
+      "release_date": "2026-12-24",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Number",
+      "transform": "ma_4w",
+      "transform_label": "4-week moving average",
+      "frequency": "W",
+      "shift": null,
+      "color": "#D93A12",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "level",
+    "ma_4w"
+  ],
+  "window": [
+    "2023-12-23",
+    "2026-12-19"
+  ],
+  "window_rule": "default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "ICSA:level",
+        "series_id": "ICSA",
+        "period": "2026-12-19",
+        "value": 181000.0,
+        "display": "181k",
+        "label": "Weekly"
+      },
+      {
+        "key": "ICSA:ma_4w",
+        "series_id": "ICSA",
+        "period": "2026-12-19",
+        "value": 184500.0,
+        "display": "184k",
+        "label": "4-week average"
+      }
+    ],
+    "prior": [
+      {
+        "key": "ICSA:level",
+        "series_id": "ICSA",
+        "period": "2026-12-12",
+        "value": 181000.0,
+        "display": "181k",
+        "label": "Weekly"
+      },
+      {
+        "key": "ICSA:ma_4w",
+        "series_id": "ICSA",
+        "period": "2026-12-12",
+        "value": 187000.0,
+        "display": "187k",
+        "label": "4-week average"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series",
+      "value": [
+        "ICSA",
+        "ICSA"
+      ],
+      "reason": "from recipe jobless_claims"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe jobless_claims"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "3y"
+      },
+      "reason": "recipe jobless_claims"
+    },
+    {
+      "choice": "context",
+      "value": [],
+      "reason": "recipe jobless_claims"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe jobless_claims"
+    }
+  ],
+  "validation": {
+    "status": "pass",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "ICSA": "open"
+        },
+        "license_reasons": {
+          "ICSA": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "Initial jobless claims: 181k in the week to 19 Dec 2026, from 181k in the week to 12 Dec 2026",
+  "subtitle": "Thousands of initial claims; 4-week moving average. Seasonally adjusted.",
+  "footer": [
+    "Source: U.S. Employment and Training Administration via FRED/ALFRED (ICSA, Initial jobless claims). Latest revised data, vintage of 2026-12-24. Seasonally adjusted. Units: Number; plotted as level and 4-week moving average.",
+    "Window: 23 Dec 2023–19 Dec 2026 (default 3y).",
+    "As of 2026-12-26 04:24 UTC. Data checked 2026-12-24 22:09 UTC (loader run gh-51675700140-1). Chart 20261226_ICSA_level-ma-4w_3y_9ec9195a."
+  ],
+  "files": {
+    "chart.png": "aefc362e1ec6fd911a486b00e11c54cef57a505d4122080ac630cfcdcb512326",
+    "chart.svg": "5bb96d779f6fe08c3e626251163d933a7d79ff7b41f1289893290b98af968df2",
+    "chartspec.json": "3b6fa744fb4dd9c3e2394f24600529b66929a9880da08bb506319dbaf63f981c",
+    "data.csv": "3180a604f44f4fd72d4009f2922f11b3e7f3ce0b2a5b46df2b4ddb4c2be866cf",
+    "vegalite.json": "0075db764cfb521bb66e9fee3c2cb579051e455f6132389eb86a2d8cdfd2cca4"
+  }
+}

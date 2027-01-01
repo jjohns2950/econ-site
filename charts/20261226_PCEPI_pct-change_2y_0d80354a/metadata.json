@@ -1,0 +1,156 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261226_PCEPI_pct-change_2y_0d80354a",
+  "as_of": "2026-12-26T08:16:34Z",
+  "db_current_through": "2026-12-23T22:10:53Z",
+  "loader_run_id": "gh-51449998236-1-20261223T221026158825Z",
+  "builder_version": "77ef958b4989",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "PCE inflation, month by month, for the Inflation page",
+  "series": [
+    {
+      "series_id": "PCEPI",
+      "name": "PCE price index",
+      "source": "BEA via FRED/ALFRED",
+      "title": "Personal Consumption Expenditures: Chain-type Price Index",
+      "release_date": "2026-12-23",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 2017=100",
+      "transform": "pct_change",
+      "transform_label": "% change, m/m",
+      "frequency": "M",
+      "shift": null,
+      "color": "#8F95A0",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "pct_change"
+  ],
+  "window": [
+    "2024-12-01",
+    "2026-11-01"
+  ],
+  "window_rule": "preset_not_default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "PCEPI:pct_change",
+        "series_id": "PCEPI",
+        "period": "2026-11-01",
+        "value": 0.055734,
+        "display": "+0.1%",
+        "label": "PCE price index"
+      }
+    ],
+    "prior": [
+      {
+        "key": "PCEPI:pct_change",
+        "series_id": "PCEPI",
+        "period": "2026-10-01",
+        "value": 0.337044,
+        "display": "+0.3%",
+        "label": "PCE price index"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [
+    "non_default_window"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_and_change"
+      },
+      "reason": "recipe default for PCEPI"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "preset_not_default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": null,
+          "normal_dE": null,
+          "protan_dE": null,
+          "deutan_dE": null,
+          "tritan_dE": null
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "PCEPI": "open"
+        },
+        "license_reasons": {
+          "PCEPI": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "PCE price index: +0.1% m/m in Nov 2026, from +0.3% in Oct 2026",
+  "subtitle": "% change, m/m. Seasonally adjusted.",
+  "footer": [
+    "Source: BEA via FRED/ALFRED (PCEPI, PCE price index). Latest revised data, vintage of 2026-12-23. Seasonally adjusted. Units: Index 2017=100; plotted as % change, m/m.",
+    "Window: Dec 2024–Nov 2026 (2y; default for this chart is 10y).",
+    "As of 2026-12-26 08:16 UTC. Data checked 2026-12-23 22:10 UTC (loader run gh-51449998236-1). Chart 20261226_PCEPI_pct-change_2y_0d80354a."
+  ],
+  "files": {
+    "chart.png": "fef66e813e29ac56717a04b2c116c4881e3486f9692a31bd5995111b60a4c550",
+    "chart.svg": "6f612e332a818cfa3e5ef0e2dad4bb5beeee522fd4dd404ebca5e9ecef2bb302",
+    "chartspec.json": "66686bcb5d6f17fe36fc0fa3e0a800f349d6ecea3d356745aafe372eeede44fb",
+    "data.csv": "9756cbf525baefd82551481ad4fb0f1184dee8250aadf41cebf692cc777d5a26",
+    "vegalite.json": "72b7d4c478a47f7bab5b3dbcd0231eaada1a9009b4b0cf508fea29b6853af7a6"
+  }
+}

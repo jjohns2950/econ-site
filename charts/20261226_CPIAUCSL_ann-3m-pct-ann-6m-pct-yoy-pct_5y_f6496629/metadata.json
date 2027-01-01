@@ -1,0 +1,221 @@
+{
+  "metadata_version": "0.1",
+  "chart_id": "20261226_CPIAUCSL_ann-3m-pct-ann-6m-pct-yoy-pct_5y_f6496629",
+  "as_of": "2026-12-26T08:16:31Z",
+  "db_current_through": "2026-12-19T09:19:32Z",
+  "loader_run_id": "gh-50469968378-1-20261219T091920034464Z",
+  "builder_version": "77ef958b4989",
+  "renderer": {
+    "vega_lite": "6.4",
+    "vl_convert": "1.9.0"
+  },
+  "request": "CPI inflation over 3, 6 and 12 months, for the Inflation page",
+  "series": [
+    {
+      "series_id": "CPIAUCSL",
+      "name": "3-month rate",
+      "source": "BLS via FRED/ALFRED",
+      "title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "release_date": "2026-12-10",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 1982-1984=100",
+      "transform": "ann_3m_pct",
+      "transform_label": "% change over 3 months, annualized rate",
+      "frequency": "M",
+      "shift": null,
+      "color": "#8F95A0",
+      "license": "open"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "name": "6-month rate",
+      "source": "BLS via FRED/ALFRED",
+      "title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "release_date": "2026-12-10",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 1982-1984=100",
+      "transform": "ann_6m_pct",
+      "transform_label": "% change over 6 months, annualized rate",
+      "frequency": "M",
+      "shift": null,
+      "color": "#D93A12",
+      "license": "open"
+    },
+    {
+      "series_id": "CPIAUCSL",
+      "name": "12-month rate",
+      "source": "BLS via FRED/ALFRED",
+      "title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
+      "release_date": "2026-12-10",
+      "vintage": "latest",
+      "seasonal_adjustment": "SA",
+      "units": "Index 1982-1984=100",
+      "transform": "yoy_pct",
+      "transform_label": "% change, y/y",
+      "frequency": "M",
+      "shift": null,
+      "color": "#16181D",
+      "license": "open"
+    }
+  ],
+  "transforms": [
+    "ann_3m_pct",
+    "ann_6m_pct",
+    "yoy_pct"
+  ],
+  "window": [
+    "2021-12-01",
+    "2026-11-01"
+  ],
+  "window_rule": "preset_not_default",
+  "key_values": {
+    "latest": [
+      {
+        "key": "CPIAUCSL:ann_3m_pct",
+        "series_id": "CPIAUCSL",
+        "period": "2026-11-01",
+        "value": 3.720016,
+        "display": "3.7%",
+        "label": "3-month rate"
+      },
+      {
+        "key": "CPIAUCSL:ann_6m_pct",
+        "series_id": "CPIAUCSL",
+        "period": "2026-11-01",
+        "value": 1.935747,
+        "display": "1.9%",
+        "label": "6-month rate"
+      },
+      {
+        "key": "CPIAUCSL:yoy_pct",
+        "series_id": "CPIAUCSL",
+        "period": "2026-11-01",
+        "value": 3.732507,
+        "display": "3.7%",
+        "label": "12-month rate"
+      }
+    ],
+    "prior": [
+      {
+        "key": "CPIAUCSL:ann_3m_pct",
+        "series_id": "CPIAUCSL",
+        "period": "2026-10-01",
+        "value": 5.723235,
+        "display": "5.7%",
+        "label": "3-month rate"
+      },
+      {
+        "key": "CPIAUCSL:ann_6m_pct",
+        "series_id": "CPIAUCSL",
+        "period": "2026-10-01",
+        "value": 3.07313,
+        "display": "3.1%",
+        "label": "6-month rate"
+      },
+      {
+        "key": "CPIAUCSL:yoy_pct",
+        "series_id": "CPIAUCSL",
+        "period": "2026-09-01",
+        "value": 3.717251,
+        "display": "3.7%",
+        "label": "12-month rate"
+      }
+    ],
+    "consensus": null,
+    "revisions": [],
+    "context": []
+  },
+  "flags": [
+    "color_reassigned:CPIAUCSL",
+    "gap_in_window:CPIAUCSL",
+    "known_gap:shutdown_2025_10",
+    "non_default_window"
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    }
+  ],
+  "validation": {
+    "status": "pass_with_flags",
+    "checks": {
+      "1_provenance": {
+        "status": "pass",
+        "problems": []
+      },
+      "5_distortions": {
+        "status": "pass",
+        "problems": [],
+        "window_rule": "preset_not_default"
+      },
+      "6_house_style": {
+        "status": "pass",
+        "problems": [],
+        "palette": {
+          "grayscale_dL": 12.3,
+          "normal_dE": 53.4,
+          "protan_dE": 53.5,
+          "deutan_dE": 53.3,
+          "tritan_dE": 53.4
+        }
+      },
+      "7_readability": {
+        "status": "pass",
+        "problems": []
+      },
+      "8_reproducibility": {
+        "status": "pass",
+        "problems": [],
+        "licenses": {
+          "CPIAUCSL": "open"
+        },
+        "license_reasons": {
+          "CPIAUCSL": "US federal government data, public domain; attribution given in the footer"
+        },
+        "license_use": "personal",
+        "rebuild_identical": true
+      },
+      "2_transformations": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "3_context": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "4_uncertainty": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      },
+      "9_validity": {
+        "status": "not_run",
+        "arrives_in_phase": 3
+      },
+      "10_handoff": {
+        "status": "not_run",
+        "arrives_in_phase": 5
+      }
+    }
+  },
+  "title": "CPI all items (seasonally adjusted): change over three, six and twelve months, at an annual rate",
+  "subtitle": "% change over 3 months, annualized rate; % change over 6 months, annualized rate; % change, y/y. Seasonally adjusted.",
+  "footer": [
+    "Source: BLS via FRED/ALFRED (CPIAUCSL, CPI all items (seasonally adjusted)). Latest revised data, vintage of 2026-12-10. Seasonally adjusted. Units: Index 1982-1984=100; plotted as % change over 3 months, annualized rate and % change over 6 months, annualized rate and % change, y/y.",
+    "Window: Dec 2021–Nov 2026 (5y; default for this chart is 10y).",
+    "Not shown: 3-month rate for Oct 2025 and Jan 2026: CPIAUCSL has no value for Oct 2025, not published because of the October 2025 federal government shutdown.",
+    "Not shown: 6-month rate for Oct 2025 and Apr 2026: CPIAUCSL has no value for Oct 2025, not published because of the October 2025 federal government shutdown.",
+    "Not shown: 12-month rate for Oct 2025 and Oct 2026: CPIAUCSL has no value for Oct 2025, not published because of the October 2025 federal government shutdown.",
+    "As of 2026-12-26 08:16 UTC. Data checked 2026-12-19 09:19 UTC (loader run gh-50469968378-1). Chart 20261226_CPIAUCSL_ann-3m-pct-ann-6m-pct-yoy-pct_5y_f6496629."
+  ],
+  "files": {
+    "chart.png": "41ae01faee23cb5afb4e851073d6302fa9235677e4653e4cb666e315d85779f3",
+    "chart.svg": "e24bbd06fd1791b268d5b87223511e23eed05df532abf005512ee070b6d58aba",
+    "chartspec.json": "24fe7481843764118cde30908b02a149464c3ba710e6d6f947685f675822dddb",
+    "data.csv": "a610e0892740b792e29c2dc76d4acae8a33cd91843017bcb333079ecc39d49ef",
+    "vegalite.json": "164c47761e556780f0a16b701d4a7639296486a957c890393abb1dcfd2ed53a2"
+  }
+}

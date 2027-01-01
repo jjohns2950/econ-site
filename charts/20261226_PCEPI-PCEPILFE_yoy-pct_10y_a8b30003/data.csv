@@ -1,0 +1,1607 @@
+layer,key,series_id,name,date,value,value2,label,isolated
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-01-01,1.6948034819,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-02-01,1.6997167139,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-03-01,1.6920139575,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-04-01,1.8595177081,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-05-01,1.9110790044,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-06-01,1.6632833475,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-07-01,1.6336666013,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-08-01,1.6574225122,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-09-01,1.4513504719,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-10-01,1.3245033113,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-11-01,1.6026472878,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1960-12-01,1.5035644848,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-01-01,1.5822579599,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-02-01,1.5676621105,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-03-01,1.4502136475,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-04-01,1.0256741066,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-05-01,0.9795076685,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-06-01,0.9790660225,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-07-01,1.0158811805,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-08-01,0.9307400989,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-09-01,0.9879394406,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-10-01,0.8650519031,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-11-01,0.5300466186,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1961-12-01,0.5363299706,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-01-01,0.7085860198,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-02-01,0.8865361311,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-03-01,1.0784939375,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-04-01,1.251516506,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-05-01,1.2571793235,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-06-01,1.2757542897,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-07-01,0.9992998536,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-08-01,1.0620707199,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-09-01,1.4420022869,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-10-01,1.3468013468,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-11-01,1.410240122,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1962-12-01,1.3463736822,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-01-01,1.400862069,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-02-01,1.2390947022,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-03-01,1.0227918429,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-04-01,0.9018099262,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-05-01,1.0020797882,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-06-01,1.1589091138,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-07-01,1.4179480716,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-08-01,1.4096029199,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-09-01,0.8954850022,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-10-01,1.1909985583,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-11-01,1.2653470308,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1963-12-01,1.4538162677,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-01-01,1.4190160655,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-02-01,1.4549768952,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-03-01,1.5999000062,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-04-01,1.68125,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-05-01,1.5287657556,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-06-01,1.4507191333,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-07-01,1.3794817623,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-08-01,1.3155445237,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-09-01,1.4895729891,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-10-01,1.3566251626,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-11-01,1.354695039,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1964-12-01,1.3526868437,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-01-01,1.2512327416,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-02-01,1.1509817197,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-03-01,1.2179368887,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-04-01,1.3030917696,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-05-01,1.5180382275,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-06-01,1.6693261323,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-07-01,1.6120134845,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-08-01,1.5618300974,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-09-01,1.4554794521,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-10-01,1.424031292,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-11-01,1.4525480623,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1965-12-01,1.6698153452,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-01-01,1.680160711,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-02-01,2.0567116953,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-03-01,2.1756305074,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-04-01,2.3663612645,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-05-01,2.264196634,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-06-01,2.2214173609,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-07-01,2.3464832911,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-08-01,2.713786033,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-09-01,2.9897528632,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-10-01,3.2298885206,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-11-01,3.20640077,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1966-12-01,3.0510100102,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-01-01,2.9336047417,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-02-01,2.6293823038,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-03-01,2.4326414084,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-04-01,2.2523857507,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-05-01,2.320625148,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-06-01,2.3916381245,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-07-01,2.5402251429,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-08-01,2.4659464537,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-09-01,2.4523001288,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-10-01,2.4692078688,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-11-01,2.657962229,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1967-12-01,2.6058631922,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-01-01,3.0768335951,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-02-01,3.3753558357,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-03-01,3.6581117176,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-04-01,3.808474871,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-05-01,3.9921314511,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-06-01,3.9967702866,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-07-01,3.9602253133,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-08-01,4.062571625,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-09-01,4.1073978863,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-10-01,4.2725304774,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-11-01,4.2811719282,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1968-12-01,4.3310657596,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-01-01,4.2545988037,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-02-01,4.096886591,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-03-01,4.2460228546,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-04-01,4.3779316507,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-05-01,4.4119283409,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-06-01,4.5807453416,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-07-01,4.7216232653,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-08-01,4.5812455261,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-09-01,4.6532045654,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-10-01,4.5509178322,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-11-01,4.649896548,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1969-12-01,4.9119756575,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-01-01,4.8765966659,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-02-01,5.0261836636,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-03-01,4.7931219774,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-04-01,4.8630430131,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-05-01,4.7743379336,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-06-01,4.5391876127,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-07-01,4.4612216884,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-08-01,4.4490075291,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-09-01,4.483011745,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-10-01,4.6454512201,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-11-01,4.604578564,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1970-12-01,4.5887714937,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-01-01,4.4382515353,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-02-01,4.3281587334,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-03-01,4.4149318019,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-04-01,4.295699199,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-05-01,4.3991252606,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-06-01,4.5906462412,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-07-01,4.5234003841,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-08-01,4.5518701482,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-09-01,4.2404777438,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-10-01,3.8849495656,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-11-01,3.6906242228,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1971-12-01,3.6396949589,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-01-01,3.8444433463,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-02-01,3.9515175404,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-03-01,3.756813829,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-04-01,3.5073130167,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-05-01,3.3076773188,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-06-01,3.0069353509,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-07-01,3.0656157826,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-08-01,3.0663902416,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-09-01,3.3747352205,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-10-01,3.331090175,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-11-01,3.4249532307,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1972-12-01,3.3494194658,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-01-01,3.2357839638,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-02-01,3.3699876766,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-03-01,3.9568345324,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-04-01,4.5699432892,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-05-01,4.8521714528,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-06-01,5.2921512312,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-07-01,5.2967393854,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-08-01,6.202928381,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-09-01,6.1472546919,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-10-01,6.62883193,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-11-01,7.1842678911,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1973-12-01,7.7207582062,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-01-01,8.4259045863,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-02-01,9.1155027741,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-03-01,9.6020761246,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-04-01,9.562977358,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-05-01,10.1007375427,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-06-01,10.4055806466,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-07-01,10.8180360007,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-08-01,10.6990265604,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-09-01,11.4070109244,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-10-01,11.5740336794,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-11-01,11.4971873648,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1974-12-01,11.4635193133,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-01-01,11.0912723717,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-02-01,10.4088750683,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-03-01,9.5127321065,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-04-01,9.1119085922,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-05-01,8.479699371,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-06-01,8.2381530984,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-07-01,8.3668382116,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-08-01,7.7112844183,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-09-01,7.1318867404,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-10-01,6.9872922776,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-11-01,6.873132301,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1975-12-01,6.6189211043,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-01-01,6.3638450941,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-02-01,5.9260105047,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-03-01,5.7277244623,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-04-01,5.6101618025,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-05-01,5.6894344454,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-06-01,5.4931896423,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-07-01,5.1274440693,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-08-01,5.2493535279,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-09-01,5.3190707249,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-10-01,5.2591184855,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-11-01,5.0620960128,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1976-12-01,5.0704225352,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-01-01,5.2815254542,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-02-01,5.9681649959,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-03-01,6.3394683027,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-04-01,6.71534937,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-05-01,6.7476575582,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-06-01,6.8778376844,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-07-01,6.889006529,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-08-01,6.7986381664,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-09-01,6.6036089491,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-10-01,6.5414395333,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-11-01,6.6673579428,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1977-12-01,6.5889874201,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-01-01,6.5987766121,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-02-01,6.2627153126,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-03-01,6.4170040486,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-04-01,6.6047229304,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-05-01,6.8250842706,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-06-01,6.9231024526,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-07-01,6.9534783901,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-08-01,6.9968450112,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-09-01,7.199685689,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-10-01,7.5541795666,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-11-01,7.5467418425,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1978-12-01,7.5263616136,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-01-01,7.7034045009,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-02-01,7.7762532308,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-03-01,7.9195992645,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-04-01,8.2250401183,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-05-01,8.5697325669,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-06-01,8.7562467021,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-07-01,8.9895965178,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-08-01,9.2698958749,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-09-01,9.6115081547,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-10-01,9.6324576554,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-11-01,9.7710153661,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1979-12-01,10.1784375469,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-01-01,10.4979611275,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-02-01,11.1025580294,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-03-01,11.5951821387,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-04-01,11.0190434656,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-05-01,10.7363816869,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-06-01,10.5228608939,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-07-01,10.5395836284,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-08-01,10.6141953619,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-09-01,10.6606481094,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-10-01,10.6434138522,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-11-01,10.7759448851,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1980-12-01,10.5664280465,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-01-01,10.4703156987,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-02-01,10.3927943293,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-03-01,9.8138836971,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-04-01,9.7210946707,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-05-01,9.3628189803,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-06-01,9.1103938025,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-07-01,8.9222569569,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-08-01,8.6986353587,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-09-01,8.3545259977,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-10-01,7.9809157445,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-11-01,7.6835402265,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1981-12-01,7.3188744738,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-01-01,6.9298480895,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-02-01,6.1772799691,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-03-01,5.7125734148,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-04-01,5.3058691553,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-05-01,5.4580016633,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-06-01,5.8007715428,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-07-01,5.7894984474,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-08-01,5.4565857764,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-09-01,5.112355634,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-10-01,5.2257795873,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-11-01,4.9792913023,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1982-12-01,4.814882782,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-01-01,4.6815497229,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-02-01,4.5447311583,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-03-01,4.4106308676,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-04-01,4.8345421578,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-05-01,4.510837727,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-06-01,4.1450429492,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-07-01,4.1161689164,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-08-01,4.2387159706,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-09-01,4.3154334225,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-10-01,3.9088091103,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-11-01,3.7436436963,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1983-12-01,3.6438841836,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-01-01,3.6117283144,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-02-01,4.1318719555,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-03-01,4.3394218448,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-04-01,4.26134521,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-05-01,4.0983959986,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-06-01,3.8962991602,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-07-01,3.6821870995,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-08-01,3.5580603998,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-09-01,3.3358058705,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-10-01,3.4042103036,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-11-01,3.4036170033,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1984-12-01,3.6382448583,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-01-01,3.7044823816,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-02-01,3.4896834016,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-03-01,3.5552965176,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-04-01,3.3116290644,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-05-01,3.42549446,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-06-01,3.5227719088,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-07-01,3.4072181938,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-08-01,3.4317047625,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-09-01,3.4660267848,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-10-01,3.3944428531,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-11-01,3.5490264185,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1985-12-01,3.6042460423,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-01-01,3.5640433037,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-02-01,3.0854605993,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-03-01,2.4583408712,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-04-01,2.101523454,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-05-01,2.046496726,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-06-01,2.1487768347,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-07-01,1.9243794573,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-08-01,1.7155110793,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-09-01,1.8771432536,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-10-01,1.8898541547,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-11-01,1.7758484609,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1986-12-01,1.5752212389,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-01-01,1.5856236786,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-02-01,1.9418996163,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-03-01,2.4366318763,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-04-01,3.0294094519,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-05-01,3.1023724024,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-06-01,3.1084436277,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-07-01,3.3206942381,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-08-01,3.599593972,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-09-01,3.6092302903,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-10-01,3.7523306401,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-11-01,3.7630864676,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1987-12-01,3.8121236762,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-01-01,3.7268277643,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-02-01,3.5179353253,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-03-01,3.5986517026,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-04-01,3.7150107806,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-05-01,3.7531879258,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-06-01,3.8015964809,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-07-01,4.0652252048,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-08-01,3.9625414531,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-09-01,4.1182325215,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-10-01,4.1276675402,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-11-01,4.172194092,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1988-12-01,4.3043640433,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-01-01,4.4344950583,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-02-01,4.6264005342,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-03-01,4.6567947794,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-04-01,4.8439914637,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-05-01,4.9216714972,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-06-01,4.7053666021,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-07-01,4.4481204101,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-08-01,4.1522428636,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-09-01,3.8777865955,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-10-01,3.9442696629,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-11-01,3.929762887,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1989-12-01,3.9068087541,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-01-01,4.1590322868,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-02-01,4.2711251374,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-03-01,4.2764784851,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-04-01,3.8042429241,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-05-01,3.6592828295,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-06-01,3.8903038973,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-07-01,3.8984319254,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-08-01,4.5766192183,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-09-01,4.9848942598,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-10-01,5.1747695394,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-11-01,5.0789541807,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1990-12-01,4.8732641578,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-01-01,4.4814100046,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-02-01,4.0757681386,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-03-01,3.7064015042,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-04-01,3.6766570313,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-05-01,3.8724911452,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-06-01,3.5901397098,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-07-01,3.4975460225,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-08-01,3.0534478168,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-09-01,2.7768130323,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-10-01,2.3827925869,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-11-01,2.4783208514,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1991-12-01,2.6384444991,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-01-01,2.3881524102,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-02-01,2.5960658737,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-03-01,2.822560886,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-04-01,2.9136502967,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-05-01,2.6255967265,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-06-01,2.6341384341,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-07-01,2.8112709793,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-08-01,2.7094669875,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-09-01,2.5247811535,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-10-01,2.6951493736,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-11-01,2.6716028014,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1992-12-01,2.5945997794,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-01-01,2.7044286216,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-02-01,2.5988502635,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-03-01,2.5608031899,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-04-01,2.5570747319,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-05-01,2.7372118412,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-06-01,2.5902234857,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-07-01,2.416409546,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-08-01,2.4540552438,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-09-01,2.3935460581,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-10-01,2.3538427852,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-11-01,2.3460914086,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1993-12-01,2.1908501621,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-01-01,1.9772430517,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-02-01,2.0596315324,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-03-01,2.1313176686,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-04-01,1.9804427417,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-05-01,1.8141776909,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-06-01,2.0275575398,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-07-01,2.185708357,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-08-01,2.2464324075,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-09-01,2.253287961,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-10-01,2.1056491909,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-11-01,2.1062424695,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1994-12-01,2.1484553689,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-01-01,2.3215047863,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-02-01,2.2659529168,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-03-01,2.1732866221,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-04-01,2.3206846929,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-05-01,2.3294156797,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-06-01,2.1804080155,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-07-01,1.9870338894,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-08-01,1.9719662635,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-09-01,1.9293038316,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-10-01,2.0203229524,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-11-01,1.823803549,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1995-12-01,1.9539938201,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-01-01,1.9738704247,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-02-01,1.9540195699,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-03-01,2.0736232745,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-04-01,2.1111226257,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-05-01,2.1300498145,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-06-01,2.0290325915,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-07-01,2.1164567417,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-08-01,1.9941720139,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-09-01,2.2119273476,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-10-01,2.2560912998,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-11-01,2.4409922399,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1996-12-01,2.3631039531,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-01-01,2.2687430608,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-02-01,2.3205950992,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-03-01,2.1202030043,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-04-01,1.9152421962,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-05-01,1.6933943148,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-06-01,1.8251291775,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-07-01,1.6710718258,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-08-01,1.6550510079,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-09-01,1.6129728485,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-10-01,1.4388386005,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-11-01,1.2644451763,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1997-12-01,1.1256686787,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-01-01,1.0442111278,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-02-01,0.7811720432,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-03-01,0.6906372375,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-04-01,0.7169886477,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-05-01,0.9009137229,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-06-01,0.6865476461,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-07-01,0.8750745802,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-08-01,0.9339957417,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-09-01,0.6329651657,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-10-01,0.722649621,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-11-01,0.7211946377,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1998-12-01,0.8444010693,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-01-01,0.9358742366,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-02-01,0.9321206806,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-03-01,0.9927874417,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-04-01,1.3545580384,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-05-01,1.2821778687,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-06-01,1.3990259053,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-07-01,1.4181101253,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-08-01,1.4625639872,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-09-01,1.8855446269,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-10-01,1.8336773233,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-11-01,1.9206469548,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,1999-12-01,2.0547560941,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-01-01,2.1891369506,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-02-01,2.5687379131,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-03-01,2.9308799642,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-04-01,2.3509901473,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-05-01,2.3689488051,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-06-01,2.6842647509,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-07-01,2.6688143077,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-08-01,2.4754670954,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-09-01,2.5480961785,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-10-01,2.5148561265,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-11-01,2.5663277957,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2000-12-01,2.4847793521,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-01-01,2.7014432368,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-02-01,2.5371971964,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-03-01,2.1087000884,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-04-01,2.3732367518,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-05-01,2.5576491395,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-06-01,2.3917346856,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-07-01,2.1017325092,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-08-01,2.0964644142,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-09-01,1.3130959435,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-10-01,1.5318816995,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-11-01,1.3215681534,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2001-12-01,1.0620750694,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-01-01,0.6659371163,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-02-01,0.6795650783,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-03-01,0.9433082406,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-04-01,1.1877053214,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-05-01,0.988260264,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-06-01,0.9362006409,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-07-01,1.1921635118,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-08-01,1.4029463197,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-09-01,1.9328166749,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-10-01,1.7604514386,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-11-01,1.9299850214,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2002-12-01,2.1336730226,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-01-01,2.3465153584,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-02-01,2.6046216152,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-03-01,2.5896545807,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-04-01,1.9886961094,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-05-01,1.804807566,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-06-01,1.7881272548,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-07-01,1.8627361146,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-08-01,2.0067151797,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-09-01,2.1413387932,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-10-01,1.9682118171,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-11-01,1.9961767039,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2003-12-01,2.1228774474,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-01-01,2.212406575,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-02-01,2.0006191471,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-03-01,1.8964297202,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-04-01,2.2592244146,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-05-01,2.7095375723,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-06-01,2.8909109656,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-07-01,2.6845378842,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-08-01,2.3911679197,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-09-01,2.2739169848,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-10-01,2.7000114894,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-11-01,2.965626275,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2004-12-01,2.7937154125,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-01-01,2.5320305669,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-02-01,2.5987328806,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-03-01,2.7475094383,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-04-01,2.8445038187,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-05-01,2.5689663836,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-06-01,2.3411957761,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-07-01,2.6794318253,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-08-01,3.0408025417,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-09-01,3.8300209727,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-10-01,3.5513623707,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-11-01,2.9384085787,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2005-12-01,2.8836276779,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-01-01,3.2469378422,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-02-01,3.0222353695,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-03-01,2.913671275,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-04-01,3.1028271019,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-05-01,3.3215348626,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-06-01,3.511627907,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-07-01,3.4273456354,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-08-01,3.3358825886,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-09-01,2.0800269321,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-10-01,1.6769701699,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-11-01,1.9246731063,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2006-12-01,2.2867522344,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-01-01,2.1332631024,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-02-01,2.3892132466,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-03-01,2.564898622,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-04-01,2.3307779164,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-05-01,2.3529830135,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-06-01,2.3176341213,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-07-01,2.1247260129,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-08-01,1.8737151248,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-09-01,2.534687051,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-10-01,3.0884748884,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-11-01,3.599627055,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2007-12-01,3.4716342083,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-01-01,3.387406817,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-02-01,3.2729227282,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-03-01,3.1911425711,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-04-01,3.1395186768,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-05-01,3.2821439326,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-06-01,3.8114389395,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-07-01,4.1356550236,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-08-01,3.9806273063,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-09-01,3.6678383532,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-10-01,2.671843148,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-11-01,0.9250293344,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2008-12-01,0.1295690125,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-01-01,-0.111103553,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-02-01,-0.1312484443,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-03-01,-0.5257516782,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-04-01,-0.5675739592,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-05-01,-0.889212828,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-06-01,-1.0186246897,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-07-01,-1.4660091972,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-08-01,-1.1001197711,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-09-01,-1.0227486786,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-10-01,0.0133852383,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-11-01,1.4606120122,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2009-12-01,2.0897182683,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-01-01,2.3017206156,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-02-01,2.1163301838,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-03-01,2.372716034,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-04-01,2.2821224305,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-05-01,2.2084695713,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-06-01,1.5622188231,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-07-01,1.6373900722,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-08-01,1.4823951559,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-09-01,1.4195512964,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-10-01,1.358419861,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-11-01,1.3071968138,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2010-12-01,1.4776681973,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-01-01,1.5598650927,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-02-01,1.845030732,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-03-01,2.110546083,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-04-01,2.4880965563,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-05-01,2.7662471358,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-06-01,2.7884519551,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-07-01,2.8756998385,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-08-01,2.976729796,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-09-01,3.019030378,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-10-01,2.6936323324,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-11-01,2.6992598449,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2011-12-01,2.526624885,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-01-01,2.5693124467,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-02-01,2.5131540246,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-03-01,2.2980274722,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-04-01,1.9998487419,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-05-01,1.576940477,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-06-01,1.5460196727,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-07-01,1.4100261355,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-08-01,1.5118674621,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-09-01,1.6779710052,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-10-01,1.9768774979,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-11-01,1.6991017964,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2012-12-01,1.6243828414,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-01-01,1.4708075063,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-02-01,1.6046076681,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-03-01,1.276992915,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-04-01,1.0412253199,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-05-01,1.2290301372,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-06-01,1.5055063976,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-07-01,1.5951128457,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-08-01,1.4047883304,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-09-01,1.1412854478,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-10-01,0.97610692,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-11-01,1.1954704602,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2013-12-01,1.3881001956,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-01-01,1.4054054054,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-02-01,1.0939820528,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-03-01,1.3897034182,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-04-01,1.6731138158,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-05-01,1.7661662878,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-06-01,1.6514586142,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-07-01,1.6692416903,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-08-01,1.506243876,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-09-01,1.4972493123,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-10-01,1.3329448612,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-11-01,1.0857594082,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2014-12-01,0.7322588006,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-01-01,0.0414018672,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-02-01,0.1707014277,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-03-01,0.1993492744,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-04-01,0.110324064,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-05-01,0.1852862157,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-06-01,0.2704286757,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-07-01,0.2197328295,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-08-01,0.2392713008,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-09-01,0.0656996499,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-10-01,0.0954982338,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-11-01,0.2538775426,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2015-12-01,0.3459637562,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-01-01,0.8711486333,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-02-01,0.6403304932,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-03-01,0.6855104734,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-04-01,0.9259068532,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-05-01,0.8486853597,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-06-01,0.829607449,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-07-01,0.7550842682,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-08-01,0.8882104659,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-09-01,1.2197749213,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-10-01,1.4270032931,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-11-01,1.3974040887,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2016-12-01,1.6571581021,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-01-01,2.0052104702,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-02-01,2.1971368464,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-03-01,1.906361021,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-04-01,1.7674731869,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-05-01,1.5577720498,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-06-01,1.4655479278,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-07-01,1.4856317748,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-08-01,1.5719087318,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-09-01,1.7574443071,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-10-01,1.6820407007,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-11-01,1.7937129048,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2017-12-01,1.7664099484,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-01-01,1.7576494957,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-02-01,1.8376076959,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-03-01,1.9982920581,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-04-01,2.0466282276,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-05-01,2.2662065368,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-06-01,2.2683078403,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-07-01,2.3386070559,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-08-01,2.180411289,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-09-01,2.0099601594,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-10-01,2.0530980494,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-11-01,1.9418922275,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2018-12-01,1.8646908878,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-01-01,1.4318323304,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-02-01,1.4001735426,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-03-01,1.5218076514,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-04-01,1.5663384627,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-05-01,1.4655536045,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-06-01,1.4260651383,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-07-01,1.453929526,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-08-01,1.4304164058,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-09-01,1.2839539925,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-10-01,1.2885618208,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-11-01,1.3582773068,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2019-12-01,1.5637627676,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-01-01,1.7944821136,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-02-01,1.6890972033,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-03-01,1.1662090444,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-04-01,0.4624613003,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-05-01,0.4901629042,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-06-01,0.7595377063,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-07-01,0.9225840073,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-08-01,1.1575190508,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-09-01,1.2763537158,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-10-01,1.1874861668,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-11-01,1.1862647081,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2020-12-01,1.3345221318,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-01-01,1.5073212748,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-02-01,1.7863119543,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-03-01,2.635440343,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-04-01,3.5776883222,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-05-01,3.9704835389,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-06-01,4.2178958473,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-07-01,4.3833311021,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-08-01,4.5093925813,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-09-01,4.6555679298,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-10-01,5.2771728276,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-11-01,5.8684375534,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2021-12-01,6.044522654,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-01-01,6.2348559845,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-02-01,6.5097096044,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-03-01,6.9202664947,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-04-01,6.6339386163,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-05-01,6.7845543125,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-06-01,7.2183163397,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-07-01,6.859529873,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-08-01,6.683455141,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-09-01,6.6931640412,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-10-01,6.5058717254,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-11-01,6.0896486741,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2022-12-01,5.6063093284,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-01-01,5.555654165,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-02-01,5.1997883038,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-03-01,4.4911514092,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-04-01,4.532296317,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-05-01,4.0970182234,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-06-01,3.3455781379,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-07-01,3.3613373339,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-08-01,3.4381307516,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-09-01,3.4916927379,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-10-01,3.1000322302,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-11-01,2.8886576835,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2023-12-01,2.8621633494,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-01-01,2.7476500362,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-02-01,2.8071940636,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-03-01,2.9515573249,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-04-01,2.8385299368,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-05-01,2.6971006168,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-06-01,2.5695540238,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-07-01,2.5959807914,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-08-01,2.4366649028,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-09-01,2.2594169831,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-10-01,2.406278536,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-11-01,2.4910388372,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2024-12-01,2.6478318003,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-01-01,2.6324403057,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-02-01,2.5747677652,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-03-01,2.2552054138,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-04-01,2.3311082092,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-05-01,2.4633416823,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-06-01,2.6120611478,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-07-01,2.5909248915,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-08-01,2.6943038639,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-09-01,2.7830135486,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-10-01,2.6574123166,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-11-01,2.7104423018,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2025-12-01,2.7771554759,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-01-01,2.7283672054,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-02-01,2.8011449471,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-03-01,3.3654037134,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-04-01,3.5739479879,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-05-01,3.8233339662,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-06-01,3.4530103369,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-07-01,3.3765149008,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-08-01,3.4630469468,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-09-01,3.7037327294,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-10-01,3.8993661476,,,0
+series,PCEPI:yoy_pct,PCEPI,PCE prices,2026-11-01,3.7502440548,,PCE prices 3.8%,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-01-01,2.0708341397,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-02-01,2.1852639722,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-03-01,2.0732728092,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-04-01,2.0038535645,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-05-01,2.0463147091,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-06-01,1.8036456668,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-07-01,1.7419601838,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-08-01,1.7264445435,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-09-01,1.5440335494,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-10-01,1.4272121789,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-11-01,1.5132328732,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1960-12-01,1.3276014667,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-01-01,1.3272658324,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-02-01,1.2364370426,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-03-01,1.2615908661,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-04-01,1.2152121899,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-05-01,1.1817953231,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-06-01,1.2753659609,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-07-01,1.2543116965,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-08-01,1.2149298597,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-09-01,1.3328327389,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-10-01,1.3070669168,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-11-01,1.0540759683,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1961-12-01,1.1729473422,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-01-01,1.2662175649,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-02-01,1.3334995015,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-03-01,1.5386532112,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-04-01,1.4183514774,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-05-01,1.4289264414,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-06-01,1.4640198511,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-07-01,1.3936203159,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-08-01,1.2993441406,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-09-01,1.2967765839,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-10-01,1.2593369961,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-11-01,1.314652512,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1962-12-01,1.2580167736,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-01-01,1.3304588851,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-02-01,1.2790554667,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-03-01,1.1042944785,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-04-01,1.2083665583,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-05-01,1.2495406101,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-06-01,1.2350207875,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-07-01,1.2400733048,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-08-01,1.319325678,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-09-01,1.3045598634,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-10-01,1.5363043346,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-11-01,1.5534572038,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1963-12-01,1.6686967113,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-01-01,1.6169229834,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-02-01,1.693989071,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-03-01,1.729368932,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-04-01,1.696969697,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-05-01,1.5970961887,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-06-01,1.4977654306,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-07-01,1.5084776444,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-08-01,1.5493127562,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-09-01,1.4081116861,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-10-01,1.2248574002,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-11-01,1.2777444511,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1964-12-01,1.2759075117,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-01-01,1.2741520608,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-02-01,1.2000716461,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-03-01,1.1631374888,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-04-01,1.1918951132,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-05-01,1.292128141,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-06-01,1.1960014281,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-07-01,1.1947928431,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-08-01,1.2525972099,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-09-01,1.3292190838,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-10-01,1.2515570319,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-11-01,1.2971628265,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1965-12-01,1.4609333412,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-01-01,1.3526284702,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-02-01,1.4808259587,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-03-01,1.5507075472,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-04-01,1.7962308598,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-05-01,1.8811357357,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-06-01,2.2343740813,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-07-01,2.4318609023,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-08-01,2.4272983114,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-09-01,2.6235652378,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-10-01,2.9935559461,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-11-01,3.0581218571,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1966-12-01,3.0605106681,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-01-01,3.1237251588,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-02-01,3.0579617464,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-03-01,3.0830865703,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-04-01,2.9968180503,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-05-01,2.948473833,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-06-01,2.8757117387,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-07-01,2.9246473219,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-08-01,3.0509444762,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-09-01,3.0986076238,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-10-01,3.1454411012,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-11-01,3.2170212766,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1967-12-01,3.1562871203,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-01-01,3.5207685787,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-02-01,3.7795453263,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-03-01,4.0328939957,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-04-01,4.1285176656,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-05-01,4.2932406681,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-06-01,4.4389780287,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-07-01,4.4294628928,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-08-01,4.5159140143,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-09-01,4.5663364145,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-10-01,4.6046101246,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-11-01,4.6668865435,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1968-12-01,4.7211712453,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-01-01,4.6511627907,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-02-01,4.5605261727,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-03-01,4.6345425014,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-04-01,4.6499082965,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-05-01,4.6754084265,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-06-01,4.6250200739,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-07-01,4.7644453929,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-08-01,4.650297619,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-09-01,4.6474698285,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-10-01,4.6707786388,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-11-01,4.6741242582,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1969-12-01,4.7491883967,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-01-01,4.7000521648,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-02-01,4.741110418,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-03-01,4.6414157094,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-04-01,4.6546391753,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-05-01,4.6051956053,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-06-01,4.6201074444,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-07-01,4.5324913424,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-08-01,4.6010867909,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-09-01,4.6181082448,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-10-01,4.6839587006,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-11-01,4.8216346395,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1970-12-01,4.9587603099,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-01-01,5.0271536047,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-02-01,5.0228310502,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-03-01,4.9695890817,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-04-01,4.9450820076,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-05-01,5.0306748466,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-06-01,5.071400626,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-07-01,5.0716164864,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-08-01,4.8550759819,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-09-01,4.593144128,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-10-01,4.2434447919,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-11-01,3.9440934329,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1971-12-01,3.7481544983,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-01-01,3.7808349146,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-02-01,3.6672967864,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-03-01,3.5377802902,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-04-01,3.3932510443,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-05-01,3.1822429907,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-06-01,2.9834768443,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-07-01,2.8840357954,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-08-01,2.95874427,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-09-01,3.1294781121,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-10-01,3.0276457285,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-11-01,3.0668631424,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1972-12-01,3.0526992288,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-01-01,2.6786122412,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-02-01,2.7261123268,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-03-01,2.939169207,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-04-01,3.295506128,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-05-01,3.4554594448,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-06-01,3.6924884751,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-07-01,3.8397404119,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-08-01,4.1014570966,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-09-01,4.2805916629,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-10-01,4.6230345384,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-11-01,4.8521133053,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1973-12-01,5.1182680743,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-01-01,5.5691581712,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-02-01,5.9066299814,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-03-01,6.3027624309,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-04-01,6.481806996,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-05-01,7.0915776572,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-06-01,7.7234886458,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-07-01,8.2157892453,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-08-01,8.7523760152,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-09-01,9.1768751343,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-10-01,9.6082209377,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-11-01,9.8772797,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1974-12-01,10.043224002,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-01-01,10.1416884541,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-02-01,10.2199874293,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-03-01,9.9372167477,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-04-01,9.6529239404,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-05-01,9.070470896,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-06-01,8.4887720008,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-07-01,8.1976417743,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-08-01,7.5355525542,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-09-01,7.157480315,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-10-01,6.8557365522,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-11-01,6.7827503296,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1975-12-01,6.6774491682,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-01-01,6.6043876106,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-02-01,6.2766119221,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-03-01,6.073900382,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-04-01,5.9729017689,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-05-01,6.0225611813,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-06-01,5.9374184164,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-07-01,5.8677440878,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-08-01,6.1135532489,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-09-01,6.1576897641,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-10-01,6.1490092857,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-11-01,5.9306337389,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1976-12-01,5.862392607,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-01-01,5.9653785376,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-02-01,6.1920944375,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-03-01,6.2930081649,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-04-01,6.3998295273,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-05-01,6.4404383174,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-06-01,6.6431966203,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-07-01,6.7154511397,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-08-01,6.6246605862,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-09-01,6.4511663321,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-10-01,6.443725031,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-11-01,6.5105595173,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1977-12-01,6.4823023938,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-01-01,6.4700898153,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-02-01,6.2285252307,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-03-01,6.353146384,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-04-01,6.5155712808,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-05-01,6.5986981934,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-06-01,6.5561864519,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-07-01,6.5258046524,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-08-01,6.5722028143,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-09-01,6.7364588075,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-10-01,7.0016501116,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-11-01,7.0235297905,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1978-12-01,6.8882697665,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-01-01,6.7963328452,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-02-01,6.7353733946,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-03-01,6.7684349965,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-04-01,7.0633950675,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-05-01,7.3616000498,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-06-01,7.3641489559,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-07-01,7.2717752864,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-08-01,7.4076343361,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-09-01,7.520560463,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-10-01,7.5171600496,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-11-01,7.6242894523,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1979-12-01,7.9783090659,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-01-01,8.2446570688,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-02-01,8.9663982887,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-03-01,9.3495214463,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-04-01,8.9038489682,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-05-01,8.8358191631,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-06-01,8.9482037224,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-07-01,9.1647764794,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-08-01,9.2298916144,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-09-01,9.5130173659,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-10-01,9.6127344827,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-11-01,9.7753185781,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1980-12-01,9.6473460781,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-01-01,9.7645600991,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-02-01,9.474602612,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-03-01,9.0715076857,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-04-01,9.2079447416,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-05-01,9.080971552,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-06-01,8.9018963873,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-07-01,8.7951395282,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-08-01,8.73720493,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-09-01,8.4279690612,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-10-01,8.1847338037,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-11-01,7.9654803727,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1981-12-01,7.7180019232,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-01-01,7.4458744136,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-02-01,7.0781032078,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-03-01,6.9523219814,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-04-01,6.6940663992,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-05-01,6.5407083323,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-06-01,6.5447381862,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-07-01,6.5925299166,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-08-01,6.3709716152,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-09-01,6.0694262197,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-10-01,6.1093323847,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-11-01,5.8829077362,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1982-12-01,5.828321744,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-01-01,5.9025426697,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-02-01,5.8868679351,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-03-01,5.560187115,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-04-01,5.462136415,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-05-01,5.0425566083,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-06-01,5.005934989,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-07-01,5.0326589858,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-08-01,5.0908680438,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-09-01,5.1260712117,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-10-01,4.6489796831,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-11-01,4.5071928027,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1983-12-01,4.2531465737,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-01-01,3.8891461075,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-02-01,4.15815486,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-03-01,4.4205076454,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-04-01,4.5952625708,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-05-01,4.6869198681,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-06-01,4.4455555314,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-07-01,4.1933881799,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-08-01,4.0,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-09-01,3.7399974325,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-10-01,3.788898144,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-11-01,3.7673130194,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1984-12-01,4.1009262217,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-01-01,4.3377687231,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-02-01,4.2220253912,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-03-01,4.1913525778,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-04-01,3.8266906445,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-05-01,3.9430037761,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-06-01,4.0419597885,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-07-01,3.8982032205,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-08-01,4.0651078245,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-09-01,4.1207771315,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-10-01,4.0539150118,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-11-01,4.0884635919,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1985-12-01,3.9598290074,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-01-01,3.9377606021,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-02-01,3.6685552408,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-03-01,3.6214788377,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-04-01,3.6856521389,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-05-01,3.506412701,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-06-01,3.4748339602,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-07-01,3.36099254,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-08-01,3.0666931322,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-09-01,3.1930908803,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-10-01,3.3778305152,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-11-01,3.3439207718,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1986-12-01,3.1971196411,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-01-01,2.8903543962,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-02-01,2.834110827,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-03-01,2.8255074043,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-04-01,3.0748611165,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-05-01,3.1878999418,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-06-01,3.1609473175,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-07-01,3.2401242787,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-08-01,3.3779489649,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-09-01,3.4474815725,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-10-01,3.5371989364,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-11-01,3.533521686,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1987-12-01,3.6166399756,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-01-01,3.8571265548,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-02-01,3.8587833349,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-03-01,3.9950038796,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-04-01,4.0591727127,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-05-01,4.1210959522,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-06-01,4.2747376312,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-07-01,4.4300721522,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-08-01,4.3368915218,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-09-01,4.4811845914,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-10-01,4.4325782491,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-11-01,4.5007836268,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1988-12-01,4.627500046,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-01-01,4.6624913013,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-02-01,4.7132570635,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-03-01,4.5785412724,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-04-01,4.4223908437,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-05-01,4.3785081307,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-06-01,4.2163153071,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-07-01,4.059568984,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-08-01,3.9459353295,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-09-01,3.7508657893,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-10-01,3.7331257409,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-11-01,3.7246806408,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1989-12-01,3.6754361283,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-01-01,3.5501819709,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-02-01,3.789029094,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-03-01,3.9778659428,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-04-01,3.9385373129,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-05-01,3.9458440683,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-06-01,4.0733267801,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-07-01,4.0680473373,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-08-01,4.3561159112,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-09-01,4.358171143,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-10-01,4.333884805,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-11-01,4.1828975794,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1990-12-01,4.0319571191,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-01-01,4.1499805681,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-02-01,3.9332077756,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-03-01,3.651638384,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-04-01,3.5506907829,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-05-01,3.6463445064,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-06-01,3.4681602015,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-07-01,3.5222558305,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-08-01,3.3759649729,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-09-01,3.4281965062,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-10-01,3.3054338586,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-11-01,3.3732815204,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1991-12-01,3.4843716881,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-01-01,3.2512938657,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-02-01,3.2472050091,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-03-01,3.2888788427,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-04-01,3.4208830164,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-05-01,3.1553437013,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-06-01,3.012395503,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-07-01,3.0878784008,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-08-01,2.8994968473,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-09-01,2.6564110697,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-10-01,2.8246352502,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-11-01,2.8572782411,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1992-12-01,2.7951093464,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-01-01,2.8142235351,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-02-01,2.7313755602,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-03-01,2.6995763838,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-04-01,2.6611408005,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-05-01,2.8643442814,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-06-01,2.8823282496,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-07-01,2.7073072515,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-08-01,2.8054158607,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-09-01,2.7931407385,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-10-01,2.5669831792,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-11-01,2.6074538167,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1993-12-01,2.4631372429,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-01-01,2.2466071647,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-02-01,2.2728312766,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-03-01,2.397260274,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-04-01,2.2537220561,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-05-01,2.1357049944,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-06-01,2.2651374345,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-07-01,2.2679977079,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-08-01,2.191516903,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-09-01,2.1927319727,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-10-01,2.2656683722,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-11-01,2.1894969994,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1994-12-01,2.1780430523,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-01-01,2.3512002631,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-02-01,2.2968962071,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-03-01,2.1999256782,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-04-01,2.2841961529,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-05-01,2.2302520511,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-06-01,2.0923222413,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-07-01,2.0392816067,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-08-01,2.1695584293,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-09-01,2.148624204,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-10-01,2.1567850698,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-11-01,2.0356755807,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1995-12-01,2.1447917429,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-01-01,2.0065717415,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-02-01,1.9726770379,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-03-01,1.9591302451,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-04-01,1.8602626424,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-05-01,1.8643527639,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-06-01,1.8540496729,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-07-01,1.8843658329,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-08-01,1.7284876094,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-09-01,1.9033084742,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-10-01,1.8972525026,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-11-01,1.9649213457,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1996-12-01,1.8603984521,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-01-01,1.8539993414,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-02-01,1.9302259079,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-03-01,1.937177256,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-04-01,1.9986609114,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-05-01,1.8956469802,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-06-01,1.9680843505,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-07-01,1.8466775406,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-08-01,1.7175410254,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-09-01,1.6205142696,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-10-01,1.5335175058,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-11-01,1.4315676863,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1997-12-01,1.452130354,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-01-01,1.4983695041,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-02-01,1.3774722963,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-03-01,1.2440526168,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-04-01,1.2318435754,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-05-01,1.2560710099,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-06-01,0.979681708,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-07-01,1.194869581,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-08-01,1.4335868929,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-09-01,1.2067790955,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-10-01,1.2507635071,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-11-01,1.2378916984,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1998-12-01,1.3536754508,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-01-01,1.3433042515,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-02-01,1.2217733009,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-03-01,1.144452584,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-04-01,1.2182334925,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-05-01,1.21705811,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-06-01,1.3979934033,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-07-01,1.2949838299,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-08-01,1.1468677462,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-09-01,1.4314169929,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-10-01,1.4066934478,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-11-01,1.4859492803,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,1999-12-01,1.4395971318,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-01-01,1.5386717682,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-02-01,1.7223703096,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-03-01,1.9008704921,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-04-01,1.7065358141,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-05-01,1.7185265881,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-06-01,1.7421128562,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-07-01,1.7919734804,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-08-01,1.8725727167,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-09-01,1.8500209922,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-10-01,1.818476806,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-11-01,1.9004781587,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2000-12-01,1.871087848,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-01-01,2.005221651,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-02-01,2.0358798629,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-03-01,1.9324643279,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-04-01,2.0276880604,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-05-01,1.9425144249,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-06-01,2.0921957353,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-07-01,2.1221221221,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-08-01,2.0420948801,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-09-01,1.2167067803,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-10-01,1.7873267116,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-11-01,1.8146631142,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2001-12-01,1.7387274052,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-01-01,1.4182806481,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-02-01,1.4328987225,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-03-01,1.4485126761,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-04-01,1.5696834362,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-05-01,1.6586121763,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-06-01,1.5933331586,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-07-01,1.5382604718,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-08-01,1.6877196191,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-09-01,2.435691952,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-10-01,1.8055156939,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-11-01,1.6976956126,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2002-12-01,1.7688863435,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-01-01,1.7809056731,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-02-01,1.7268690436,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-03-01,1.7689015692,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-04-01,1.5984481086,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-05-01,1.6315510716,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-06-01,1.5270719942,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-07-01,1.5741646502,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-08-01,1.4888560601,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-09-01,1.4646283281,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-10-01,1.5659037905,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-11-01,1.6053460327,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2003-12-01,1.6371007968,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-01-01,1.8289877301,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-02-01,1.853270026,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-03-01,1.8604888243,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-04-01,2.012448925,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-05-01,2.0057452271,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-06-01,2.1100637719,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-07-01,1.9755433061,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-08-01,1.8999038023,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-09-01,1.9490861289,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-10-01,1.9820842796,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-11-01,2.0625440984,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2004-12-01,2.0662665006,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-01-01,2.1714300059,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-02-01,2.1754385965,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-03-01,2.255610879,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-04-01,2.1075091712,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-05-01,2.1768927877,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-06-01,2.0863658418,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-07-01,2.1149688098,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-08-01,2.1588721197,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-09-01,2.1932652252,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-10-01,2.265220027,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-11-01,2.3060304919,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2005-12-01,2.2808812832,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-01-01,2.1424798221,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-02-01,2.137706044,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-03-01,2.167928845,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-04-01,2.3621854798,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-05-01,2.4085659581,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-06-01,2.5957882422,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-07-01,2.5457554517,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-08-01,2.6713519692,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-09-01,2.6060054595,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-10-01,2.4969151484,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-11-01,2.2842180203,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2006-12-01,2.3156016828,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-01-01,2.5004510193,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-02-01,2.5564668164,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-03-01,2.3769893065,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-04-01,2.210973688,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-05-01,2.0756424608,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-06-01,1.9872662913,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-07-01,2.0411069445,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-08-01,1.9848413074,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-09-01,2.1023258014,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-10-01,2.1835091943,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-11-01,2.3358422009,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2007-12-01,2.4033930254,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-01-01,2.1930442129,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-02-01,2.0724053953,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-03-01,2.1697429059,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-04-01,2.0837226687,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-05-01,2.1489319505,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-06-01,2.2140952026,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-07-01,2.2444992325,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-08-01,2.2179385945,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-09-01,2.0439832776,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-10-01,1.6344021438,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-11-01,1.3902658336,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2008-12-01,1.1378278877,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-01-01,0.9059281458,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-02-01,0.8878386749,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-03-01,0.7624586429,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-04-01,0.9279176201,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-05-01,0.8223026759,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-06-01,0.7201458523,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-07-01,0.6255829295,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-08-01,0.6509440393,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-09-01,0.725180444,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-10-01,1.2398995352,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-11-01,1.3734764417,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2009-12-01,1.5095155217,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-01-01,1.6909037118,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-02-01,1.6986538112,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-03-01,1.7769698347,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-04-01,1.6029746857,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-05-01,1.6368558774,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-06-01,1.5555706399,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-07-01,1.4705882353,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-08-01,1.4176232237,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-09-01,1.2968283477,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-10-01,1.0787813475,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-11-01,1.1215791835,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2010-12-01,1.0567483975,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-01-01,1.1234446334,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-02-01,1.2119043892,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-03-01,1.2145703792,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-04-01,1.3947001395,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-05-01,1.5235611431,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-06-01,1.5863290519,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-07-01,1.7344517595,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-08-01,1.8396305158,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-09-01,1.8508219696,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-10-01,1.7447219662,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-11-01,1.8278615794,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2011-12-01,1.9749609111,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-01-01,2.0614792192,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-02-01,2.0258477853,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-03-01,2.0448454234,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-04-01,1.9653370014,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-05-01,1.8267446839,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-06-01,1.8192584795,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-07-01,1.7738650549,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-08-01,1.6359225423,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-09-01,1.6916020531,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-10-01,1.8894492108,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-11-01,1.7830690136,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2012-12-01,1.6898651588,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-01-01,1.5915867079,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-02-01,1.560131653,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-03-01,1.480744912,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-04-01,1.3770626261,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-05-01,1.3929168239,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-06-01,1.4636510501,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-07-01,1.4879607514,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-08-01,1.5332509005,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-09-01,1.5292260441,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-10-01,1.4548181477,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-11-01,1.514259725,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2013-12-01,1.5473618923,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-01-01,1.4524615007,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-02-01,1.3901177976,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-03-01,1.4474230757,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-04-01,1.5712658484,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-05-01,1.623656257,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-06-01,1.5635448842,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-07-01,1.6103213222,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-08-01,1.5397485995,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-09-01,1.5548480586,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-10-01,1.4709143322,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-11-01,1.3925785368,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2014-12-01,1.3563462895,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-01-01,1.2097113524,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-02-01,1.2774816263,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-03-01,1.280839895,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-04-01,1.2943728842,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-05-01,1.2472011216,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-06-01,1.2541543864,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-07-01,1.1789500042,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-08-01,1.2212546279,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-09-01,1.2321248164,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-10-01,1.177988678,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-11-01,1.1967020513,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2015-12-01,1.191700693,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-01-01,1.4062402561,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-02-01,1.4658859682,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-03-01,1.4574479113,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-04-01,1.5199486797,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-05-01,1.5687328194,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-06-01,1.5524039553,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-07-01,1.5993318072,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-08-01,1.696958457,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-09-01,1.6852545372,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-10-01,1.7824083597,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-11-01,1.7188591625,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2016-12-01,1.7700932276,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-01-01,1.8633349391,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-02-01,1.8672751085,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-03-01,1.6786546242,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-04-01,1.6368213459,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-05-01,1.5455211428,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-06-01,1.576443803,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-07-01,1.5031107593,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-08-01,1.4335937104,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-09-01,1.4225873687,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-10-01,1.5410111054,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-11-01,1.5453764961,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2017-12-01,1.5768765133,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-01-01,1.6320370277,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-02-01,1.6442181175,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-03-01,1.9091831711,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-04-01,1.8842192874,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-05-01,1.9809023777,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-06-01,1.9362198185,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-07-01,1.99580042,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-08-01,1.8957629997,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-09-01,1.9602952913,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-10-01,1.8709073901,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-11-01,2.0102451882,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2018-12-01,2.0380799142,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-01-01,1.8444266239,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-02-01,1.7441056147,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-03-01,1.6160679951,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-04-01,1.6367788036,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-05-01,1.5631754765,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-06-01,1.6569813099,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-07-01,1.6391192675,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-08-01,1.7458045797,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-09-01,1.6320140893,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-10-01,1.6235859563,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-11-01,1.4977183197,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2019-12-01,1.5447510585,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-01-01,1.5913288617,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-02-01,1.697697231,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-03-01,1.5272953094,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-04-01,0.9954970222,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-05-01,0.997378375,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-06-01,0.9704519119,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-07-01,1.2143366963,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-08-01,1.3931038469,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-09-01,1.4796915464,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-10-01,1.4217326105,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-11-01,1.4535218845,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2020-12-01,1.5087900922,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-01-01,1.5893672194,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-02-01,1.646436382,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-03-01,2.1341463415,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-04-01,3.0682787915,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-05-01,3.4357579357,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-06-01,3.7842490317,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-07-01,3.8442112887,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-08-01,3.8928954895,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-09-01,3.9256237549,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-10-01,4.3712739439,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-11-01,4.7971213484,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2021-12-01,5.0842335877,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-01-01,5.3255218145,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-02-01,5.5686569268,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-03-01,5.5602863426,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-04-01,5.2887164746,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-05-01,5.1690449953,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-06-01,5.2993862996,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-07-01,5.218819686,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-08-01,5.4033290653,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-09-01,5.6404498485,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-10-01,5.5094942744,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-11-01,5.2850340198,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2022-12-01,5.070992092,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-01-01,5.001699129,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-02-01,4.8619640092,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-03-01,4.8649463243,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-04-01,4.8534167418,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-05-01,4.8339805056,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-06-01,4.4428692692,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-07-01,4.2360759825,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-08-01,3.8300013883,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-09-01,3.7381077882,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-10-01,3.5589485824,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-11-01,3.4371781668,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2023-12-01,3.2251994903,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-01-01,3.2244602478,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-02-01,3.1784426056,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-03-01,3.1455260155,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-04-01,3.0175864365,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-05-01,2.809484214,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-06-01,2.7792207792,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-07-01,2.8088524453,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-08-01,2.9023415955,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-09-01,2.8395791859,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-10-01,2.9047298477,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-11-01,2.8740925119,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2024-12-01,2.9032097702,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-01-01,2.811857988,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-02-01,2.8230649009,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-03-01,2.5635982166,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-04-01,2.6764388313,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-05-01,2.7874450599,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-06-01,2.8255358002,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-07-01,2.8411680448,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-08-01,2.851342023,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-09-01,2.81706112,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-10-01,2.7048200556,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-11-01,2.7212091395,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2025-12-01,2.8720269247,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-01-01,2.9379900328,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-02-01,2.9591526536,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-03-01,3.1052227834,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-04-01,3.0838724069,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-05-01,3.1617097713,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-06-01,3.0412342527,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-07-01,2.9992956799,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-08-01,3.0557617295,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-09-01,3.1802426343,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-10-01,3.3200959383,,,0
+series,PCEPILFE:yoy_pct,PCEPILFE,Core PCE prices,2026-11-01,3.4130791517,,Core PCE prices 3.4%,0

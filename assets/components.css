@@ -1,0 +1,115 @@
+/* The PCE component pages (sitegen/components.py). Colors come from site.css. */
+.pc-crumbs { display: flex; flex-wrap: wrap; gap: 0 0.5rem; padding-top: 1.25rem; font-weight: 600; }
+.pc-crumbs a, .pc-crumbs span { padding: 0.5rem 0; }
+.pc-crumbs span { color: var(--muted); }
+.pc-head { padding: 0.5rem 0 1.5rem; }
+.pc-head h1 { font-size: clamp(2.25rem, 5.2vw, 4rem); overflow-wrap: break-word; }
+.pc-head p { margin-top: 0.75rem; color: var(--muted); font-size: 1.1875rem; }
+
+.pc-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-top: 1.25rem; border-top: 6px solid var(--ink); }
+@media (min-width: 62rem) { .pc-top { grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 3.5rem; } }
+.pc-big { font-size: clamp(4rem, 9vw, 6.5rem); font-weight: 900; font-stretch: 78%; line-height: 0.92; color: var(--accent); white-space: nowrap; }
+.pc-rates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0 0; padding-top: 0.75rem; border-top: 2px solid var(--ink); }
+.pc-rates dt { font-size: 0.875rem; color: var(--muted); }
+.pc-rates dd { margin: 0; font-size: 1.75rem; font-weight: 800; font-stretch: 80%; white-space: nowrap; }
+
+.pc-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1.5rem; margin-bottom: 0.5rem; }
+.pc-key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 0.9375rem; font-weight: 600; }
+.pc-key i { display: inline-block; width: 1.25rem; margin-right: 0.4rem; border-top: 3px solid var(--plot-red); vertical-align: middle; }
+.pc-key .pc-other i { border-color: var(--plot-grey); }
+.pc-chart { display: block; width: 100%; height: 19rem; touch-action: pan-y; }
+.pc-chart text { font-size: 13px; fill: var(--muted); }
+.pc-chart line { stroke: var(--plot-grid); }
+.pc-chart .pc-zero { stroke: var(--plot-zero); }
+.pc-chart .pc-at { stroke: var(--plot-reference); }
+.pc-chart path { fill: none; stroke: var(--plot-grey); stroke-width: 2; stroke-linejoin: round; }
+.pc-chart .pc-own { stroke: var(--plot-red); stroke-width: 3; }
+.pc-chart circle { fill: var(--plot-red); }
+.pc-read { min-height: 1.5rem; font-size: 0.9375rem; color: var(--muted); }
+
+.pc-list-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 0.75rem 2rem; margin-bottom: 1.25rem; }
+.pc-list-head label { font-size: 0.9375rem; color: var(--muted); }
+.pc-list-head select { font: inherit; height: 2.75rem; margin-left: 0.4rem; padding: 0 0.5rem; border: 2px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); }
+.pc-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums lining-nums; }
+.pc-table thead th { padding: 0 0 0.5rem 0.75rem; border-bottom: 2px solid var(--ink); font-size: 0.875rem; font-weight: 500; color: var(--muted); text-align: right; vertical-align: bottom; }
+.pc-table tbody th, .pc-table td { padding: 0.6rem 0 0.6rem 0.75rem; border-bottom: 1px solid var(--rule); }
+.pc-table thead th:first-child, .pc-table tbody th { padding-left: 0; text-align: left; }
+.pc-table tbody th { font-size: 1.0625rem; font-weight: 600; line-height: 1.3; }
+.pc-table td { font-size: 1.375rem; font-weight: 800; font-stretch: 80%; text-align: right; white-space: nowrap; }
+.pc-table .pc-share { font-size: 1.0625rem; font-weight: 500; font-stretch: 100%; color: var(--muted); }
+.pc-table tbody tr { cursor: pointer; }
+.pc-table tbody tr:hover { background: var(--wash); }
+@media (max-width: 40rem) {
+  .pc-wide { display: none; }
+  .pc-chart { height: 15rem; }
+  .pc-table thead th, .pc-table td { padding-left: 0.4rem; }
+  .pc-table tbody th { font-size: 0.9375rem; overflow-wrap: anywhere; }
+  .pc-table td { font-size: 1rem; }
+  .pc-table .pc-share { font-size: 0.9375rem; }
+}
+.state + .pc-top { margin-top: 1.5rem; }
+.pc-head a { white-space: nowrap; }
+
+/* What's driving PCE (drivers.html, drivers.js) */
+.pd-spans { margin-bottom: 1.75rem; }
+.state + .pd-spans { margin-top: 1.5rem; }
+.pd-sum { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.pd-part { display: flex; flex-direction: column; padding-top: 0.75rem; border-top: 6px solid var(--ink); }
+.pd-part h2 { font-size: 1.0625rem; font-weight: 700; font-stretch: 100%; line-height: 1.5; }
+.pd-value { margin: 0.35rem 0; font-size: clamp(2.25rem, 3.9vw, 3.75rem); font-weight: 900; font-stretch: 78%; line-height: 1; white-space: nowrap; }
+.pd-value small { margin-left: 0.15em; font-size: 0.4em; font-weight: 700; }
+.pd-all { border-top-color: var(--accent); }
+.pd-all .pd-value { color: var(--accent); }
+.pd-what { flex: 1; font-size: 0.875rem; line-height: 1.35; color: var(--muted); }
+.pd-part svg { display: block; width: 100%; height: 9rem; margin-top: 0.75rem; touch-action: pan-y; }
+.pd-part rect { fill: var(--plot-grey); }
+.pd-part .pd-on { fill: var(--plot-red); }
+.pd-part line { stroke: var(--plot-zero); }
+.pd-part text { font-size: 12px; fill: var(--muted); }
+#pd-read { margin-top: 0.75rem; }
+.pd-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; }
+.pd-table { table-layout: fixed; }
+.pd-table thead th:first-child { width: 28%; }
+.pd-table .pd-bars { text-align: left; }
+.pd-table .pd-n { width: 7.5rem; }
+.pd-table .pd-m { width: 8.25rem; }
+.pd-bar { position: relative; height: 1.5rem; }
+.pd-bar i { position: absolute; top: 0; bottom: 0; background: var(--plot-red); }
+.pd-bar .pd-down { background: var(--plot-grey); }
+.pd-bar::after { content: ""; position: absolute; top: -0.6rem; bottom: -0.6rem; left: var(--zero, 0); border-left: 1px solid var(--plot-reference); }
+.pc-table .pd-gap { cursor: default; }
+.pc-table .pd-gap td { padding-left: 0; font-size: 0.9375rem; font-weight: 400; font-stretch: 100%; text-align: left; color: var(--muted); }
+.pd-more { margin-top: 1rem; }
+@media (max-width: 70rem) { .pd-sum { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 60rem) {
+  .pd-table .pc-wide { display: none; }
+  .pd-table thead th:first-child { width: 44%; }
+  .pd-table .pd-n { width: 5rem; }
+}
+@media (max-width: 40rem) {
+  .pd-sum { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.25rem; }
+  .pd-part svg { height: 6.5rem; }
+}
+
+/* finding a component by name (find.js), on these pages and the Inflation page */
+.find-bar { margin-bottom: 1.75rem; }
+.find { position: relative; max-width: 46rem; }
+.find label { display: block; margin-bottom: 0.4rem; font-weight: 700; }
+.find input { width: 100%; height: 3.5rem; padding: 0 1rem; font-size: 1.25rem; }
+.find input::placeholder { color: var(--muted); opacity: 1; }
+.found { position: absolute; z-index: 5; top: 100%; left: 0; right: 0; margin-top: -2px; list-style: none; background: var(--paper); border: 2px solid var(--ink); }
+.found li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1rem; align-items: center; padding: 0.6rem 1rem; border-bottom: 1px solid var(--rule); cursor: pointer; }
+.found li:last-child { border-bottom: 0; }
+.found li[aria-selected="true"] { background: var(--wash); box-shadow: inset 6px 0 0 var(--accent); }
+.found li.found-none { cursor: default; color: var(--soft); }
+.found strong { display: block; font-weight: 700; line-height: 1.25; }
+.found small { display: block; margin-top: 0.1rem; font-size: 0.8125rem; font-weight: 400; font-stretch: 100%; line-height: 1.35; color: var(--muted); }
+.found-rate { text-align: right; font-size: 1.375rem; font-weight: 800; font-stretch: 80%; line-height: 1.1; }
+.often { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.25rem; margin-top: 0.6rem; }
+.often span { margin-right: 0.5rem; font-size: 0.9375rem; color: var(--muted); }
+.often .chip { display: inline-flex; align-items: center; text-decoration: none; }
+@media (max-width: 40rem) {
+  .find input { font-size: 1.0625rem; }
+  .pc-crumbs { display: block; line-height: 1.9; }
+  .pc-crumbs a, .pc-crumbs span { padding: 0; margin-right: 0.4rem; }
+}

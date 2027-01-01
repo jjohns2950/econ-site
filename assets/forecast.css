@@ -1,0 +1,59 @@
+/* The forecast pages. Kept apart from site.css so a new look can replace this file alone; the
+   markup carries only positions (bottom, height), and colors come from site.css's properties. */
+.forecast { font-variant-numeric: tabular-nums lining-nums; }
+.forecast > .state { margin: 2.25rem 0 0; }
+.forecast h1 { max-width: 15em; }
+.forecast .fc-note { max-width: 42rem; padding: 0.6rem 0.8rem; background: var(--wash); font-size: 1rem; }
+
+/* the chart: one column per month, heights in percent of the column */
+.fc-chart { --range: color-mix(in srgb, var(--accent) 22%, transparent); padding-top: 1.125rem; border-top: 6px solid var(--ink); }
+.fc-chart h2 { font-size: 1.25rem; font-weight: 800; font-stretch: 100%; line-height: 1.3; }
+.fc-key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 0.4rem; font-size: 0.9375rem; color: var(--muted); }
+.fc-key i { display: inline-block; width: 0.9rem; height: 3px; margin-right: 0.45rem; vertical-align: 0.25em; }
+.fc-key .fc-k-bar, .fc-key .fc-k-range { height: 0.8rem; vertical-align: -0.05em; }
+.fc-k-bar { background: var(--plot-grey); }
+.fc-k-range { background: var(--range); }
+.fc-k-point { background: var(--accent); }
+.fc-k-was { background: var(--ink); }
+.fc-bars { display: flex; gap: clamp(0.3rem, 1vw, 0.9rem); margin-top: 2.5rem; list-style: none; }
+.fc-bars li { flex: 1 1 0; min-width: 0; max-width: 7rem; text-align: center; }
+.fc-bars .fc-next { flex-grow: 2; min-width: 7.75rem; max-width: 14rem; }
+.fc-col { position: relative; height: clamp(15rem, 40vh, 22rem); }
+.fc-col::before { content: ""; position: absolute; left: 0; right: 0; bottom: var(--zero); border-top: 1px solid var(--plot-zero); }
+.fc-col > * { position: absolute; }
+.fc-bar { left: 0; right: 0; background: var(--plot-grey); }
+.fc-was { left: -0.15rem; right: -0.15rem; height: 3px; margin-bottom: -1.5px; background: var(--ink); }
+.fc-col > b { left: -0.5rem; right: -0.5rem; padding-bottom: 0.3rem; font-size: 0.9375rem; font-weight: 600; color: var(--soft); }
+.fc-range, .fc-point { left: 0; width: 50%; }
+.fc-range { background: var(--range); }
+.fc-point { height: 5px; margin-bottom: -2.5px; background: var(--accent); }
+.fc-next .fc-col > b, .fc-next .fc-col > em { left: calc(50% + 0.5rem); right: auto; padding: 0; line-height: 1; transform: translateY(50%); }
+.fc-next .fc-col > b { font-size: 2rem; font-weight: 900; font-stretch: 78%; color: var(--accent); }
+.fc-next .fc-col > em { font-size: 0.9375rem; font-style: normal; color: var(--muted); }
+.fc-month { display: block; margin-top: 0.5rem; font-size: 0.875rem; color: var(--muted); }
+.fc-month small { display: block; font-size: 0.8125rem; }
+.fc-next .fc-month { width: 50%; font-weight: 700; color: var(--accent); }
+.fc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* the closed sections */
+.forecast .record + .record { margin-top: 0; border-top: 0; }
+.forecast .record[open] { padding-bottom: 1.5rem; }
+.forecast .record p { max-width: 44rem; font-size: 0.9375rem; color: var(--soft); }   /* as .pc-notes */
+.forecast .record > * + p, .forecast .record > * + .fc-scroll { margin-top: 0.75rem; }
+.forecast .record > summary + p { margin-top: 0; }
+.fc-scroll { overflow-x: auto; }
+.fc-table { width: 100%; max-width: 52rem; border-collapse: collapse; }
+.fc-table th, .fc-table td { padding: 0.55rem 1.5rem 0.55rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+.fc-table thead th { border-bottom: 2px solid var(--ink); font-size: 0.8125rem; font-weight: 500; color: var(--muted); vertical-align: bottom; }
+.fc-table tbody th { font-weight: 700; }
+.fc-table .num { text-align: right; }
+.fc-table .fc-total th, .fc-table .fc-total td { font-weight: 800; }
+.fc-flag { display: block; font-size: 0.8125rem; font-weight: 400; color: var(--muted); }
+
+@media (max-width: 44rem) {
+  .fc-early { display: none; }
+  .fc-col > b { font-size: 0.8125rem; font-stretch: 85%; }
+  .fc-next .fc-col > b { font-size: 1.75rem; }
+  .fc-table th, .fc-table td { padding-right: 0.6rem; font-size: 0.875rem; }
+}
+@media print { .fc-bars i { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }

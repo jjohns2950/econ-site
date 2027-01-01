@@ -1,0 +1,64 @@
+/* The model specification under a forecast. It reads as part of the site, in Archivo; only its formulas are in
+   STIX Two Math. That font is a subset (Latin, Greek, common operators): a formula that needs another
+   symbol needs a new one. */
+@font-face {
+  font-family: "STIX Two Math Subset";
+  font-display: swap;
+  src: url(fonts/stix-two-math-subset.woff2) format("woff2");
+}
+
+.spec { margin-top: 4rem; padding-top: 1.125rem; border-top: 6px solid var(--ink); font-variant-numeric: lining-nums; }
+.spec h3, .spec h4 { margin-bottom: 0; color: var(--ink); text-wrap: balance; }
+.spec .spec-kind { max-width: 44rem; margin-top: 0.75rem; color: var(--muted); }
+.spec .spec-full { margin-top: 1.5rem; }
+.forecast .spec-body { max-width: 44rem; padding: 0.5rem 0 1.5rem; line-height: 1.6; color: var(--soft); }
+.forecast .spec-body p, .spec-body li { max-width: none; font-size: 1.0625rem; color: var(--soft); }
+.forecast .spec-body > p { margin-top: 0.8rem; }
+.forecast .spec-body > h4 + p { margin-top: 0.35rem; }
+.spec-body > h3 { margin-top: 2.75rem; font-size: 1.5rem; }
+.spec-body > h4 { margin-top: 1.6rem; font-size: 1.0625rem; font-weight: 700; line-height: 1.3; }
+.spec-body [id] { scroll-margin-top: 1.5rem; }
+.spec-body b, .spec-body caption { color: var(--ink); }
+.spec .cite { text-decoration-color: var(--rule); }
+.spec .cite:hover { text-decoration-color: currentcolor; }
+
+.spec-contents { padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+.spec-contents ol { columns: 2; column-gap: 2.5rem; margin: 0; padding-left: 1.4em; }
+.spec-contents li { break-inside: avoid; }
+.spec-contents a { text-decoration-color: var(--rule); }
+
+.spec math { font-family: "STIX Two Math Subset", "STIX Two Math", "Cambria Math", math, serif; font-size: 1.08em; color: var(--ink); }
+.eq { display: grid; grid-template-columns: minmax(0, 1fr) 2.5rem; align-items: center; margin: 1rem 0; }
+.eq > div { overflow-x: auto; overflow-y: hidden; padding: 0.15rem 0; }
+.eq > span { text-align: right; color: var(--muted); }
+.eq math + math { margin-top: 0.5rem; }
+
+.spec-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.4; }
+.spec-scroll { margin-top: 1.75rem; }
+.spec-table caption { padding-bottom: 0.5rem; text-align: left; font-size: 1rem; }
+.spec-table th, .spec-table td { padding: 0.55rem 1rem 0.55rem 0; text-align: left; vertical-align: top; font-weight: 400; border-bottom: 1px solid var(--rule); }
+.spec-table th:last-child, .spec-table td:last-child { padding-right: 0; }
+.spec-table thead th { border-bottom: 2px solid var(--ink); font-size: 0.8125rem; font-weight: 500; color: var(--muted); vertical-align: bottom; }
+.spec-table tbody th { font-weight: 700; color: var(--ink); }
+.forecast .spec-body .spec-note { margin-top: 0.6rem; font-size: 0.875rem; line-height: 1.4; color: var(--muted); }
+
+.spec-refs { list-style: none; padding: 0; margin: 0.8rem 0 0; }
+.spec-body .spec-refs li { margin-top: 0.55rem; padding-left: 1.75rem; text-indent: -1.75rem; font-size: 0.9375rem; line-height: 1.45; }
+.spec-refs cite { font-style: normal; }
+.spec-refs li:target { background: var(--wash); }
+
+@media (max-width: 44rem) {
+  .spec { margin-top: 3rem; }
+  .spec h2 { font-size: 2rem; }
+  .spec-contents ol { columns: 1; }
+  .eq { grid-template-columns: minmax(0, 1fr) 2rem; }
+  .eq math { font-size: 0.9375rem; }
+  /* one block per row, each cell under its column's name */
+  .spec-table thead { display: none; }
+  .spec-table caption, .spec-table tbody, .spec-table tr, .spec-table th, .spec-table td { display: block; }
+  .spec-table tbody { border-top: 2px solid var(--ink); }
+  .spec-table tr { padding: 0.6rem 0; border-bottom: 1px solid var(--rule); }
+  .spec-table tbody th, .spec-table td { padding: 0.1rem 0; border: 0; }
+  .spec-table td::before { content: attr(data-label) ": "; color: var(--muted); }
+}
+@media print { .spec .spec-full[open] { display: block; } .spec-full > summary, .spec-contents { display: none; } }

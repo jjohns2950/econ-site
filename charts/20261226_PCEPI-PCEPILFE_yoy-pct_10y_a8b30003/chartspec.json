@@ -1,0 +1,73 @@
+{
+  "spec_version": "0.1",
+  "request": "PCE inflation, headline and core",
+  "recipe": "inflation_pce",
+  "output": {
+    "formats": [
+      "svg",
+      "png"
+    ],
+    "size": "slide_16x9",
+    "scale": 2
+  },
+  "chart_type": "line",
+  "window": {
+    "preset": "10y"
+  },
+  "context": [],
+  "title": {
+    "template": "latest_each"
+  },
+  "vintage": "latest",
+  "series": [
+    {
+      "series_id": "PCEPI",
+      "transform": "yoy_pct",
+      "name": "PCE prices"
+    },
+    {
+      "series_id": "PCEPILFE",
+      "transform": "yoy_pct",
+      "name": "Core PCE prices"
+    }
+  ],
+  "defaults_applied": [
+    {
+      "choice": "vintage",
+      "value": "latest",
+      "reason": "request named no vintage; latest revised data is the default"
+    },
+    {
+      "choice": "series",
+      "value": [
+        "PCEPI",
+        "PCEPILFE"
+      ],
+      "reason": "from recipe inflation_pce"
+    },
+    {
+      "choice": "chart_type",
+      "value": "line",
+      "reason": "recipe inflation_pce"
+    },
+    {
+      "choice": "window",
+      "value": {
+        "preset": "10y"
+      },
+      "reason": "recipe inflation_pce"
+    },
+    {
+      "choice": "context",
+      "value": [],
+      "reason": "recipe inflation_pce"
+    },
+    {
+      "choice": "title",
+      "value": {
+        "template": "latest_each"
+      },
+      "reason": "recipe inflation_pce"
+    }
+  ]
+}
